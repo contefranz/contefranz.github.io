@@ -1,5 +1,5 @@
 ---
-title: "It's the Human Touch! Performance of Large Language Models in Highly-Specific Domains"
+title: "Generative AI and Human Judgment: Evidence from Earnings Calls"
 description: "Working paper — preparing for submission"
 author:
   - Miles Gietzmann
@@ -13,34 +13,33 @@ status: working
 
 ## Abstract
 
-We study whether general-purpose large language models (LLMs) match domain-calibrated
-machine learning methods in extracting economically relevant information from financial narra-
-tives. Using more than 175,000 earnings conference call transcripts, we compare Naïve Bayes
-classifiers trained on human-annotated sentences with otherwise identical classifiers trained on
-ChatGPT-generated pseudo-labels. Although GPT-trained models exhibit high internal accu-
-racy relative to their own labels, they show low concordance with human annotations and ex-
-plain substantially less cross-sectional variation in investor reactions. Human-trained measures
-are consistently more informative: a one-standard-deviation increase in human-calibrated tone
-is associated with approximately a 30 basis-point increase in abnormal returns, compared with
-single-digit effects for GPT-based measures. Encompassing tests indicate that human-calibrated
-attributes often contain information not captured by GPT-based counterparts, while the reverse
-is rare. These findings highlight the role of domain calibration and interpretive alignment in
-mapping financial language into market outcomes, and suggest that model scale alone does not
-guarantee economically meaningful text-based signals.
+Large language models (LLMs) that replace experts in reading corporate disclosures are validated
+by agreement with human labels. We test whether agreement implies that an LLM captures the
+information in expert judgment. Experts and eighteen configurations of two LLMs label the same
+earnings-call sentences on five attributes, and identical classifiers turn the labels into measures
+for 164,000 calls. The LLMs agree with experts as closely as experts agree among themselves, and
+their sentiment measures explain announcement returns at least as well. Yet on specificity,
+directness, and aggressiveness, the expert-based measure is associated with a 52 basis-point
+higher return per standard deviation beyond all eighteen LLM measures. Moreover, the largest LLM
+we examine does not narrow the gap. Anchoring the scales of the LLMs to a few hundred expert
+labels removes most of the gap. Agreement thus establishes convergence with human labels, not
+validity, and professional judgment remains valuable as the anchor for scoring narratives.
+
+*An earlier version of this paper was titled "It's the Human Touch! Performance of Large Language
+Models in Highly-Specific Domains".*
 
 ## Citation
 
-Gietzmann, M., Grossetti, F. & Lewis, C. M. (2025). It's the Human Touch!
-Performance of Large Language Models in Highly-Specific Domains. *Working
-paper*.
+Gietzmann, M., Grossetti, F. & Lewis, C. M. (2026). Generative AI and Human
+Judgment: Evidence from Earnings Calls. *Working paper*.
 
 ## BibTeX
 
 ```{.bibtex}
-@unpublished{gietzmann2025human,
-  title  = {It's the Human Touch! Performance of Large Language Models in Highly-Specific Domains},
+@unpublished{gietzmann2026generative,
+  title  = {Generative {AI} and Human Judgment: Evidence from Earnings Calls},
   author = {Gietzmann, Miles and Grossetti, Francesco and Lewis, Craig M.},
   note   = {Working paper, preparing for submission},
-  year   = {2025}
+  year   = {2026}
 }
 ```
