@@ -1,13 +1,13 @@
 ---
-title: "Deterministic in Theory, Random in Practice: Numerical Precision and the Reproducibility of LLM Measures in Accounting Research"
-description: "Working paper — preparing for submission"
+title: "The Reproducibility of Large Language Model Measures in Accounting Research"
+description: "Working paper — submitted to the Journal of Accounting Research"
 author:
-  - Claudio Ferrantino
-  - Francesco Grossetti
   - Tim Martens
+  - Francesco Grossetti
+  - Claudio Ferrantino
 # date: 2026-09-01
 categories: [working, accounting, LLM, NLP, methods]
-venue: "Preparing for submission"
+venue: "Submitted to the Journal of Accounting Research (2027 JAR Conference)"
 status: working
 ---
 
@@ -17,17 +17,17 @@ Accounting researchers who use large language models (LLMs) to measure disclosur
 
 ## Citation
 
-Ferrantino, C., Grossetti, F. & Martens, T. (2026). Deterministic in
-Theory, Random in Practice: Numerical Precision and the Reproducibility of
-LLM Measures in Accounting Research. *Working paper*.
+Martens, T., Grossetti, F. & Ferrantino, C. (2026). The Reproducibility of
+Large Language Model Measures in Accounting Research. *Working paper*,
+submitted to the Journal of Accounting Research.
 
 ## BibTeX
 
 ```{.bibtex}
-@unpublished{ferrantino2026deterministic,
-  title  = {Deterministic in Theory, Random in Practice: Numerical Precision and the Reproducibility of LLM Measures in Accounting Research},
-  author = {Ferrantino, Claudio and Grossetti, Francesco and Martens, Tim},
-  note   = {Working paper, preparing for submission},
+@unpublished{martens2026reproducibility,
+  title  = {The Reproducibility of Large Language Model Measures in Accounting Research},
+  author = {Martens, Tim and Grossetti, Francesco and Ferrantino, Claudio},
+  note   = {Working paper, submitted to the Journal of Accounting Research},
   year   = {2026}
 }
 ```
