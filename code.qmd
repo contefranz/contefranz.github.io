@@ -8,6 +8,7 @@ listing:
   type: grid
   grid-columns: 2
   fields: [title, description, categories]
+  max-description-length: 600
   sort: "order"
   categories: false
   filter-ui: false
