@@ -1,122 +1,38 @@
 [
   {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
+    "objectID": "code.html",
+    "href": "code.html",
+    "title": "Code",
     "section": "",
-    "text": "At Bocconi I have designed and direct courses that bring AI, data science, NLP, coding, and blockchain into the MSc. and BSc. curricula in Accounting, Finance, and Management.\nIn 2023–2024 I received the Bocconi Teaching Award for Innovation for the course Introduction to Blockchain."
+    "text": "I develop open-source tools for empirical accounting and finance research. Each card below links to the project’s own documentation site or repository.\n\n\n\n\n\n\n\nNLPstudio\n\n\n\nR\n\nNLP\n\ntopic-modeling\n\nfeatured\n\n\n\nScalable, reproducible NLP workflows in R — corpus preparation, dictionaries, readability, similarity, and a consistent topic-model API across backends. Built on…\n\n\n\n\n\n\n\n\n\nOpTop\n\n\n\nR\n\nNLP\n\nmethods\n\nfeatured\n\n\n\nParametric tests to identify the optimal number of topics from a pool of LDA models, plus diagnostics for topic stability and redundancy. Companion code to Lewis & Grossetti…\n\n\n\n\n\n\n\n\n\naaiNB\n\n\n\nR\n\nNLP\n\nnaive-bayes\n\nreplication\n\n\n\nNaive Bayes training sets and classifiers for multi-dimensional financial narrative attributes. Companion code and data to Gietzmann, Grossetti & Lewis (2026), *Review of…\n\n\n\n\n\n\n\n\n\nmsmtools\n\n\n\nR\n\nbiostatistics\n\nmulti-state\n\nsurvival\n\n\n\nAugmented longitudinal data and diagnostics for multi-state models fitted with msm — augment(), polish(), survplot(), prevplot(). Stable lifecycle; on…\n\n\n\n\n\nNo matching items\n\nWhere possible, the code that accompanies my published papers is released alongside the working-paper version. If you are looking for replication materials for a specific paper and cannot find them, please email me."
   },
   {
-    "objectID": "teaching.html#current-courses-bocconi-university",
-    "href": "teaching.html#current-courses-bocconi-university",
-    "title": "Teaching",
-    "section": "Current courses | Bocconi University",
-    "text": "Current courses | Bocconi University\n\nBig Data for Business Decisions | MSc. Elective\nArtificial Intelligence for Accounting | BSc. in AI, Elective\nIntroduction to Blockchain | BSc. Elective | Bocconi Teaching Award for Innovation, 2023–2024\n\n\nSDA Bocconi School of Management\n\nMastering Data for Insurance | NLP Module, Executive Custom Program."
-  },
-  {
-    "objectID": "teaching.html#nhh-and-free-university-of-bozen",
-    "href": "teaching.html#nhh-and-free-university-of-bozen",
-    "title": "Teaching",
-    "section": "NHH and Free University of Bozen",
-    "text": "NHH and Free University of Bozen\n\nIntroduction to Blockchain | NHH, Bergen | BSc. level | 2024–present, recurring\nIntroduction to Blockchain | Free University of Bozen | MSc. level | 2025"
-  },
-  {
-    "objectID": "teaching.html#service",
-    "href": "teaching.html#service",
-    "title": "Teaching",
-    "section": "Service",
-    "text": "Service\nI serve on the Editorial Board of Accounting in Europe (2026–2029) and as Scientific Program Coordinator of the 4th Bocconi Accounting Symposium (June 22–23, 2026). I review for the Journal of Accounting and Public Policy, the Journal of Business, Finance, and Accounting, and the FARS section of AAA."
-  },
-  {
-    "objectID": "teaching.html#advising",
-    "href": "teaching.html#advising",
-    "title": "Teaching",
-    "section": "Advising",
-    "text": "Advising\nSince 2018 I have advised more than 40 MSc. and 30 BSc. theses on corporate disclosure, NLP, machine learning, and blockchain applications in accounting.\nProspective advisees: please email me with a short note on your background and the questions you would like to work on."
-  },
-  {
-    "objectID": "teaching.html#past-courses-bocconi-university",
-    "href": "teaching.html#past-courses-bocconi-university",
-    "title": "Teaching",
-    "section": "Past courses | Bocconi University",
-    "text": "Past courses | Bocconi University\n\nStatistical and Computational Methods in Accounting\nAccounting and Financial Statement Analysis — Module I\nDeep Learning for Computer Vision\nComputer Programming and Database Systems"
-  },
-  {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Research",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Dr. Francesco Grossetti",
     "section": "",
-    "text": "My research uses NLP, machine learning, and computational statistics on large-scale textual and multimodal financial data to study corporate disclosure and its consequences — investor reactions to layered narratives, firm tax outcomes, disclosure cascades, and the diagnostics of topic models. Below: published work, working papers, work in progress, books, and recent talks."
+    "text": "Department of Accounting, Bocconi UniversityVia Roentgen 1, 20136 Milano, Italy\n  Bocconi Institute for Data Science and Analytics, Bocconi UniversityVia Roentgen 1, 20136 Milano, Italy\n  francesco.grossetti@unibocconi.it"
   },
   {
-    "objectID": "publications.html#published",
-    "href": "publications.html#published",
-    "title": "Research",
-    "section": "Published",
-    "text": "Published\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Title\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\nInvestor Distraction and Multi-Dimensional Financial Narrative\n\n\n\npublished\n\n2026\n\naccounting\n\nNLP\n\ndisclosure\n\nfeatured\n\n\n\n\nReview of Accounting Studies (2026)\n\n\n\n\n\n\nMar 9, 2026\n\n\nMiles Gietzmann, Francesco Grossetti, Craig M. Lewis\n\n\n\n\n\n\n\nUsing Narrative Disclosures to Predict Tax Outcomes\n\n\n\npublished\n\n2026\n\naccounting\n\nNLP\n\ntax\n\nfeatured\n\n\n\n\nReview of Accounting Studies (2026)\n\n\n\n\n\n\nOct 27, 2025\n\n\nOlga Bogachek, Antonio De Vito, Paul Demeré, Francesco Grossetti\n\n\n\n\n\n\n\nRisk Guidance and Anti-Corruption Language: Evidence from Corporate Codes of Conduct\n\n\n\npublished\n\n2024\n\naccounting\n\nNLP\n\ngovernance\n\n\n\n\nJournal of Risk Research (2024)\n\n\n\n\n\n\nMar 17, 2023\n\n\nOlga Bogachek, Miles Gietzmann, Francesco Grossetti\n\n\n\n\n\n\n\nA Statistical Approach for Optimal Topic Model Identification\n\n\n\npublished\n\n2022\n\nmachine-learning\n\nNLP\n\nmethods\n\nfeatured\n\n\n\n\nJournal of Machine Learning Research (2022)\n\n\n\n\n\n\nFeb 1, 2022\n\n\nCraig M. Lewis, Francesco Grossetti\n\n\n\n\n\n\n\nBlockchain and Other Distributed Ledger Technologies: Where Is the Accounting?\n\n\n\npublished\n\n2021\n\naccounting\n\nblockchain\n\n\n\n\nJournal of Accounting and Public Policy (2021)\n\n\n\n\n\n\nAug 8, 2021\n\n\nMiles Gietzmann, Francesco Grossetti\n\n\n\n\n\n\n\nImpact of In-Hospital Cardiac Rehabilitation on Mortality and Readmissions in Heart Failure: A Population Study in Lombardy, Italy, from 2005 to 2012\n\n\n\npublished\n\n2019\n\nbiostatistics\n\nhealthcare\n\n\n\n\nEuropean Journal of Preventive Cardiology (2019)\n\n\n\n\n\n\nAug 29, 2020\n\n\nSimonetta Scalvini, Francesco Grossetti, Anna Maria Paganoni, Maria Teresa La Rovere, Roberto F. E. Pedretti, Maria Frigerio\n\n\n\n\n\n\n\nA Multi-State Approach to Patients Affected by Chronic Heart Failure: The Value Added by Administrative Data\n\n\n\npublished\n\n2018\n\nbiostatistics\n\nhealthcare\n\n\n\n\nHealth Care Management Science (2018)\n\n\n\n\n\n\nMay 9, 2017\n\n\nFrancesco Grossetti, Francesca Ieva, Anna Maria Paganoni\n\n\n\n\n\n\n\nHα³: An Hα Imaging Survey of HI-Selected Galaxies from ALFALFA. II. Star Formation Properties of Galaxies in the Virgo Cluster and Surroundings\n\n\n\npublished\n\n2013\n\nastrophysics\n\n\n\n\nAstronomy & Astrophysics (2013)\n\n\n\n\n\n\nMar 13, 2013\n\n\nGiuseppe Gavazzi, Michele Fumagalli, Matteo Fossati, Vincenzo Galardo, Francesco Grossetti, Alessandro Boselli, Riccardo Giovanelli, Martha P. Haynes\n\n\n\n\n\n\n\nHα³: An Hα Imaging Survey of HI-Selected Galaxies from ALFALFA. I. Catalogue in the Local Supercluster\n\n\n\npublished\n\n2012\n\nastrophysics\n\n\n\n\nAstronomy & Astrophysics (2012)\n\n\n\n\n\n\nMay 21, 2012\n\n\nGiuseppe Gavazzi, Michele Fumagalli, Vincenzo Galardo, Francesco Grossetti, Alessandro Boselli, Riccardo Giovanelli, Martha P. Haynes, Silvia Fabello\n\n\n\n\n\nNo matching items"
+    "objectID": "index.html#short-bio",
+    "href": "index.html#short-bio",
+    "title": "Dr. Francesco Grossetti",
+    "section": "Short Bio",
+    "text": "Short Bio\nI am an Assistant Professor of Accounting Analytics at the Department of Accounting at Bocconi University, a Fellow at the Bocconi Institute for Data Science and Analytics, and a member of the Bocconi Digital Transformation and AI Committee.\nI study the text that firms disclose and its relation to the numbers they report, through three questions: what narrative and contractual disclosures add to the numbers; how the form of a disclosure affects how well and how quickly it is processed; and how reliably the constructs we extract from text, with topic models or large language models, are measured. I came to accounting from physics and statistics, and I use natural language processing, machine learning, and computational statistics to build these measures and test them.\nA second strand of my work is deliberately cross-disciplinary, cutting across accounting, marketing, statistics, and computer science. There I treat artificial intelligence and generative AI as objects of study rather than instruments: how large language models behave when asked to measure, judge, or stand in for people, and what researchers can legitimately expect of them — whether general-purpose models rival domain-calibrated ones, and how much of a measure survives the numerical details of the computation behind it. The same methodological impulse runs through my work on diagnostics for topic models, which brings regression-style effect sizes and residual checks to unsupervised text models.\nMy work has appeared in the Review of Accounting Studies, the Journal of Machine Learning Research, the Journal of Accounting and Public Policy, and other outlets.\n\nPositions\n\nAssistant Professor, Department of Accounting, Bocconi University · 2018 – present\nFellow, Bocconi Institute for Data Science and Analytics · 2018 – present\nVisiting Associate Professor (recurrent), NHH, Bergen · 2024 – 2027\nVisiting Assistant Professor, IE University, Madrid · October 2022\nPostdoctoral Fellow, Bocconi University · 2017 – 2018\nResearch Fellow, Politecnico di Milano · 2011 – 2013\n\n\n\nEducation\n\nPh.D. in Applied and Computational Statistics | Politecnico di Milano (MOX) · 2017\nM.Sc. in Astrophysics and Space Physics | Università di Milano-Bicocca\nB.Sc. in Physics | Università di Milano-Bicocca"
   },
   {
-    "objectID": "publications.html#working-papers",
-    "href": "publications.html#working-papers",
-    "title": "Research",
-    "section": "Working papers",
-    "text": "Working papers\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Title\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\nFinTag2Text: Mapping Financial Statement Disclosures with XBRL Data\n\n\n\nworking\n\naccounting\n\nNLP\n\nXBRL\n\ntax\n\n\n\n\nWorking paper — revising for 3rd-round resubmission at European Accounting Review\n\n\n\n\n\n\nCarlyle Burd, Elisa Casi, Francesco Grossetti, Petro Lisowsky\n\n\n\n\n\n\n\nGenerative AI and Human Judgment: Evidence from Earnings Calls\n\n\n\nworking\n\nmachine-learning\n\nLLM\n\nNLP\n\n\n\n\nWorking paper — preparing for submission\n\n\n\n\n\n\nMiles Gietzmann, Francesco Grossetti, Craig M. Lewis\n\n\n\n\n\n\n\nThe Reproducibility of Large Language Model Measures in Accounting Research\n\n\n\nworking\n\naccounting\n\nLLM\n\nNLP\n\nmethods\n\n\n\n\nWorking paper — submitted to the Journal of Accounting Research\n\n\n\n\n\n\nTim Martens, Francesco Grossetti, Claudio Ferrantino\n\n\n\n\n\n\n\nThe Information Content of Loan Contract Disclosures\n\n\n\nworking\n\naccounting\n\nNLP\n\n\n\n\nWorking paper — preparing for submission\n\n\n\n\n\n\nIsabella Brancaccio, Paul Demeré, Francesco Grossetti\n\n\n\n\n\n\n\nGoodness-of-Fit Indices and Diagnostics for Topic Models\n\n\n\nworking\n\nmachine-learning\n\nNLP\n\nmethods\n\n\n\n\nWorking paper — preparing for submission\n\n\n\n\n\n\nCraig M. Lewis, Francesco Grossetti\n\n\n\n\n\nNo matching items"
+    "objectID": "index.html#featured-publications",
+    "href": "index.html#featured-publications",
+    "title": "Dr. Francesco Grossetti",
+    "section": "Featured Publications",
+    "text": "Featured Publications\n\n\n\n\n\nInvestor Distraction and Multi-Dimensional Financial Narrative\n\n\n\nReview of Accounting Studies (2026)\n\n\n\n\n\n\nMar 9, 2026\n\n\n\n\n\n\n\nUsing Narrative Disclosures to Predict Tax Outcomes\n\n\n\nReview of Accounting Studies (2026)\n\n\n\n\n\n\nOct 27, 2025\n\n\n\n\n\n\n\nA Statistical Approach for Optimal Topic Model Identification\n\n\n\nJournal of Machine Learning Research (2022)\n\n\n\n\n\n\nFeb 1, 2022\n\n\n\n\n\nNo matching items\n\nSee all publications →"
   },
   {
-    "objectID": "publications.html#work-in-progress",
-    "href": "publications.html#work-in-progress",
-    "title": "Research",
-    "section": "Work in progress",
-    "text": "Work in progress\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Title\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\nDisclosure Cascade: A Hawkes Process Approach\n\n\n\nwip\n\naccounting\n\nNLP\n\nstochastic-processes\n\n\n\n\nWork in progress\n\n\n\n\n\n\nMiles Gietzmann, Francesco Grossetti\n\n\n\n\n\n\n\nM&A Bankers’ Human Capital: The Role of Expertise, Connections, and Background in Dealmaking\n\n\n\nwip\n\naccounting\n\ncorporate-finance\n\n\n\n\nWork in progress\n\n\n\n\n\n\nAtif Ellahie, Francesco Grossetti, Riccardo Vincenzi\n\n\n\n\n\n\n\nTies That Blind: Social Networks, Pressure, and CEO Wrongdoing\n\n\n\nwip\n\naccounting\n\ngovernance\n\n\n\n\nWork in progress\n\n\n\n\n\n\nLudovica Bullini Orlandi, Antonio De Vito, Paul Demeré, Francesco Grossetti\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "publications.html#books-and-monographs",
-    "href": "publications.html#books-and-monographs",
-    "title": "Research",
-    "section": "Books and monographs",
-    "text": "Books and monographs\n\n\n\n\n\nValue Relevance of Textual Characteristics — Evidence from Annual Reports of U.S. Listed Firms\n\n\n\nSpringer – SIDREA Series in Accounting and Business Administration (2025)\n\n\n\n\n\n\nJan 1, 2025\n\n\nOlga Bogachek, Francesco Grossetti\n\n\n\n\n\n\n\nTax Avoidance Research: Exploring Networks and Dynamics of Global Academic Collaboration\n\n\n\nSpringer – SIDREA Series in Accounting and Business Administration (2024)\n\n\n\n\n\n\nJan 1, 2024\n\n\nAntonio De Vito, Francesco Grossetti\n\n\n\n\n\n\n\nPython for Non-Pythonians: How to Win Over Programming Languages\n\n\n\nBocconi University Press – Egea (2019)\n\n\n\n\n\n\nJan 1, 2019\n\n\nFrancesco Grossetti, Gaia Rubera\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "publications.html#selected-talks",
-    "href": "publications.html#selected-talks",
-    "title": "Research",
-    "section": "Selected talks",
-    "text": "Selected talks\n\n2026 — ECB Digital Talk (invited); 48th EAA Annual Congress (Prague); Hanyang Accounting Research Symposium (Seoul, Korea); NHH Invited Seminar (Bergen); BI Invited Seminar (Oslo).\n2025 — 47th EAA Annual Congress (Rome, discussant).\n2024 — CIVICA Faculty Short Visit Seminar, IE University.\n2023 — EAA Congress (Aalto, Helsinki); University of Padua.\n2022 — EAA Congress (NHH, Bergen); NHH Seminar Series.\n2021 — University of Bologna.\n2020 — Portsmouth Business School.\n2019 — AAA Annual Meeting (San Francisco); IIRAF (Beijing).\n2018 — EAA Congress (Bocconi)."
-  },
-  {
-    "objectID": "publications.html#research-grants",
-    "href": "publications.html#research-grants",
-    "title": "Research",
-    "section": "Research grants",
-    "text": "Research grants\n\n2024–2026 — CIVICA Research Grant. EXECML — Using Machine Learning to Uncover Subjective Incentives in Executive Compensation, with IE University and Stockholm School of Economics. €35,000 (June 2024 – May 2026).\n2024 — CIVICA Faculty Short Visits Program. Optimal Benchmarking for Mutual Fund Performance Evaluation with Natural Language Processing, IE University, Madrid, Spain (March 2024).\n2020–2021 — Bocconi Senior Researchers’ Grant — Co-P.I. Multi-modal Communication in Corporate Reporting: Combining Words and Images in Corporate Disclosure. €9,000 (November 2020 – November 2021).\n2019–2020 — Bocconi Junior Researchers’ Grant — P.I. edgartools: an Open Source Library to Efficiently Collect Financial Filings from SEC EDGAR Database. €8,000 (May 2019 – May 2020)."
-  },
-  {
-    "objectID": "publications/wp-loan-contract-disclosures.html",
-    "href": "publications/wp-loan-contract-disclosures.html",
-    "title": "The Information Content of Loan Contract Disclosures",
-    "section": "",
-    "text": "We examine whether publicly disclosed loan contracts contain information that can be used by corporate stakeholders to predict borrower outcomes. Loan contracts are the result of negotiations between informed parties after extensive due diligence, but strategic disclosure incentives and reliance on boilerplate language may limit their usefulness to stakeholders. Using natural language processing techniques applied to a large sample of SEC-filed loan contracts, we find that contract terms and language, particularly contract discussion topics, contain incremental predictive information about future borrower performance, investment, bankruptcy risk, and stock return volatility. However, we also find evidence that loan con- tract topics are associated with future stock returns and analyst forecast errors, suggesting that many corporate stakeholders struggle to effectively process and use this information in a timely manner. Our results indicate that loan contracts contain substantial information content of value to many corporate stakeholders and highlight the richness of the text in loan contracts."
-  },
-  {
-    "objectID": "publications/wp-loan-contract-disclosures.html#abstract",
-    "href": "publications/wp-loan-contract-disclosures.html#abstract",
-    "title": "The Information Content of Loan Contract Disclosures",
-    "section": "",
-    "text": "We examine whether publicly disclosed loan contracts contain information that can be used by corporate stakeholders to predict borrower outcomes. Loan contracts are the result of negotiations between informed parties after extensive due diligence, but strategic disclosure incentives and reliance on boilerplate language may limit their usefulness to stakeholders. Using natural language processing techniques applied to a large sample of SEC-filed loan contracts, we find that contract terms and language, particularly contract discussion topics, contain incremental predictive information about future borrower performance, investment, bankruptcy risk, and stock return volatility. However, we also find evidence that loan con- tract topics are associated with future stock returns and analyst forecast errors, suggesting that many corporate stakeholders struggle to effectively process and use this information in a timely manner. Our results indicate that loan contracts contain substantial information content of value to many corporate stakeholders and highlight the richness of the text in loan contracts."
-  },
-  {
-    "objectID": "publications/wp-loan-contract-disclosures.html#citation",
-    "href": "publications/wp-loan-contract-disclosures.html#citation",
-    "title": "The Information Content of Loan Contract Disclosures",
-    "section": "Citation",
-    "text": "Citation\nBrancaccio, I., Demeré, P., & Grossetti, F. (work in progress). The Information Content of Loan Contract Disclosures."
-  },
-  {
-    "objectID": "publications/wp-loan-contract-disclosures.html#bibtex",
-    "href": "publications/wp-loan-contract-disclosures.html#bibtex",
-    "title": "The Information Content of Loan Contract Disclosures",
-    "section": "BibTeX",
-    "text": "BibTeX\n@unpublished{brancaccio_loan_contract,\n  title  = {The Information Content of Loan Contract Disclosures},\n  author = {Brancaccio, Isabella and Demer{\\'e}, Paul and Grossetti, Francesco},\n  note   = {Working paper, preparing for submission},\n  year   = {2025}\n}"
+    "objectID": "index.html#featured-code",
+    "href": "index.html#featured-code",
+    "title": "Dr. Francesco Grossetti",
+    "section": "Featured Code",
+    "text": "Featured Code\n\n\n\n\n\n\n\nNLPstudio\n\n\nScalable, reproducible NLP workflows in R — corpus preparation, dictionaries, readability, similarity, and a consistent topic-model API across backends. Built on…\n\n\n\n\n\n\n\n\n\nOpTop\n\n\nParametric tests to identify the optimal number of topics from a pool of LDA models, plus diagnostics for topic stability and redundancy. Companion code to Lewis & Grossetti…\n\n\n\n\n\nNo matching items\n\nSee all projects →"
   },
   {
     "objectID": "publications/wp-llm-reproducibility.html",
@@ -147,32 +63,200 @@
     "text": "BibTeX\n@unpublished{martens2026reproducibility,\n  title  = {The Reproducibility of Large Language Model Measures in Accounting Research},\n  author = {Martens, Tim and Grossetti, Francesco and Ferrantino, Claudio},\n  note   = {Working paper, submitted to the Journal of Accounting Research},\n  year   = {2026}\n}"
   },
   {
-    "objectID": "publications/2021-blockchain-accounting.html",
-    "href": "publications/2021-blockchain-accounting.html",
-    "title": "Blockchain and Other Distributed Ledger Technologies: Where Is the Accounting?",
+    "objectID": "publications/2026-narrative-tax-outcomes.html",
+    "href": "publications/2026-narrative-tax-outcomes.html",
+    "title": "Using Narrative Disclosures to Predict Tax Outcomes",
     "section": "",
-    "text": "DOI"
+    "text": "PDF | DOI"
   },
   {
-    "objectID": "publications/2021-blockchain-accounting.html#abstract",
-    "href": "publications/2021-blockchain-accounting.html#abstract",
-    "title": "Blockchain and Other Distributed Ledger Technologies: Where Is the Accounting?",
+    "objectID": "publications/2026-narrative-tax-outcomes.html#abstract",
+    "href": "publications/2026-narrative-tax-outcomes.html#abstract",
+    "title": "Using Narrative Disclosures to Predict Tax Outcomes",
     "section": "Abstract",
-    "text": "Abstract\nIn a recent survey of academic research, Fintech-related topics — broadly classified as crypto-currency studies — were by far the most researched topics in the social sciences. However, we have observed that, perhaps surprisingly, even though crypto-currencies rely on a distributed accounting ledger technology, relatively few of those studies were conducted by accounting academics. While some of the features of a system like Bitcoin do not necessarily rely on a traditional accounting knowledge, this knowledge is key in designing effective real-world distributed systems. The article discusses how an accounting perspective is essential for understanding the implications of blockchain and other distributed ledger technologies, including smart contracting, auditability, and the architectural choices required to build accounting-grade distributed systems."
+    "text": "Abstract\nWe examine whether narrative discussion in financial disclosures can help corporate stakeholders better predict tax outcomes. To measure qualitative discussion, we use topic modeling analysis to create measures of the thematic content of 10-K disclosures. We find that qualitative discussion in financial disclosures can substantially improve prediction of tax outcomes in in- and out-of-sample tests. We also find that prediction-relevant discussion is distributed throughout the 10-K, supporting that disclosures should be analyzed holistically rather than examining only limited pieces of larger disclosures. Further, we find that analysts often do not use this information effectively, resulting in predictable and economically meaningful forecast errors. These findings illustrate the wealth of qualitative information in 10-K disclosures for stakeholders concerned about tax outcomes and offer a practical approach to examining qualitative disclosures and using them to predict tax outcomes."
   },
   {
-    "objectID": "publications/2021-blockchain-accounting.html#citation",
-    "href": "publications/2021-blockchain-accounting.html#citation",
-    "title": "Blockchain and Other Distributed Ledger Technologies: Where Is the Accounting?",
+    "objectID": "publications/2026-narrative-tax-outcomes.html#citation",
+    "href": "publications/2026-narrative-tax-outcomes.html#citation",
+    "title": "Using Narrative Disclosures to Predict Tax Outcomes",
     "section": "Citation",
-    "text": "Citation\nGietzmann, M. & Grossetti, F. (2021). Blockchain and Other Distributed Ledger Technologies: Where Is the Accounting? Journal of Accounting and Public Policy, 40(5), 106881."
+    "text": "Citation\nBogachek, O., De Vito, A., Demeré, P. & Grossetti, F. (2026). Using Narrative Disclosures to Predict Tax Outcomes. Review of Accounting Studies, 31, 374–412."
   },
   {
-    "objectID": "publications/2021-blockchain-accounting.html#bibtex",
-    "href": "publications/2021-blockchain-accounting.html#bibtex",
-    "title": "Blockchain and Other Distributed Ledger Technologies: Where Is the Accounting?",
+    "objectID": "publications/2026-narrative-tax-outcomes.html#bibtex",
+    "href": "publications/2026-narrative-tax-outcomes.html#bibtex",
+    "title": "Using Narrative Disclosures to Predict Tax Outcomes",
     "section": "BibTeX",
-    "text": "BibTeX\n@article{gietzmann2021blockchain,\n  title   = {Blockchain and Other Distributed Ledger Technologies: Where Is the Accounting?},\n  author  = {Gietzmann, Miles and Grossetti, Francesco},\n  journal = {Journal of Accounting and Public Policy},\n  volume  = {40},\n  number  = {5},\n  pages   = {106881},\n  year    = {2021},\n  doi     = {10.1016/j.jaccpubpol.2021.106881}\n}"
+    "text": "BibTeX\n@article{bogachek2026narrative,\n  title   = {Using Narrative Disclosures to Predict Tax Outcomes},\n  author  = {Bogachek, Olga and De Vito, Antonio and Demer{\\'e}, Paul and Grossetti, Francesco},\n  journal = {Review of Accounting Studies},\n  volume  = {31},\n  pages   = {374--412},\n  year    = {2026},\n  doi     = {10.1007/s11142-025-09914-3}\n}"
+  },
+  {
+    "objectID": "publications/wp-day-in-the-life.html",
+    "href": "publications/wp-day-in-the-life.html",
+    "title": "A Day in the Life: Mapping Brand DNA and Local Identities Through Multimodal User-Generated Content",
+    "section": "",
+    "text": "Abstract forthcoming."
+  },
+  {
+    "objectID": "publications/wp-day-in-the-life.html#abstract",
+    "href": "publications/wp-day-in-the-life.html#abstract",
+    "title": "A Day in the Life: Mapping Brand DNA and Local Identities Through Multimodal User-Generated Content",
+    "section": "",
+    "text": "Abstract forthcoming."
+  },
+  {
+    "objectID": "publications/wp-day-in-the-life.html#citation",
+    "href": "publications/wp-day-in-the-life.html#citation",
+    "title": "A Day in the Life: Mapping Brand DNA and Local Identities Through Multimodal User-Generated Content",
+    "section": "Citation",
+    "text": "Citation\nCaprara, M., Cillo, P., Grossetti, F. & Rubera, G. (2026). A Day in the Life: Mapping Brand DNA and Local Identities Through Multimodal User-Generated Content. Working paper."
+  },
+  {
+    "objectID": "publications/wp-day-in-the-life.html#bibtex",
+    "href": "publications/wp-day-in-the-life.html#bibtex",
+    "title": "A Day in the Life: Mapping Brand DNA and Local Identities Through Multimodal User-Generated Content",
+    "section": "BibTeX",
+    "text": "BibTeX\n@unpublished{caprara2026day,\n  title  = {A Day in the Life: Mapping Brand {DNA} and Local Identities Through Multimodal User-Generated Content},\n  author = {Caprara, Margherita and Cillo, Paola and Grossetti, Francesco and Rubera, Gaia},\n  note   = {Working paper, under revision},\n  year   = {2026}\n}"
+  },
+  {
+    "objectID": "publications/2018-rotator-cuff.html",
+    "href": "publications/2018-rotator-cuff.html",
+    "title": "Functional Recovery After Rotator Cuff Repair: The Role of Biceps Surgery",
+    "section": "",
+    "text": "DOI | PubMed"
+  },
+  {
+    "objectID": "publications/2018-rotator-cuff.html#summary",
+    "href": "publications/2018-rotator-cuff.html#summary",
+    "title": "Functional Recovery After Rotator Cuff Repair: The Role of Biceps Surgery",
+    "section": "Summary",
+    "text": "Summary\nThis prospective study asks whether having biceps tendon surgery together with a rotator cuff repair slows the recovery of the shoulder. We follow 93 patients through rehabilitation and compare those who had both procedures with those who had the cuff repair alone. Shoulder function, measured with the Constant score, is lower in the first group both at the end of rehabilitation and six months after surgery."
+  },
+  {
+    "objectID": "publications/2018-rotator-cuff.html#citation",
+    "href": "publications/2018-rotator-cuff.html#citation",
+    "title": "Functional Recovery After Rotator Cuff Repair: The Role of Biceps Surgery",
+    "section": "Citation",
+    "text": "Citation\nGialanella, B., Grossetti, F., Mazza, M., Danna, L. & Comini, L. (2018). Functional Recovery After Rotator Cuff Repair: The Role of Biceps Surgery. Journal of Sport Rehabilitation, 27(1), 83–93."
+  },
+  {
+    "objectID": "publications/2018-rotator-cuff.html#bibtex",
+    "href": "publications/2018-rotator-cuff.html#bibtex",
+    "title": "Functional Recovery After Rotator Cuff Repair: The Role of Biceps Surgery",
+    "section": "BibTeX",
+    "text": "BibTeX\n@article{gialanella2018functional,\n  title   = {Functional Recovery After Rotator Cuff Repair: The Role of Biceps Surgery},\n  author  = {Gialanella, Bernardo and Grossetti, Francesco and Mazza, Marina and Danna, Laura and Comini, Laura},\n  journal = {Journal of Sport Rehabilitation},\n  volume  = {27},\n  number  = {1},\n  pages   = {83--93},\n  year    = {2018},\n  doi     = {10.1123/jsr.2015-0055}\n}"
+  },
+  {
+    "objectID": "publications/2018-multistate-readmissions.html",
+    "href": "publications/2018-multistate-readmissions.html",
+    "title": "A Multi-State Approach to Patients Affected by Chronic Heart Failure: The Value Added by Administrative Data",
+    "section": "",
+    "text": "DOI | PubMed | Code"
+  },
+  {
+    "objectID": "publications/2018-multistate-readmissions.html#abstract",
+    "href": "publications/2018-multistate-readmissions.html#abstract",
+    "title": "A Multi-State Approach to Patients Affected by Chronic Heart Failure: The Value Added by Administrative Data",
+    "section": "Abstract",
+    "text": "Abstract\nHealthcare administrative databases are becoming more and more important and reliable sources of clinical and epidemiological information, and are able to track several interactions between a patient and the public healthcare system. This study uses data extracted from the administrative data warehouse of Regione Lombardia, a region in northern Italy, with the aim of providing a description of the epidemiology of Heart Failure patients at the regional level, profiling health service utilization over time, and investigating variations in patient care according to geographic area and socio-demographic characteristics. We apply multi-state models to estimate transition probabilities between admission, discharge, and death states while adjusting for state-dependent covariates. The analysis examines the effects of pharmacological and outpatient care covariates on patients’ readmissions and death, representing an early Italian investigation into factors influencing hospitalization and mortality outcomes in heart failure patients."
+  },
+  {
+    "objectID": "publications/2018-multistate-readmissions.html#citation",
+    "href": "publications/2018-multistate-readmissions.html#citation",
+    "title": "A Multi-State Approach to Patients Affected by Chronic Heart Failure: The Value Added by Administrative Data",
+    "section": "Citation",
+    "text": "Citation\nGrossetti, F., Ieva, F. & Paganoni, A. M. (2018). A Multi-State Approach to Patients Affected by Chronic Heart Failure: The Value Added by Administrative Data. Health Care Management Science, 21, 281–291."
+  },
+  {
+    "objectID": "publications/2018-multistate-readmissions.html#bibtex",
+    "href": "publications/2018-multistate-readmissions.html#bibtex",
+    "title": "A Multi-State Approach to Patients Affected by Chronic Heart Failure: The Value Added by Administrative Data",
+    "section": "BibTeX",
+    "text": "BibTeX\n@article{grossetti2018multistate,\n  title   = {A Multi-State Approach to Patients Affected by Chronic Heart Failure: The Value Added by Administrative Data},\n  author  = {Grossetti, Francesco and Ieva, Francesca and Paganoni, Anna Maria},\n  journal = {Health Care Management Science},\n  volume  = {21},\n  number  = {2},\n  pages   = {281--291},\n  year    = {2018},\n  doi     = {10.1007/s10729-017-9400-z}\n}"
+  },
+  {
+    "objectID": "publications/wp-fintag2text.html",
+    "href": "publications/wp-fintag2text.html",
+    "title": "FinTag2Text: Mapping Financial Statement Disclosures with XBRL Data",
+    "section": "",
+    "text": "SSRN"
+  },
+  {
+    "objectID": "publications/wp-fintag2text.html#abstract",
+    "href": "publications/wp-fintag2text.html#abstract",
+    "title": "FinTag2Text: Mapping Financial Statement Disclosures with XBRL Data",
+    "section": "Abstract",
+    "text": "Abstract\nWe introduce a novel firm-level measure, “Discussed Numbers,” to quantify explicit numeric–narrative linkages in financial statement disclosures. Our measure identifies instances where firms explicitly reference reported numbers, as identified through XBRL tags, within the narrative portions of their 10-K filings. Focusing specifically on tax-related disclosures, we find that a greater volume of discussed numbers is associated with improved analyst forecasts of effective tax rates (ETRs), evidenced by increased ETR forecast accuracy and reduced ETR forecast dispersion. Further, the discussion of complex tax items — such as FIN 48 unrecognized tax benefits, deferred taxes, and valuation allowance — are particularly helpful for analysts forecasting ETRs. Importantly, these benefits persist beyond those related to numeric disclosure volume or narrative length alone. Additionally, firms provide greater discussion of tax numbers when facing higher GAAP ETRs and greater materiality of complex tax accounts. Overall, our findings suggest that explicitly linking numerical disclosures with their related narrative enhances the informativeness of financial statements for capital market participants. Our methodology leveraging SEC-standardized XBRL data is transparent and highly replicable, providing a useful tool for future research in linking numbers to narrative."
+  },
+  {
+    "objectID": "publications/wp-fintag2text.html#citation",
+    "href": "publications/wp-fintag2text.html#citation",
+    "title": "FinTag2Text: Mapping Financial Statement Disclosures with XBRL Data",
+    "section": "Citation",
+    "text": "Citation\nBurd, C., Casi, E., Grossetti, F. & Lisowsky, P. (2025). FinTag2Text: Mapping Financial Statement Disclosures with XBRL Data. Working paper, SSRN 4070703."
+  },
+  {
+    "objectID": "publications/wp-fintag2text.html#bibtex",
+    "href": "publications/wp-fintag2text.html#bibtex",
+    "title": "FinTag2Text: Mapping Financial Statement Disclosures with XBRL Data",
+    "section": "BibTeX",
+    "text": "BibTeX\n@unpublished{burd2025fintag2text,\n  title  = {FinTag2Text: Mapping Financial Statement Disclosures with XBRL Data},\n  author = {Burd, Carlyle and Casi, Elisa and Grossetti, Francesco and Lisowsky, Petro},\n  note   = {Working paper, revising for 3rd-round resubmission at European Accounting Review. SSRN 4070703},\n  year   = {2025}\n}"
+  },
+  {
+    "objectID": "publications/2026-investor-distraction.html",
+    "href": "publications/2026-investor-distraction.html",
+    "title": "Investor Distraction and Multi-Dimensional Financial Narrative",
+    "section": "",
+    "text": "PDF | DOI | Code"
+  },
+  {
+    "objectID": "publications/2026-investor-distraction.html#abstract",
+    "href": "publications/2026-investor-distraction.html#abstract",
+    "title": "Investor Distraction and Multi-Dimensional Financial Narrative",
+    "section": "Abstract",
+    "text": "Abstract\nThis paper investigates how institutional investor distraction affects the assimilation of narrative content in the MD&A section of the 10-K filing. We introduce the Aggregate Attribute Index (\\(AAI\\)) and an alternative formulation (\\(AltAAI\\)), which capture linguistic features beyond tone to provide a broader measure of corporate narrative richness. Using machine learning and natural language processing, we analyze U.S. firms that follow a staggered reporting strategy, releasing quantitative results before full narrative disclosures. This design isolates the incremental effects of complex language when other portfolio events distract investors. We find that narrative complexity does not trigger short-term return responses but significantly affects stock prices over longer horizons. Complexity moderates how and when attention-constrained investors adjust prices. These effects are not captured by dictionary-based tone or readability metrics, underscoring the distinct role of multi-dimensional attributes in shaping delayed market reactions and price discovery."
+  },
+  {
+    "objectID": "publications/2026-investor-distraction.html#citation",
+    "href": "publications/2026-investor-distraction.html#citation",
+    "title": "Investor Distraction and Multi-Dimensional Financial Narrative",
+    "section": "Citation",
+    "text": "Citation\nGietzmann, M., Grossetti, F. & Lewis, C. M. (2026). Investor Distraction and Multi-Dimensional Financial Narrative. Review of Accounting Studies, 31, 334–373."
+  },
+  {
+    "objectID": "publications/2026-investor-distraction.html#bibtex",
+    "href": "publications/2026-investor-distraction.html#bibtex",
+    "title": "Investor Distraction and Multi-Dimensional Financial Narrative",
+    "section": "BibTeX",
+    "text": "BibTeX\n@article{gietzmann2026investor,\n  title   = {Investor Distraction and Multi-Dimensional Financial Narrative},\n  author  = {Gietzmann, Miles and Grossetti, Francesco and Lewis, Craig M.},\n  journal = {Review of Accounting Studies},\n  volume  = {31},\n  pages   = {334--373},\n  year    = {2026},\n  doi     = {10.1007/s11142-026-09950-7}\n}"
+  },
+  {
+    "objectID": "publications/2019-cardiac-rehab.html",
+    "href": "publications/2019-cardiac-rehab.html",
+    "title": "Impact of In-Hospital Cardiac Rehabilitation on Mortality and Readmissions in Heart Failure: A Population Study in Lombardy, Italy, from 2005 to 2012",
+    "section": "",
+    "text": "DOI | PubMed"
+  },
+  {
+    "objectID": "publications/2019-cardiac-rehab.html#abstract",
+    "href": "publications/2019-cardiac-rehab.html#abstract",
+    "title": "Impact of In-Hospital Cardiac Rehabilitation on Mortality and Readmissions in Heart Failure: A Population Study in Lombardy, Italy, from 2005 to 2012",
+    "section": "Abstract",
+    "text": "Abstract\nAims. The 2016 European guidelines for the diagnosis and treatment of heart failure classified cardiac rehabilitation as a mandatory class I intervention. The aim of this study was to evaluate, in a large heart failure population, the impact of in-hospital cardiac rehabilitation on mortality and rehospitalisations.\nMethods and results. Patients with a new diagnosis of heart failure between 2005 and 2012 were identified from the Lombardy region healthcare administrative database. Two groups were compared: patients receiving only acute care hospitalisation (group A) versus patients admitted to an in-hospital cardiac rehabilitation program after the index event (group B). Hospitalisations, mortality, readmissions, drug prescriptions, and outpatient visits were analysed. Total mortality was 30% in group A versus 29% in group B. At Cox and logistic regression analyses, after adjustment for covariates, group B had a significantly lower risk of mortality (hazard ratio 0.5768, 95% confidence interval 0.5650–0.5888, P &lt; 0.0001) and readmissions (0.7997, 0.7758–0.8244, P &lt; 0.0001) than group A.\nConclusion. This study showed in a large population of heart failure patients that in-hospital cardiac rehabilitation is associated with a reduction of all-cause mortality and rehospitalisations in heart failure."
+  },
+  {
+    "objectID": "publications/2019-cardiac-rehab.html#citation",
+    "href": "publications/2019-cardiac-rehab.html#citation",
+    "title": "Impact of In-Hospital Cardiac Rehabilitation on Mortality and Readmissions in Heart Failure: A Population Study in Lombardy, Italy, from 2005 to 2012",
+    "section": "Citation",
+    "text": "Citation\nScalvini, S., Grossetti, F., Paganoni, A. M., La Rovere, M. T., Pedretti, R. F. E. & Frigerio, M. (2019). Impact of In-Hospital Cardiac Rehabilitation on Mortality and Readmissions in Heart Failure: A Population Study in Lombardy, Italy, from 2005 to 2012. European Journal of Preventive Cardiology, 26, 808–817."
+  },
+  {
+    "objectID": "publications/2019-cardiac-rehab.html#bibtex",
+    "href": "publications/2019-cardiac-rehab.html#bibtex",
+    "title": "Impact of In-Hospital Cardiac Rehabilitation on Mortality and Readmissions in Heart Failure: A Population Study in Lombardy, Italy, from 2005 to 2012",
+    "section": "BibTeX",
+    "text": "BibTeX\n@article{scalvini2019cardiac,\n  title   = {Impact of In-Hospital Cardiac Rehabilitation on Mortality and Readmissions in Heart Failure: A Population Study in Lombardy, Italy, from 2005 to 2012},\n  author  = {Scalvini, Simonetta and Grossetti, Francesco and Paganoni, Anna Maria and La Rovere, Maria Teresa and Pedretti, Roberto F. E. and Frigerio, Maria},\n  journal = {European Journal of Preventive Cardiology},\n  volume  = {26},\n  number  = {8},\n  pages   = {808--817},\n  year    = {2019},\n  doi     = {10.1177/2047487319833512}\n}"
   },
   {
     "objectID": "publications/book-python-2019.html",
@@ -201,6 +285,62 @@
     "title": "Python for Non-Pythonians: How to Win Over Programming Languages",
     "section": "BibTeX",
     "text": "BibTeX\n@book{grossetti2019python,\n  title     = {Python for Non-Pythonians: How to Win Over Programming Languages},\n  author    = {Grossetti, Francesco and Rubera, Gaia},\n  publisher = {Bocconi University Press -- Egea},\n  year      = {2019}\n}"
+  },
+  {
+    "objectID": "publications/2023-words-and-numbers.html",
+    "href": "publications/2023-words-and-numbers.html",
+    "title": "Words and Numbers: A Disagreement Story from Post-Earnings Announcement Return and Volume Patterns",
+    "section": "",
+    "text": "DOI"
+  },
+  {
+    "objectID": "publications/2023-words-and-numbers.html#abstract",
+    "href": "publications/2023-words-and-numbers.html#abstract",
+    "title": "Words and Numbers: A Disagreement Story from Post-Earnings Announcement Return and Volume Patterns",
+    "section": "Abstract",
+    "text": "Abstract\nWe examine whether disclosure readability affects investor disagreement following earnings announcements. Analyzing annual announcements by U.S.-listed firms between 2007 and 2018, we find that firms with lower disclosure readability experience higher unexplained trade volume and abnormal volatility after the announcement, consistent with low readability generating investor disagreement. We also show that financial analysts help alleviate the disagreement induced by low readability. Moreover, we document that low readability is unassociated with post-announcement returns, indicating that readability-driven disagreement spurs unexplained trade volume and volatility without affecting the aggregate market valuation. Overall, the results suggest that low disclosure readability increases stock-market investor disagreement."
+  },
+  {
+    "objectID": "publications/2023-words-and-numbers.html#citation",
+    "href": "publications/2023-words-and-numbers.html#citation",
+    "title": "Words and Numbers: A Disagreement Story from Post-Earnings Announcement Return and Volume Patterns",
+    "section": "Citation",
+    "text": "Citation\nD’Augusta, C., De Vito, A. & Grossetti, F. (2023). Words and Numbers: A Disagreement Story from Post-Earnings Announcement Return and Volume Patterns. Finance Research Letters, 54, 103694."
+  },
+  {
+    "objectID": "publications/2023-words-and-numbers.html#bibtex",
+    "href": "publications/2023-words-and-numbers.html#bibtex",
+    "title": "Words and Numbers: A Disagreement Story from Post-Earnings Announcement Return and Volume Patterns",
+    "section": "BibTeX",
+    "text": "BibTeX\n@article{daugusta2023words,\n  title   = {Words and Numbers: A Disagreement Story from Post-Earnings Announcement Return and Volume Patterns},\n  author  = {D'Augusta, Carlo and De Vito, Antonio and Grossetti, Francesco},\n  journal = {Finance Research Letters},\n  volume  = {54},\n  pages   = {103694},\n  year    = {2023},\n  doi     = {10.1016/j.frl.2023.103694}\n}"
+  },
+  {
+    "objectID": "publications/wip-loan-amendments.html",
+    "href": "publications/wip-loan-amendments.html",
+    "title": "The Textual Origins of Loan Contract Amendments",
+    "section": "",
+    "text": "Abstract forthcoming."
+  },
+  {
+    "objectID": "publications/wip-loan-amendments.html#abstract",
+    "href": "publications/wip-loan-amendments.html#abstract",
+    "title": "The Textual Origins of Loan Contract Amendments",
+    "section": "",
+    "text": "Abstract forthcoming."
+  },
+  {
+    "objectID": "publications/wip-loan-amendments.html#citation",
+    "href": "publications/wip-loan-amendments.html#citation",
+    "title": "The Textual Origins of Loan Contract Amendments",
+    "section": "Citation",
+    "text": "Citation\nBrancaccio, I., Demeré, P. & Grossetti, F. (work in progress). The Textual Origins of Loan Contract Amendments."
+  },
+  {
+    "objectID": "publications/wip-loan-amendments.html#bibtex",
+    "href": "publications/wip-loan-amendments.html#bibtex",
+    "title": "The Textual Origins of Loan Contract Amendments",
+    "section": "BibTeX",
+    "text": "BibTeX\n@unpublished{brancaccio_loan_amendments,\n  title  = {The Textual Origins of Loan Contract Amendments},\n  author = {Brancaccio, Isabella and Demer{\\'e}, Paul and Grossetti, Francesco},\n  note   = {Work in progress},\n  year   = {2026}\n}"
   },
   {
     "objectID": "publications/2012-halpha3-i.html",
@@ -259,34 +399,6 @@
     "text": "BibTeX\n@article{bogachek2024risk,\n  title   = {Risk Guidance and Anti-Corruption Language: Evidence from Corporate Codes of Conduct},\n  author  = {Bogachek, Olga and Gietzmann, Miles and Grossetti, Francesco},\n  journal = {Journal of Risk Research},\n  volume  = {27},\n  number  = {7},\n  pages   = {735--769},\n  year    = {2024},\n  doi     = {10.1080/13669877.2023.2181857}\n}"
   },
   {
-    "objectID": "publications/2026-narrative-tax-outcomes.html",
-    "href": "publications/2026-narrative-tax-outcomes.html",
-    "title": "Using Narrative Disclosures to Predict Tax Outcomes",
-    "section": "",
-    "text": "PDF | DOI"
-  },
-  {
-    "objectID": "publications/2026-narrative-tax-outcomes.html#abstract",
-    "href": "publications/2026-narrative-tax-outcomes.html#abstract",
-    "title": "Using Narrative Disclosures to Predict Tax Outcomes",
-    "section": "Abstract",
-    "text": "Abstract\nWe examine whether narrative discussion in financial disclosures can help corporate stakeholders better predict tax outcomes. To measure qualitative discussion, we use topic modeling analysis to create measures of the thematic content of 10-K disclosures. We find that qualitative discussion in financial disclosures can substantially improve prediction of tax outcomes in in- and out-of-sample tests. We also find that prediction-relevant discussion is distributed throughout the 10-K, supporting that disclosures should be analyzed holistically rather than examining only limited pieces of larger disclosures. Further, we find that analysts often do not use this information effectively, resulting in predictable and economically meaningful forecast errors. These findings illustrate the wealth of qualitative information in 10-K disclosures for stakeholders concerned about tax outcomes and offer a practical approach to examining qualitative disclosures and using them to predict tax outcomes."
-  },
-  {
-    "objectID": "publications/2026-narrative-tax-outcomes.html#citation",
-    "href": "publications/2026-narrative-tax-outcomes.html#citation",
-    "title": "Using Narrative Disclosures to Predict Tax Outcomes",
-    "section": "Citation",
-    "text": "Citation\nBogachek, O., De Vito, A., Demeré, P. & Grossetti, F. (2026). Using Narrative Disclosures to Predict Tax Outcomes. Review of Accounting Studies, 31, 374–412."
-  },
-  {
-    "objectID": "publications/2026-narrative-tax-outcomes.html#bibtex",
-    "href": "publications/2026-narrative-tax-outcomes.html#bibtex",
-    "title": "Using Narrative Disclosures to Predict Tax Outcomes",
-    "section": "BibTeX",
-    "text": "BibTeX\n@article{bogachek2026narrative,\n  title   = {Using Narrative Disclosures to Predict Tax Outcomes},\n  author  = {Bogachek, Olga and De Vito, Antonio and Demer{\\'e}, Paul and Grossetti, Francesco},\n  journal = {Review of Accounting Studies},\n  volume  = {31},\n  pages   = {374--412},\n  year    = {2026},\n  doi     = {10.1007/s11142-025-09914-3}\n}"
-  },
-  {
     "objectID": "publications/wip-disclosure-cascade.html",
     "href": "publications/wip-disclosure-cascade.html",
     "title": "Disclosure Cascade: A Hawkes Process Approach",
@@ -313,6 +425,146 @@
     "title": "Disclosure Cascade: A Hawkes Process Approach",
     "section": "BibTeX",
     "text": "BibTeX\n@unpublished{gietzmann_disclosure_cascade,\n  title  = {Disclosure Cascade: A {Hawkes} Process Approach},\n  author = {Gietzmann, Miles and Grossetti, Francesco},\n  note   = {Work in progress},\n  year   = {2025}\n}"
+  },
+  {
+    "objectID": "publications/wp-human-touch-llm.html",
+    "href": "publications/wp-human-touch-llm.html",
+    "title": "Generative AI and Human Judgment: Evidence from Earnings Calls",
+    "section": "",
+    "text": "Large language models (LLMs) that replace experts in reading corporate disclosures are validated by agreement with human labels. We test whether agreement implies that an LLM captures the information in expert judgment. Experts and eighteen configurations of two LLMs label the same earnings-call sentences on five attributes, and identical classifiers turn the labels into measures for 164,000 calls. The LLMs agree with experts as closely as experts agree among themselves, and their sentiment measures explain announcement returns at least as well. Yet on specificity, directness, and aggressiveness, the expert-based measure is associated with a 52 basis-point higher return per standard deviation beyond all eighteen LLM measures. Moreover, the largest LLM we examine does not narrow the gap. Anchoring the scales of the LLMs to a few hundred expert labels removes most of the gap. Agreement thus establishes convergence with human labels, not validity, and professional judgment remains valuable as the anchor for scoring narratives.\nAn earlier version of this paper was titled “It’s the Human Touch! Performance of Large Language Models in Highly-Specific Domains”."
+  },
+  {
+    "objectID": "publications/wp-human-touch-llm.html#abstract",
+    "href": "publications/wp-human-touch-llm.html#abstract",
+    "title": "Generative AI and Human Judgment: Evidence from Earnings Calls",
+    "section": "",
+    "text": "Large language models (LLMs) that replace experts in reading corporate disclosures are validated by agreement with human labels. We test whether agreement implies that an LLM captures the information in expert judgment. Experts and eighteen configurations of two LLMs label the same earnings-call sentences on five attributes, and identical classifiers turn the labels into measures for 164,000 calls. The LLMs agree with experts as closely as experts agree among themselves, and their sentiment measures explain announcement returns at least as well. Yet on specificity, directness, and aggressiveness, the expert-based measure is associated with a 52 basis-point higher return per standard deviation beyond all eighteen LLM measures. Moreover, the largest LLM we examine does not narrow the gap. Anchoring the scales of the LLMs to a few hundred expert labels removes most of the gap. Agreement thus establishes convergence with human labels, not validity, and professional judgment remains valuable as the anchor for scoring narratives.\nAn earlier version of this paper was titled “It’s the Human Touch! Performance of Large Language Models in Highly-Specific Domains”."
+  },
+  {
+    "objectID": "publications/wp-human-touch-llm.html#citation",
+    "href": "publications/wp-human-touch-llm.html#citation",
+    "title": "Generative AI and Human Judgment: Evidence from Earnings Calls",
+    "section": "Citation",
+    "text": "Citation\nGietzmann, M., Grossetti, F. & Lewis, C. M. (2026). Generative AI and Human Judgment: Evidence from Earnings Calls. Working paper."
+  },
+  {
+    "objectID": "publications/wp-human-touch-llm.html#bibtex",
+    "href": "publications/wp-human-touch-llm.html#bibtex",
+    "title": "Generative AI and Human Judgment: Evidence from Earnings Calls",
+    "section": "BibTeX",
+    "text": "BibTeX\n@unpublished{gietzmann2026generative,\n  title  = {Generative {AI} and Human Judgment: Evidence from Earnings Calls},\n  author = {Gietzmann, Miles and Grossetti, Francesco and Lewis, Craig M.},\n  note   = {Working paper, preparing for submission},\n  year   = {2026}\n}"
+  },
+  {
+    "objectID": "publications/wp-loan-contract-disclosures.html",
+    "href": "publications/wp-loan-contract-disclosures.html",
+    "title": "The Information Content of Loan Contract Disclosures",
+    "section": "",
+    "text": "We examine whether publicly disclosed loan contracts contain information that can be used by corporate stakeholders to predict borrower outcomes. Loan contracts are the result of negotiations between informed parties after extensive due diligence, but strategic disclosure incentives and reliance on boilerplate language may limit their usefulness to stakeholders. Using natural language processing techniques applied to a large sample of SEC-filed loan contracts, we find that contract terms and language, particularly contract discussion topics, contain incremental predictive information about future borrower performance, investment, bankruptcy risk, and stock return volatility. However, we also find evidence that loan con- tract topics are associated with future stock returns and analyst forecast errors, suggesting that many corporate stakeholders struggle to effectively process and use this information in a timely manner. Our results indicate that loan contracts contain substantial information content of value to many corporate stakeholders and highlight the richness of the text in loan contracts."
+  },
+  {
+    "objectID": "publications/wp-loan-contract-disclosures.html#abstract",
+    "href": "publications/wp-loan-contract-disclosures.html#abstract",
+    "title": "The Information Content of Loan Contract Disclosures",
+    "section": "",
+    "text": "We examine whether publicly disclosed loan contracts contain information that can be used by corporate stakeholders to predict borrower outcomes. Loan contracts are the result of negotiations between informed parties after extensive due diligence, but strategic disclosure incentives and reliance on boilerplate language may limit their usefulness to stakeholders. Using natural language processing techniques applied to a large sample of SEC-filed loan contracts, we find that contract terms and language, particularly contract discussion topics, contain incremental predictive information about future borrower performance, investment, bankruptcy risk, and stock return volatility. However, we also find evidence that loan con- tract topics are associated with future stock returns and analyst forecast errors, suggesting that many corporate stakeholders struggle to effectively process and use this information in a timely manner. Our results indicate that loan contracts contain substantial information content of value to many corporate stakeholders and highlight the richness of the text in loan contracts."
+  },
+  {
+    "objectID": "publications/wp-loan-contract-disclosures.html#citation",
+    "href": "publications/wp-loan-contract-disclosures.html#citation",
+    "title": "The Information Content of Loan Contract Disclosures",
+    "section": "Citation",
+    "text": "Citation\nBrancaccio, I., Demeré, P., & Grossetti, F. (work in progress). The Information Content of Loan Contract Disclosures."
+  },
+  {
+    "objectID": "publications/wp-loan-contract-disclosures.html#bibtex",
+    "href": "publications/wp-loan-contract-disclosures.html#bibtex",
+    "title": "The Information Content of Loan Contract Disclosures",
+    "section": "BibTeX",
+    "text": "BibTeX\n@unpublished{brancaccio_loan_contract,\n  title  = {The Information Content of Loan Contract Disclosures},\n  author = {Brancaccio, Isabella and Demer{\\'e}, Paul and Grossetti, Francesco},\n  note   = {Working paper, preparing for submission},\n  year   = {2025}\n}"
+  },
+  {
+    "objectID": "publications/2024-deepwater-proposals.html",
+    "href": "publications/2024-deepwater-proposals.html",
+    "title": "Environmental Awareness and Shareholder Proposals: The Case of the Deepwater Horizon Oil Spill Disaster",
+    "section": "",
+    "text": "DOI"
+  },
+  {
+    "objectID": "publications/2024-deepwater-proposals.html#abstract",
+    "href": "publications/2024-deepwater-proposals.html#abstract",
+    "title": "Environmental Awareness and Shareholder Proposals: The Case of the Deepwater Horizon Oil Spill Disaster",
+    "section": "Abstract",
+    "text": "Abstract\nPurpose: We study the effect of increasing environmental awareness on shareholders’ activism. Specifically, we examine whether growing environmental awareness is reflected in more aggressive environmental shareholder proposals.\nDesign/methodology/approach: We use the 2010 Deepwater Horizon oil spill disaster as an exogenous event that increased shareholders’ environmental awareness. We analyze the spill’s effect on the tone of proposals about environmental issues and non-environmental topics.\nFindings: After the disaster, the tone of environmental proposals (i.e., the treatment group) is significantly more negative. In contrast, the tone of non-environmental proposals (i.e., the control group) is unaffected. We interpret this finding as direct evidence that the oil spill led to increased shareholder environmental activism through proposals that targeted the environmental risks surrounding the business more aggressively. By contrast, we find no effect of the oil spill on the tone of managers’ responses to the proposals, consistent with managers refraining from emphasizing environmental threats.\nOriginality/value: Anecdotal evidence and recent studies suggest a link between environmental disasters and shareholder pressure for corporate change. However, no prior research has investigated the channel through which shareholders could have exerted such pressure or has looked for direct evidence of it in the negotiations between shareholders and managers. By finding such evidence in shareholder proposals, we fill in this gap."
+  },
+  {
+    "objectID": "publications/2024-deepwater-proposals.html#citation",
+    "href": "publications/2024-deepwater-proposals.html#citation",
+    "title": "Environmental Awareness and Shareholder Proposals: The Case of the Deepwater Horizon Oil Spill Disaster",
+    "section": "Citation",
+    "text": "Citation\nD’Augusta, C., Grossetti, F. & Imperatore, C. (2024). Environmental Awareness and Shareholder Proposals: The Case of the Deepwater Horizon Oil Spill Disaster. Corporate Governance: The International Journal of Business in Society, 24(1), 1–18."
+  },
+  {
+    "objectID": "publications/2024-deepwater-proposals.html#bibtex",
+    "href": "publications/2024-deepwater-proposals.html#bibtex",
+    "title": "Environmental Awareness and Shareholder Proposals: The Case of the Deepwater Horizon Oil Spill Disaster",
+    "section": "BibTeX",
+    "text": "BibTeX\n@article{daugusta2024environmental,\n  title   = {Environmental Awareness and Shareholder Proposals: The Case of the {Deepwater Horizon} Oil Spill Disaster},\n  author  = {D'Augusta, Carlo and Grossetti, Francesco and Imperatore, Claudia},\n  journal = {Corporate Governance: The International Journal of Business in Society},\n  volume  = {24},\n  number  = {1},\n  pages   = {1--18},\n  year    = {2024},\n  doi     = {10.1108/CG-03-2022-0139}\n}"
+  },
+  {
+    "objectID": "publications/2021-blockchain-accounting.html",
+    "href": "publications/2021-blockchain-accounting.html",
+    "title": "Blockchain and Other Distributed Ledger Technologies: Where Is the Accounting?",
+    "section": "",
+    "text": "DOI"
+  },
+  {
+    "objectID": "publications/2021-blockchain-accounting.html#abstract",
+    "href": "publications/2021-blockchain-accounting.html#abstract",
+    "title": "Blockchain and Other Distributed Ledger Technologies: Where Is the Accounting?",
+    "section": "Abstract",
+    "text": "Abstract\nIn a recent survey of academic research, Fintech-related topics — broadly classified as crypto-currency studies — were by far the most researched topics in the social sciences. However, we have observed that, perhaps surprisingly, even though crypto-currencies rely on a distributed accounting ledger technology, relatively few of those studies were conducted by accounting academics. While some of the features of a system like Bitcoin do not necessarily rely on a traditional accounting knowledge, this knowledge is key in designing effective real-world distributed systems. The article discusses how an accounting perspective is essential for understanding the implications of blockchain and other distributed ledger technologies, including smart contracting, auditability, and the architectural choices required to build accounting-grade distributed systems."
+  },
+  {
+    "objectID": "publications/2021-blockchain-accounting.html#citation",
+    "href": "publications/2021-blockchain-accounting.html#citation",
+    "title": "Blockchain and Other Distributed Ledger Technologies: Where Is the Accounting?",
+    "section": "Citation",
+    "text": "Citation\nGietzmann, M. & Grossetti, F. (2021). Blockchain and Other Distributed Ledger Technologies: Where Is the Accounting? Journal of Accounting and Public Policy, 40(5), 106881."
+  },
+  {
+    "objectID": "publications/2021-blockchain-accounting.html#bibtex",
+    "href": "publications/2021-blockchain-accounting.html#bibtex",
+    "title": "Blockchain and Other Distributed Ledger Technologies: Where Is the Accounting?",
+    "section": "BibTeX",
+    "text": "BibTeX\n@article{gietzmann2021blockchain,\n  title   = {Blockchain and Other Distributed Ledger Technologies: Where Is the Accounting?},\n  author  = {Gietzmann, Miles and Grossetti, Francesco},\n  journal = {Journal of Accounting and Public Policy},\n  volume  = {40},\n  number  = {5},\n  pages   = {106881},\n  year    = {2021},\n  doi     = {10.1016/j.jaccpubpol.2021.106881}\n}"
+  },
+  {
+    "objectID": "publications/book-tax-avoidance-2024.html",
+    "href": "publications/book-tax-avoidance-2024.html",
+    "title": "Tax Avoidance Research: Exploring Networks and Dynamics of Global Academic Collaboration",
+    "section": "",
+    "text": "This book explores the intricate realm of tax avoidance, synthesizing existing empirical literature in the field. The work starts by exploring the theoretical underpinnings of tax avoidance, dissecting its unique features compared to tax evasion. It delves into measurement methodologies and dissects the determinants contributing to its prevalence. Moreover, it analyzes the economic consequences of tax avoidance, emphasizing its impact on critical accounting issues, including financial reporting transparency, cost of capital, and firm value. Next, the book offers a foundational understanding of graph theory, unveiling the core elements of networks, such as nodes and edges. The book covers the theoretical fundamentals and addresses the practical side of constructing networks based on real-world relational systems. It emphasizes the importance of effective data collection and representation methods and underscores the importance of optimizing network layouts for enhanced visual representation. Using network analysis, the book further offers a deep dive into empirical studies on tax avoidance over the past two decades, revealing insights into the collaborative nature of this stream of research. Finally, the book summarizes the key insights of the network analysis on tax avoidance. It underscores the dynamic nature of individual authors’ roles and affiliations, shedding light on the collaborative dynamics within institutions."
+  },
+  {
+    "objectID": "publications/book-tax-avoidance-2024.html#about-this-book",
+    "href": "publications/book-tax-avoidance-2024.html#about-this-book",
+    "title": "Tax Avoidance Research: Exploring Networks and Dynamics of Global Academic Collaboration",
+    "section": "",
+    "text": "This book explores the intricate realm of tax avoidance, synthesizing existing empirical literature in the field. The work starts by exploring the theoretical underpinnings of tax avoidance, dissecting its unique features compared to tax evasion. It delves into measurement methodologies and dissects the determinants contributing to its prevalence. Moreover, it analyzes the economic consequences of tax avoidance, emphasizing its impact on critical accounting issues, including financial reporting transparency, cost of capital, and firm value. Next, the book offers a foundational understanding of graph theory, unveiling the core elements of networks, such as nodes and edges. The book covers the theoretical fundamentals and addresses the practical side of constructing networks based on real-world relational systems. It emphasizes the importance of effective data collection and representation methods and underscores the importance of optimizing network layouts for enhanced visual representation. Using network analysis, the book further offers a deep dive into empirical studies on tax avoidance over the past two decades, revealing insights into the collaborative nature of this stream of research. Finally, the book summarizes the key insights of the network analysis on tax avoidance. It underscores the dynamic nature of individual authors’ roles and affiliations, shedding light on the collaborative dynamics within institutions."
+  },
+  {
+    "objectID": "publications/book-tax-avoidance-2024.html#citation",
+    "href": "publications/book-tax-avoidance-2024.html#citation",
+    "title": "Tax Avoidance Research: Exploring Networks and Dynamics of Global Academic Collaboration",
+    "section": "Citation",
+    "text": "Citation\nDe Vito, A. & Grossetti, F. (2024). Tax Avoidance Research: Exploring Networks and Dynamics of Global Academic Collaboration. Springer – SIDREA Series in Accounting and Business Administration."
+  },
+  {
+    "objectID": "publications/book-tax-avoidance-2024.html#bibtex",
+    "href": "publications/book-tax-avoidance-2024.html#bibtex",
+    "title": "Tax Avoidance Research: Exploring Networks and Dynamics of Global Academic Collaboration",
+    "section": "BibTeX",
+    "text": "BibTeX\n@book{devito2024tax,\n  title     = {Tax Avoidance Research: Exploring Networks and Dynamics of Global Academic Collaboration},\n  author    = {De Vito, Antonio and Grossetti, Francesco},\n  publisher = {Springer -- SIDREA Series in Accounting and Business Administration},\n  year      = {2024}\n}"
   },
   {
     "objectID": "publications/2022-topic-model-identification.html",
@@ -371,230 +623,6 @@
     "text": "BibTeX\n@article{gavazzi2013halpha,\n  title   = {H$\\alpha^3$: An H$\\alpha$ Imaging Survey of HI-Selected Galaxies from ALFALFA. II. Star Formation Properties of Galaxies in the Virgo Cluster and Surroundings},\n  author  = {Gavazzi, Giuseppe and Fumagalli, Michele and Fossati, Matteo and Galardo, Vincenzo and Grossetti, Francesco and Boselli, Alessandro and Giovanelli, Riccardo and Haynes, Martha P.},\n  journal = {Astronomy \\& Astrophysics},\n  volume  = {553},\n  pages   = {A89},\n  year    = {2013}\n}"
   },
   {
-    "objectID": "publications/2019-cardiac-rehab.html",
-    "href": "publications/2019-cardiac-rehab.html",
-    "title": "Impact of In-Hospital Cardiac Rehabilitation on Mortality and Readmissions in Heart Failure: A Population Study in Lombardy, Italy, from 2005 to 2012",
-    "section": "",
-    "text": "DOI | PubMed"
-  },
-  {
-    "objectID": "publications/2019-cardiac-rehab.html#abstract",
-    "href": "publications/2019-cardiac-rehab.html#abstract",
-    "title": "Impact of In-Hospital Cardiac Rehabilitation on Mortality and Readmissions in Heart Failure: A Population Study in Lombardy, Italy, from 2005 to 2012",
-    "section": "Abstract",
-    "text": "Abstract\nAims. The 2016 European guidelines for the diagnosis and treatment of heart failure classified cardiac rehabilitation as a mandatory class I intervention. The aim of this study was to evaluate, in a large heart failure population, the impact of in-hospital cardiac rehabilitation on mortality and rehospitalisations.\nMethods and results. Patients with a new diagnosis of heart failure between 2005 and 2012 were identified from the Lombardy region healthcare administrative database. Two groups were compared: patients receiving only acute care hospitalisation (group A) versus patients admitted to an in-hospital cardiac rehabilitation program after the index event (group B). Hospitalisations, mortality, readmissions, drug prescriptions, and outpatient visits were analysed. Total mortality was 30% in group A versus 29% in group B. At Cox and logistic regression analyses, after adjustment for covariates, group B had a significantly lower risk of mortality (hazard ratio 0.5768, 95% confidence interval 0.5650–0.5888, P &lt; 0.0001) and readmissions (0.7997, 0.7758–0.8244, P &lt; 0.0001) than group A.\nConclusion. This study showed in a large population of heart failure patients that in-hospital cardiac rehabilitation is associated with a reduction of all-cause mortality and rehospitalisations in heart failure."
-  },
-  {
-    "objectID": "publications/2019-cardiac-rehab.html#citation",
-    "href": "publications/2019-cardiac-rehab.html#citation",
-    "title": "Impact of In-Hospital Cardiac Rehabilitation on Mortality and Readmissions in Heart Failure: A Population Study in Lombardy, Italy, from 2005 to 2012",
-    "section": "Citation",
-    "text": "Citation\nScalvini, S., Grossetti, F., Paganoni, A. M., La Rovere, M. T., Pedretti, R. F. E. & Frigerio, M. (2019). Impact of In-Hospital Cardiac Rehabilitation on Mortality and Readmissions in Heart Failure: A Population Study in Lombardy, Italy, from 2005 to 2012. European Journal of Preventive Cardiology, 26, 808–817."
-  },
-  {
-    "objectID": "publications/2019-cardiac-rehab.html#bibtex",
-    "href": "publications/2019-cardiac-rehab.html#bibtex",
-    "title": "Impact of In-Hospital Cardiac Rehabilitation on Mortality and Readmissions in Heart Failure: A Population Study in Lombardy, Italy, from 2005 to 2012",
-    "section": "BibTeX",
-    "text": "BibTeX\n@article{scalvini2019cardiac,\n  title   = {Impact of In-Hospital Cardiac Rehabilitation on Mortality and Readmissions in Heart Failure: A Population Study in Lombardy, Italy, from 2005 to 2012},\n  author  = {Scalvini, Simonetta and Grossetti, Francesco and Paganoni, Anna Maria and La Rovere, Maria Teresa and Pedretti, Roberto F. E. and Frigerio, Maria},\n  journal = {European Journal of Preventive Cardiology},\n  volume  = {26},\n  number  = {8},\n  pages   = {808--817},\n  year    = {2019},\n  doi     = {10.1177/2047487319833512}\n}"
-  },
-  {
-    "objectID": "publications/2018-multistate-readmissions.html",
-    "href": "publications/2018-multistate-readmissions.html",
-    "title": "A Multi-State Approach to Patients Affected by Chronic Heart Failure: The Value Added by Administrative Data",
-    "section": "",
-    "text": "DOI | PubMed | Code"
-  },
-  {
-    "objectID": "publications/2018-multistate-readmissions.html#abstract",
-    "href": "publications/2018-multistate-readmissions.html#abstract",
-    "title": "A Multi-State Approach to Patients Affected by Chronic Heart Failure: The Value Added by Administrative Data",
-    "section": "Abstract",
-    "text": "Abstract\nHealthcare administrative databases are becoming more and more important and reliable sources of clinical and epidemiological information, and are able to track several interactions between a patient and the public healthcare system. This study uses data extracted from the administrative data warehouse of Regione Lombardia, a region in northern Italy, with the aim of providing a description of the epidemiology of Heart Failure patients at the regional level, profiling health service utilization over time, and investigating variations in patient care according to geographic area and socio-demographic characteristics. We apply multi-state models to estimate transition probabilities between admission, discharge, and death states while adjusting for state-dependent covariates. The analysis examines the effects of pharmacological and outpatient care covariates on patients’ readmissions and death, representing an early Italian investigation into factors influencing hospitalization and mortality outcomes in heart failure patients."
-  },
-  {
-    "objectID": "publications/2018-multistate-readmissions.html#citation",
-    "href": "publications/2018-multistate-readmissions.html#citation",
-    "title": "A Multi-State Approach to Patients Affected by Chronic Heart Failure: The Value Added by Administrative Data",
-    "section": "Citation",
-    "text": "Citation\nGrossetti, F., Ieva, F. & Paganoni, A. M. (2018). A Multi-State Approach to Patients Affected by Chronic Heart Failure: The Value Added by Administrative Data. Health Care Management Science, 21, 281–291."
-  },
-  {
-    "objectID": "publications/2018-multistate-readmissions.html#bibtex",
-    "href": "publications/2018-multistate-readmissions.html#bibtex",
-    "title": "A Multi-State Approach to Patients Affected by Chronic Heart Failure: The Value Added by Administrative Data",
-    "section": "BibTeX",
-    "text": "BibTeX\n@article{grossetti2018multistate,\n  title   = {A Multi-State Approach to Patients Affected by Chronic Heart Failure: The Value Added by Administrative Data},\n  author  = {Grossetti, Francesco and Ieva, Francesca and Paganoni, Anna Maria},\n  journal = {Health Care Management Science},\n  volume  = {21},\n  number  = {2},\n  pages   = {281--291},\n  year    = {2018},\n  doi     = {10.1007/s10729-017-9400-z}\n}"
-  },
-  {
-    "objectID": "publications/wip-ma-bankers.html",
-    "href": "publications/wip-ma-bankers.html",
-    "title": "M&A Bankers’ Human Capital: The Role of Expertise, Connections, and Background in Dealmaking",
-    "section": "",
-    "text": "Abstract forthcoming."
-  },
-  {
-    "objectID": "publications/wip-ma-bankers.html#abstract",
-    "href": "publications/wip-ma-bankers.html#abstract",
-    "title": "M&A Bankers’ Human Capital: The Role of Expertise, Connections, and Background in Dealmaking",
-    "section": "",
-    "text": "Abstract forthcoming."
-  },
-  {
-    "objectID": "publications/wip-ma-bankers.html#citation",
-    "href": "publications/wip-ma-bankers.html#citation",
-    "title": "M&A Bankers’ Human Capital: The Role of Expertise, Connections, and Background in Dealmaking",
-    "section": "Citation",
-    "text": "Citation\nEllahie, A., Grossetti, F. & Vincenzi, R. (work in progress). M&A Bankers’ Human Capital: The Role of Expertise, Connections, and Background in Dealmaking."
-  },
-  {
-    "objectID": "publications/wip-ma-bankers.html#bibtex",
-    "href": "publications/wip-ma-bankers.html#bibtex",
-    "title": "M&A Bankers’ Human Capital: The Role of Expertise, Connections, and Background in Dealmaking",
-    "section": "BibTeX",
-    "text": "BibTeX\n@unpublished{ellahie_ma_bankers,\n  title  = {M\\&A Bankers' Human Capital: The Role of Expertise, Connections, and Background in Dealmaking},\n  author = {Ellahie, Atif and Grossetti, Francesco and Vincenzi, Riccardo},\n  note   = {Work in progress},\n  year   = {2025}\n}"
-  },
-  {
-    "objectID": "publications/2026-investor-distraction.html",
-    "href": "publications/2026-investor-distraction.html",
-    "title": "Investor Distraction and Multi-Dimensional Financial Narrative",
-    "section": "",
-    "text": "PDF | DOI | Code"
-  },
-  {
-    "objectID": "publications/2026-investor-distraction.html#abstract",
-    "href": "publications/2026-investor-distraction.html#abstract",
-    "title": "Investor Distraction and Multi-Dimensional Financial Narrative",
-    "section": "Abstract",
-    "text": "Abstract\nThis paper investigates how institutional investor distraction affects the assimilation of narrative content in the MD&A section of the 10-K filing. We introduce the Aggregate Attribute Index (\\(AAI\\)) and an alternative formulation (\\(AltAAI\\)), which capture linguistic features beyond tone to provide a broader measure of corporate narrative richness. Using machine learning and natural language processing, we analyze U.S. firms that follow a staggered reporting strategy, releasing quantitative results before full narrative disclosures. This design isolates the incremental effects of complex language when other portfolio events distract investors. We find that narrative complexity does not trigger short-term return responses but significantly affects stock prices over longer horizons. Complexity moderates how and when attention-constrained investors adjust prices. These effects are not captured by dictionary-based tone or readability metrics, underscoring the distinct role of multi-dimensional attributes in shaping delayed market reactions and price discovery."
-  },
-  {
-    "objectID": "publications/2026-investor-distraction.html#citation",
-    "href": "publications/2026-investor-distraction.html#citation",
-    "title": "Investor Distraction and Multi-Dimensional Financial Narrative",
-    "section": "Citation",
-    "text": "Citation\nGietzmann, M., Grossetti, F. & Lewis, C. M. (2026). Investor Distraction and Multi-Dimensional Financial Narrative. Review of Accounting Studies, 31, 334–373."
-  },
-  {
-    "objectID": "publications/2026-investor-distraction.html#bibtex",
-    "href": "publications/2026-investor-distraction.html#bibtex",
-    "title": "Investor Distraction and Multi-Dimensional Financial Narrative",
-    "section": "BibTeX",
-    "text": "BibTeX\n@article{gietzmann2026investor,\n  title   = {Investor Distraction and Multi-Dimensional Financial Narrative},\n  author  = {Gietzmann, Miles and Grossetti, Francesco and Lewis, Craig M.},\n  journal = {Review of Accounting Studies},\n  volume  = {31},\n  pages   = {334--373},\n  year    = {2026},\n  doi     = {10.1007/s11142-026-09950-7}\n}"
-  },
-  {
-    "objectID": "publications/wp-topic-gof.html",
-    "href": "publications/wp-topic-gof.html",
-    "title": "Goodness-of-Fit Indices and Diagnostics for Topic Models",
-    "section": "",
-    "text": "Unsupervised topic models are widely used for discovering thematic structure in text corpora, yet their evaluation still lacks continuous effect-size measures and residual diagnostics comparable to those routinely used in regression analysis. We develop a family of goodness-of-fit indices, \\(R^2_D(K)\\), that quantify the proportional reduction in discrepancy achieved by a \\(K\\)-topic model relative to a no-topics baseline in which all documents share a single global word distribution. We consider deviance, Pearson \\(\\chi^2\\), and squared-error discrepancies, each evaluated on a harmonized support and anchored by a global-baseline null and a saturated benchmark. We distinguish full-corpus indices, which summarize in-sample fit descriptively, from held-out indices, which support inference and topic-number comparison. We formalize the difference between Micro (pooled, discrepancy-weighted) and Macro (document-level, unweighted) aggregation and show that their gap diagnoses fit heterogeneity aligned with the baseline discrepancy, often but not only with document length. A dual word-level perspective highlights vocabulary regions that are systematically mispredicted. Finally, we develop held-out moment-based specification tests that project residuals onto vocabulary-level instruments and detect structured residual bias beyond overall fit summaries. Together, these tools provide an interpretable framework for assessing, comparing, and diagnosing topic models through regression-style effect sizes and residual checks."
-  },
-  {
-    "objectID": "publications/wp-topic-gof.html#abstract",
-    "href": "publications/wp-topic-gof.html#abstract",
-    "title": "Goodness-of-Fit Indices and Diagnostics for Topic Models",
-    "section": "",
-    "text": "Unsupervised topic models are widely used for discovering thematic structure in text corpora, yet their evaluation still lacks continuous effect-size measures and residual diagnostics comparable to those routinely used in regression analysis. We develop a family of goodness-of-fit indices, \\(R^2_D(K)\\), that quantify the proportional reduction in discrepancy achieved by a \\(K\\)-topic model relative to a no-topics baseline in which all documents share a single global word distribution. We consider deviance, Pearson \\(\\chi^2\\), and squared-error discrepancies, each evaluated on a harmonized support and anchored by a global-baseline null and a saturated benchmark. We distinguish full-corpus indices, which summarize in-sample fit descriptively, from held-out indices, which support inference and topic-number comparison. We formalize the difference between Micro (pooled, discrepancy-weighted) and Macro (document-level, unweighted) aggregation and show that their gap diagnoses fit heterogeneity aligned with the baseline discrepancy, often but not only with document length. A dual word-level perspective highlights vocabulary regions that are systematically mispredicted. Finally, we develop held-out moment-based specification tests that project residuals onto vocabulary-level instruments and detect structured residual bias beyond overall fit summaries. Together, these tools provide an interpretable framework for assessing, comparing, and diagnosing topic models through regression-style effect sizes and residual checks."
-  },
-  {
-    "objectID": "publications/wp-topic-gof.html#citation",
-    "href": "publications/wp-topic-gof.html#citation",
-    "title": "Goodness-of-Fit Indices and Diagnostics for Topic Models",
-    "section": "Citation",
-    "text": "Citation\nLewis, C. M. & Grossetti, F (2026). Goodness-of-Fit Indices and Diagnostics for Topic Models. Working paper."
-  },
-  {
-    "objectID": "publications/wp-topic-gof.html#bibtex",
-    "href": "publications/wp-topic-gof.html#bibtex",
-    "title": "Goodness-of-Fit Indices and Diagnostics for Topic Models",
-    "section": "BibTeX",
-    "text": "BibTeX\n@unpublished{grossetti2025gof,\n  title  = {Goodness-of-Fit Indices and Diagnostics for Topic Models},\n  author = {Grossetti, Francesco and Lewis, Craig M.},\n  note   = {Working paper, preparing for submission},\n  year   = {2025}\n}"
-  },
-  {
-    "objectID": "publications/wp-fintag2text.html",
-    "href": "publications/wp-fintag2text.html",
-    "title": "FinTag2Text: Mapping Financial Statement Disclosures with XBRL Data",
-    "section": "",
-    "text": "SSRN"
-  },
-  {
-    "objectID": "publications/wp-fintag2text.html#abstract",
-    "href": "publications/wp-fintag2text.html#abstract",
-    "title": "FinTag2Text: Mapping Financial Statement Disclosures with XBRL Data",
-    "section": "Abstract",
-    "text": "Abstract\nWe introduce a novel firm-level measure, “Discussed Numbers,” to quantify explicit numeric–narrative linkages in financial statement disclosures. Our measure identifies instances where firms explicitly reference reported numbers, as identified through XBRL tags, within the narrative portions of their 10-K filings. Focusing specifically on tax-related disclosures, we find that a greater volume of discussed numbers is associated with improved analyst forecasts of effective tax rates (ETRs), evidenced by increased ETR forecast accuracy and reduced ETR forecast dispersion. Further, the discussion of complex tax items — such as FIN 48 unrecognized tax benefits, deferred taxes, and valuation allowance — are particularly helpful for analysts forecasting ETRs. Importantly, these benefits persist beyond those related to numeric disclosure volume or narrative length alone. Additionally, firms provide greater discussion of tax numbers when facing higher GAAP ETRs and greater materiality of complex tax accounts. Overall, our findings suggest that explicitly linking numerical disclosures with their related narrative enhances the informativeness of financial statements for capital market participants. Our methodology leveraging SEC-standardized XBRL data is transparent and highly replicable, providing a useful tool for future research in linking numbers to narrative."
-  },
-  {
-    "objectID": "publications/wp-fintag2text.html#citation",
-    "href": "publications/wp-fintag2text.html#citation",
-    "title": "FinTag2Text: Mapping Financial Statement Disclosures with XBRL Data",
-    "section": "Citation",
-    "text": "Citation\nBurd, C., Casi, E., Grossetti, F. & Lisowsky, P. (2025). FinTag2Text: Mapping Financial Statement Disclosures with XBRL Data. Working paper, SSRN 4070703."
-  },
-  {
-    "objectID": "publications/wp-fintag2text.html#bibtex",
-    "href": "publications/wp-fintag2text.html#bibtex",
-    "title": "FinTag2Text: Mapping Financial Statement Disclosures with XBRL Data",
-    "section": "BibTeX",
-    "text": "BibTeX\n@unpublished{burd2025fintag2text,\n  title  = {FinTag2Text: Mapping Financial Statement Disclosures with XBRL Data},\n  author = {Burd, Carlyle and Casi, Elisa and Grossetti, Francesco and Lisowsky, Petro},\n  note   = {Working paper, revising for 3rd-round resubmission at European Accounting Review. SSRN 4070703},\n  year   = {2025}\n}"
-  },
-  {
-    "objectID": "publications/wip-ties-that-blind.html",
-    "href": "publications/wip-ties-that-blind.html",
-    "title": "Ties That Blind: Social Networks, Pressure, and CEO Wrongdoing",
-    "section": "",
-    "text": "Abstract forthcoming."
-  },
-  {
-    "objectID": "publications/wip-ties-that-blind.html#abstract",
-    "href": "publications/wip-ties-that-blind.html#abstract",
-    "title": "Ties That Blind: Social Networks, Pressure, and CEO Wrongdoing",
-    "section": "",
-    "text": "Abstract forthcoming."
-  },
-  {
-    "objectID": "publications/wip-ties-that-blind.html#citation",
-    "href": "publications/wip-ties-that-blind.html#citation",
-    "title": "Ties That Blind: Social Networks, Pressure, and CEO Wrongdoing",
-    "section": "Citation",
-    "text": "Citation\nBullini Orlandi, L., De Vito, A., Demeré, P. & Grossetti, F. (work in progress). Ties That Blind: Social Networks, Pressure, and CEO Wrongdoing."
-  },
-  {
-    "objectID": "publications/wip-ties-that-blind.html#bibtex",
-    "href": "publications/wip-ties-that-blind.html#bibtex",
-    "title": "Ties That Blind: Social Networks, Pressure, and CEO Wrongdoing",
-    "section": "BibTeX",
-    "text": "BibTeX\n@unpublished{bulliniorlandi_ties,\n  title  = {Ties That Blind: Social Networks, Pressure, and {CEO} Wrongdoing},\n  author = {Bullini Orlandi, Ludovica and De Vito, Antonio and Demer{\\'e}, Paul and Grossetti, Francesco},\n  note   = {Work in progress},\n  year   = {2025}\n}"
-  },
-  {
-    "objectID": "publications/wp-human-touch-llm.html",
-    "href": "publications/wp-human-touch-llm.html",
-    "title": "Generative AI and Human Judgment: Evidence from Earnings Calls",
-    "section": "",
-    "text": "Large language models (LLMs) that replace experts in reading corporate disclosures are validated by agreement with human labels. We test whether agreement implies that an LLM captures the information in expert judgment. Experts and eighteen configurations of two LLMs label the same earnings-call sentences on five attributes, and identical classifiers turn the labels into measures for 164,000 calls. The LLMs agree with experts as closely as experts agree among themselves, and their sentiment measures explain announcement returns at least as well. Yet on specificity, directness, and aggressiveness, the expert-based measure is associated with a 52 basis-point higher return per standard deviation beyond all eighteen LLM measures. Moreover, the largest LLM we examine does not narrow the gap. Anchoring the scales of the LLMs to a few hundred expert labels removes most of the gap. Agreement thus establishes convergence with human labels, not validity, and professional judgment remains valuable as the anchor for scoring narratives.\nAn earlier version of this paper was titled “It’s the Human Touch! Performance of Large Language Models in Highly-Specific Domains”."
-  },
-  {
-    "objectID": "publications/wp-human-touch-llm.html#abstract",
-    "href": "publications/wp-human-touch-llm.html#abstract",
-    "title": "Generative AI and Human Judgment: Evidence from Earnings Calls",
-    "section": "",
-    "text": "Large language models (LLMs) that replace experts in reading corporate disclosures are validated by agreement with human labels. We test whether agreement implies that an LLM captures the information in expert judgment. Experts and eighteen configurations of two LLMs label the same earnings-call sentences on five attributes, and identical classifiers turn the labels into measures for 164,000 calls. The LLMs agree with experts as closely as experts agree among themselves, and their sentiment measures explain announcement returns at least as well. Yet on specificity, directness, and aggressiveness, the expert-based measure is associated with a 52 basis-point higher return per standard deviation beyond all eighteen LLM measures. Moreover, the largest LLM we examine does not narrow the gap. Anchoring the scales of the LLMs to a few hundred expert labels removes most of the gap. Agreement thus establishes convergence with human labels, not validity, and professional judgment remains valuable as the anchor for scoring narratives.\nAn earlier version of this paper was titled “It’s the Human Touch! Performance of Large Language Models in Highly-Specific Domains”."
-  },
-  {
-    "objectID": "publications/wp-human-touch-llm.html#citation",
-    "href": "publications/wp-human-touch-llm.html#citation",
-    "title": "Generative AI and Human Judgment: Evidence from Earnings Calls",
-    "section": "Citation",
-    "text": "Citation\nGietzmann, M., Grossetti, F. & Lewis, C. M. (2026). Generative AI and Human Judgment: Evidence from Earnings Calls. Working paper."
-  },
-  {
-    "objectID": "publications/wp-human-touch-llm.html#bibtex",
-    "href": "publications/wp-human-touch-llm.html#bibtex",
-    "title": "Generative AI and Human Judgment: Evidence from Earnings Calls",
-    "section": "BibTeX",
-    "text": "BibTeX\n@unpublished{gietzmann2026generative,\n  title  = {Generative {AI} and Human Judgment: Evidence from Earnings Calls},\n  author = {Gietzmann, Miles and Grossetti, Francesco and Lewis, Craig M.},\n  note   = {Working paper, preparing for submission},\n  year   = {2026}\n}"
-  },
-  {
     "objectID": "publications/book-value-relevance-2025.html",
     "href": "publications/book-value-relevance-2025.html",
     "title": "Value Relevance of Textual Characteristics — Evidence from Annual Reports of U.S. Listed Firms",
@@ -623,66 +651,220 @@
     "text": "BibTeX\n@book{bogachek2025value,\n  title     = {Value Relevance of Textual Characteristics -- Evidence from Annual Reports of U.S. Listed Firms},\n  author    = {Bogachek, Olga and Grossetti, Francesco},\n  publisher = {Springer -- SIDREA Series in Accounting and Business Administration},\n  year      = {2025}\n}"
   },
   {
-    "objectID": "publications/book-tax-avoidance-2024.html",
-    "href": "publications/book-tax-avoidance-2024.html",
-    "title": "Tax Avoidance Research: Exploring Networks and Dynamics of Global Academic Collaboration",
+    "objectID": "publications/2023-covid-conservatism.html",
+    "href": "publications/2023-covid-conservatism.html",
+    "title": "How Did Covid-19 Affect Investors’ Interpretation of Earnings News? The Role of Accounting Conservatism",
     "section": "",
-    "text": "This book explores the intricate realm of tax avoidance, synthesizing existing empirical literature in the field. The work starts by exploring the theoretical underpinnings of tax avoidance, dissecting its unique features compared to tax evasion. It delves into measurement methodologies and dissects the determinants contributing to its prevalence. Moreover, it analyzes the economic consequences of tax avoidance, emphasizing its impact on critical accounting issues, including financial reporting transparency, cost of capital, and firm value. Next, the book offers a foundational understanding of graph theory, unveiling the core elements of networks, such as nodes and edges. The book covers the theoretical fundamentals and addresses the practical side of constructing networks based on real-world relational systems. It emphasizes the importance of effective data collection and representation methods and underscores the importance of optimizing network layouts for enhanced visual representation. Using network analysis, the book further offers a deep dive into empirical studies on tax avoidance over the past two decades, revealing insights into the collaborative nature of this stream of research. Finally, the book summarizes the key insights of the network analysis on tax avoidance. It underscores the dynamic nature of individual authors’ roles and affiliations, shedding light on the collaborative dynamics within institutions."
+    "text": "DOI"
   },
   {
-    "objectID": "publications/book-tax-avoidance-2024.html#about-this-book",
-    "href": "publications/book-tax-avoidance-2024.html#about-this-book",
-    "title": "Tax Avoidance Research: Exploring Networks and Dynamics of Global Academic Collaboration",
-    "section": "",
-    "text": "This book explores the intricate realm of tax avoidance, synthesizing existing empirical literature in the field. The work starts by exploring the theoretical underpinnings of tax avoidance, dissecting its unique features compared to tax evasion. It delves into measurement methodologies and dissects the determinants contributing to its prevalence. Moreover, it analyzes the economic consequences of tax avoidance, emphasizing its impact on critical accounting issues, including financial reporting transparency, cost of capital, and firm value. Next, the book offers a foundational understanding of graph theory, unveiling the core elements of networks, such as nodes and edges. The book covers the theoretical fundamentals and addresses the practical side of constructing networks based on real-world relational systems. It emphasizes the importance of effective data collection and representation methods and underscores the importance of optimizing network layouts for enhanced visual representation. Using network analysis, the book further offers a deep dive into empirical studies on tax avoidance over the past two decades, revealing insights into the collaborative nature of this stream of research. Finally, the book summarizes the key insights of the network analysis on tax avoidance. It underscores the dynamic nature of individual authors’ roles and affiliations, shedding light on the collaborative dynamics within institutions."
+    "objectID": "publications/2023-covid-conservatism.html#abstract",
+    "href": "publications/2023-covid-conservatism.html#abstract",
+    "title": "How Did Covid-19 Affect Investors’ Interpretation of Earnings News? The Role of Accounting Conservatism",
+    "section": "Abstract",
+    "text": "Abstract\nWe examine how investors interpreted earnings news when the Covid-19 pandemic began. We argue the pandemic made investors unsure about the earnings news’ reliability and valuation implications. We compare earnings announcements in early 2020 to those between 2015 and 2019. During Covid, earnings news significantly increased (decreased) post-announcement abnormal volatility (returns), consistent with investors’ struggling to price the news. However, we find that Covid did not have such an effect on firms that had priorly established a reputation for conservative accounting. This suggests that conservatism, whose information effects have been debated by prior literature, alleviated investors’ concerns during the pandemic."
   },
   {
-    "objectID": "publications/book-tax-avoidance-2024.html#citation",
-    "href": "publications/book-tax-avoidance-2024.html#citation",
-    "title": "Tax Avoidance Research: Exploring Networks and Dynamics of Global Academic Collaboration",
+    "objectID": "publications/2023-covid-conservatism.html#citation",
+    "href": "publications/2023-covid-conservatism.html#citation",
+    "title": "How Did Covid-19 Affect Investors’ Interpretation of Earnings News? The Role of Accounting Conservatism",
     "section": "Citation",
-    "text": "Citation\nDe Vito, A. & Grossetti, F. (2024). Tax Avoidance Research: Exploring Networks and Dynamics of Global Academic Collaboration. Springer – SIDREA Series in Accounting and Business Administration."
+    "text": "Citation\nD’Augusta, C. & Grossetti, F. (2023). How Did Covid-19 Affect Investors’ Interpretation of Earnings News? The Role of Accounting Conservatism. Finance Research Letters, 52, 103504."
   },
   {
-    "objectID": "publications/book-tax-avoidance-2024.html#bibtex",
-    "href": "publications/book-tax-avoidance-2024.html#bibtex",
-    "title": "Tax Avoidance Research: Exploring Networks and Dynamics of Global Academic Collaboration",
+    "objectID": "publications/2023-covid-conservatism.html#bibtex",
+    "href": "publications/2023-covid-conservatism.html#bibtex",
+    "title": "How Did Covid-19 Affect Investors’ Interpretation of Earnings News? The Role of Accounting Conservatism",
     "section": "BibTeX",
-    "text": "BibTeX\n@book{devito2024tax,\n  title     = {Tax Avoidance Research: Exploring Networks and Dynamics of Global Academic Collaboration},\n  author    = {De Vito, Antonio and Grossetti, Francesco},\n  publisher = {Springer -- SIDREA Series in Accounting and Business Administration},\n  year      = {2024}\n}"
+    "text": "BibTeX\n@article{daugusta2023covid,\n  title   = {How Did {Covid-19} Affect Investors' Interpretation of Earnings News? {The} Role of Accounting Conservatism},\n  author  = {D'Augusta, Carlo and Grossetti, Francesco},\n  journal = {Finance Research Letters},\n  volume  = {52},\n  pages   = {103504},\n  year    = {2023},\n  doi     = {10.1016/j.frl.2022.103504}\n}"
   },
   {
-    "objectID": "code.html",
-    "href": "code.html",
-    "title": "Code",
+    "objectID": "publications/wip-ma-bankers.html",
+    "href": "publications/wip-ma-bankers.html",
+    "title": "M&A Bankers’ Human Capital: The Role of Expertise, Connections, and Background in Dealmaking",
     "section": "",
-    "text": "I develop open-source tools for empirical accounting and finance research. Each card below links to the project’s own documentation site or repository.\n\n\n\n\n\n\n\nNLPstudio\n\n\n\nR\n\nNLP\n\ntopic-modeling\n\nfeatured\n\n\n\nScalable, reproducible NLP workflows in R — corpus preparation, dictionaries, readability, similarity, and a consistent topic-model API across backends. Built on…\n\n\n\n\n\n\n\n\n\nOpTop\n\n\n\nR\n\nNLP\n\nmethods\n\nfeatured\n\n\n\nParametric tests to identify the optimal number of topics from a pool of LDA models, plus diagnostics for topic stability and redundancy. Companion code to Lewis & Grossetti…\n\n\n\n\n\n\n\n\n\naaiNB\n\n\n\nR\n\nNLP\n\nnaive-bayes\n\nreplication\n\n\n\nNaive Bayes training sets and classifiers for multi-dimensional financial narrative attributes. Companion code and data to Gietzmann, Grossetti & Lewis (2026), *Review of…\n\n\n\n\n\n\n\n\n\nmsmtools\n\n\n\nR\n\nbiostatistics\n\nmulti-state\n\nsurvival\n\n\n\nAugmented longitudinal data and diagnostics for multi-state models fitted with msm — augment(), polish(), survplot(), prevplot(). Stable lifecycle; also…\n\n\n\n\n\nNo matching items\n\nWhere possible, the code that accompanies my published papers is released alongside the working-paper version. If you are looking for replication materials for a specific paper and cannot find them, please email me."
+    "text": "Abstract forthcoming."
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Dr. Francesco Grossetti",
+    "objectID": "publications/wip-ma-bankers.html#abstract",
+    "href": "publications/wip-ma-bankers.html#abstract",
+    "title": "M&A Bankers’ Human Capital: The Role of Expertise, Connections, and Background in Dealmaking",
     "section": "",
-    "text": "Department of Accounting, Bocconi UniversityVia Roentgen 1, 20136 Milano, Italy\n  Bocconi Institute for Data Science and Analytics, Bocconi UniversityVia Roentgen 1, 20136 Milano, Italy\n  francesco.grossetti@unibocconi.it"
+    "text": "Abstract forthcoming."
   },
   {
-    "objectID": "index.html#short-bio",
-    "href": "index.html#short-bio",
-    "title": "Dr. Francesco Grossetti",
-    "section": "Short Bio",
-    "text": "Short Bio\nI am an Assistant Professor of Accounting Analytics and Data Science at the Department of Accounting at Bocconi University, a Fellow at the Bocconi Institute for Data Science and Analytics, and a member of the Bocconi Digital Transformation and AI Committee.\nI study core questions in accounting and finance — corporate disclosure and its consequences for firm tax outcomes, investor reactions to multi-dimensional financial narratives, and the dynamics through which corporate information reaches the market — using Natural Language Processing, machine learning, and computational statistics on large-scale textual and multimodal financial data. Methodologically, I draw on statistical learning and stochastic processes for sequential data, which let me model how corporate information evolves over time (disclosure cascades, topic model identification, and more).\nA second strand of my work is deliberately cross-disciplinary, cutting across accounting, marketing, statistics, and computer science. There I treat artificial intelligence and generative AI as objects of study rather than instruments: how large language models behave when asked to measure, judge, or stand in for people, and what researchers can legitimately expect of them — whether general-purpose models rival domain-calibrated ones, how much of a measure survives the numerical details of the computation behind it, and whether reproducing canonical behavioral effects is enough to call a model human-like. The same methodological impulse runs through my work on diagnostics for topic models, which brings regression-style effect sizes and residual checks to unsupervised text models.\nMy work has appeared in the Review of Accounting Studies, the Journal of Machine Learning Research, the Journal of Accounting and Public Policy, and other outlets.\n\nPositions\n\nAssistant Professor, Department of Accounting, Bocconi University · 2018 – present\nFellow, Bocconi Institute for Data Science and Analytics · 2018 – present\nVisiting Associate Professor (recurrent), NHH, Bergen · 2024 – present\nVisiting Assistant Professor, IE University, Madrid · October 2022\nPostdoctoral Fellow, Bocconi University · 2017 – 2018\nResearch Fellow, Politecnico di Milano · 2011 – 2013\n\n\n\nEducation\n\nPh.D. in Applied and Computational Statistics | Politecnico di Milano (MOX) · 2017\nM.Sc. in Astrophysics and Space Physics | Università di Milano-Bicocca\nB.Sc. in Physics | Università di Milano-Bicocca"
+    "objectID": "publications/wip-ma-bankers.html#citation",
+    "href": "publications/wip-ma-bankers.html#citation",
+    "title": "M&A Bankers’ Human Capital: The Role of Expertise, Connections, and Background in Dealmaking",
+    "section": "Citation",
+    "text": "Citation\nEllahie, A., Grossetti, F. & Vincenzi, R. (work in progress). M&A Bankers’ Human Capital: The Role of Expertise, Connections, and Background in Dealmaking."
   },
   {
-    "objectID": "index.html#featured-publications",
-    "href": "index.html#featured-publications",
-    "title": "Dr. Francesco Grossetti",
-    "section": "Featured Publications",
-    "text": "Featured Publications\n\n\n\n\n\nInvestor Distraction and Multi-Dimensional Financial Narrative\n\n\n\nReview of Accounting Studies (2026)\n\n\n\n\n\n\nMar 9, 2026\n\n\n\n\n\n\n\nUsing Narrative Disclosures to Predict Tax Outcomes\n\n\n\nReview of Accounting Studies (2026)\n\n\n\n\n\n\nOct 27, 2025\n\n\n\n\n\n\n\nA Statistical Approach for Optimal Topic Model Identification\n\n\n\nJournal of Machine Learning Research (2022)\n\n\n\n\n\n\nFeb 1, 2022\n\n\n\n\n\nNo matching items\n\nSee all publications →"
+    "objectID": "publications/wip-ma-bankers.html#bibtex",
+    "href": "publications/wip-ma-bankers.html#bibtex",
+    "title": "M&A Bankers’ Human Capital: The Role of Expertise, Connections, and Background in Dealmaking",
+    "section": "BibTeX",
+    "text": "BibTeX\n@unpublished{ellahie_ma_bankers,\n  title  = {M\\&A Bankers' Human Capital: The Role of Expertise, Connections, and Background in Dealmaking},\n  author = {Ellahie, Atif and Grossetti, Francesco and Vincenzi, Roberto},\n  note   = {Work in progress},\n  year   = {2025}\n}"
   },
   {
-    "objectID": "index.html#featured-code",
-    "href": "index.html#featured-code",
-    "title": "Dr. Francesco Grossetti",
-    "section": "Featured Code",
-    "text": "Featured Code\n\n\n\n\n\n\n\nNLPstudio\n\n\nScalable, reproducible NLP workflows in R — corpus preparation, dictionaries, readability, similarity, and a consistent topic-model API across backends. Built on…\n\n\n\n\n\n\n\n\n\nOpTop\n\n\nParametric tests to identify the optimal number of topics from a pool of LDA models, plus diagnostics for topic stability and redundancy. Companion code to Lewis & Grossetti…\n\n\n\n\n\nNo matching items\n\nSee all projects →"
+    "objectID": "publications/2016-tele-assistance-copd.html",
+    "href": "publications/2016-tele-assistance-copd.html",
+    "title": "Is There Any Additional Effect of Tele-Assistance on Long-Term Care Programmes in Hypercapnic COPD Patients? A Retrospective Study",
+    "section": "",
+    "text": "DOI | PubMed"
+  },
+  {
+    "objectID": "publications/2016-tele-assistance-copd.html#summary",
+    "href": "publications/2016-tele-assistance-copd.html#summary",
+    "title": "Is There Any Additional Effect of Tele-Assistance on Long-Term Care Programmes in Hypercapnic COPD Patients? A Retrospective Study",
+    "section": "Summary",
+    "text": "Summary\nWe study whether remote monitoring (tele-assistance) helps patients with severe chronic obstructive pulmonary disease who already receive oxygen therapy at home, with or without non-invasive ventilation. Re-analyzing one year of data from an earlier randomized study, we find that tele-assistance may lower the risk of exacerbations, most clearly when it is combined with ventilation. It may also reduce hospitalizations when added to oxygen therapy alone. We find no difference in mortality."
+  },
+  {
+    "objectID": "publications/2016-tele-assistance-copd.html#citation",
+    "href": "publications/2016-tele-assistance-copd.html#citation",
+    "title": "Is There Any Additional Effect of Tele-Assistance on Long-Term Care Programmes in Hypercapnic COPD Patients? A Retrospective Study",
+    "section": "Citation",
+    "text": "Citation\nVitacca, M., Paneroni, M., Grossetti, F. & Ambrosino, N. (2016). Is There Any Additional Effect of Tele-Assistance on Long-Term Care Programmes in Hypercapnic COPD Patients? A Retrospective Study. COPD: Journal of Chronic Obstructive Pulmonary Disease, 13(5), 576–582."
+  },
+  {
+    "objectID": "publications/2016-tele-assistance-copd.html#bibtex",
+    "href": "publications/2016-tele-assistance-copd.html#bibtex",
+    "title": "Is There Any Additional Effect of Tele-Assistance on Long-Term Care Programmes in Hypercapnic COPD Patients? A Retrospective Study",
+    "section": "BibTeX",
+    "text": "BibTeX\n@article{vitacca2016teleassistance,\n  title   = {Is There Any Additional Effect of Tele-Assistance on Long-Term Care Programmes in Hypercapnic {COPD} Patients? {A} Retrospective Study},\n  author  = {Vitacca, Michele and Paneroni, Mara and Grossetti, Francesco and Ambrosino, Nicolino},\n  journal = {COPD: Journal of Chronic Obstructive Pulmonary Disease},\n  volume  = {13},\n  number  = {5},\n  pages   = {576--582},\n  year    = {2016},\n  doi     = {10.3109/15412555.2016.1147542}\n}"
+  },
+  {
+    "objectID": "publications/wp-topic-gof.html",
+    "href": "publications/wp-topic-gof.html",
+    "title": "Goodness-of-Fit Indices and Diagnostics for Topic Models",
+    "section": "",
+    "text": "Unsupervised topic models are widely used for discovering thematic structure in text corpora, yet their evaluation still lacks continuous effect-size measures and residual diagnostics comparable to those routinely used in regression analysis. We develop a family of goodness-of-fit indices, \\(R^2_D(K)\\), that quantify the proportional reduction in discrepancy achieved by a \\(K\\)-topic model relative to a no-topics baseline in which all documents share a single global word distribution. We consider deviance, Pearson \\(\\chi^2\\), and squared-error discrepancies, each evaluated on a harmonized support and anchored by a global-baseline null and a saturated benchmark. We distinguish full-corpus indices, which summarize in-sample fit descriptively, from held-out indices, which support inference and topic-number comparison. We formalize the difference between Micro (pooled, discrepancy-weighted) and Macro (document-level, unweighted) aggregation and show that their gap diagnoses fit heterogeneity aligned with the baseline discrepancy, often but not only with document length. A dual word-level perspective highlights vocabulary regions that are systematically mispredicted. Finally, we develop held-out moment-based specification tests that project residuals onto vocabulary-level instruments and detect structured residual bias beyond overall fit summaries. Together, these tools provide an interpretable framework for assessing, comparing, and diagnosing topic models through regression-style effect sizes and residual checks."
+  },
+  {
+    "objectID": "publications/wp-topic-gof.html#abstract",
+    "href": "publications/wp-topic-gof.html#abstract",
+    "title": "Goodness-of-Fit Indices and Diagnostics for Topic Models",
+    "section": "",
+    "text": "Unsupervised topic models are widely used for discovering thematic structure in text corpora, yet their evaluation still lacks continuous effect-size measures and residual diagnostics comparable to those routinely used in regression analysis. We develop a family of goodness-of-fit indices, \\(R^2_D(K)\\), that quantify the proportional reduction in discrepancy achieved by a \\(K\\)-topic model relative to a no-topics baseline in which all documents share a single global word distribution. We consider deviance, Pearson \\(\\chi^2\\), and squared-error discrepancies, each evaluated on a harmonized support and anchored by a global-baseline null and a saturated benchmark. We distinguish full-corpus indices, which summarize in-sample fit descriptively, from held-out indices, which support inference and topic-number comparison. We formalize the difference between Micro (pooled, discrepancy-weighted) and Macro (document-level, unweighted) aggregation and show that their gap diagnoses fit heterogeneity aligned with the baseline discrepancy, often but not only with document length. A dual word-level perspective highlights vocabulary regions that are systematically mispredicted. Finally, we develop held-out moment-based specification tests that project residuals onto vocabulary-level instruments and detect structured residual bias beyond overall fit summaries. Together, these tools provide an interpretable framework for assessing, comparing, and diagnosing topic models through regression-style effect sizes and residual checks."
+  },
+  {
+    "objectID": "publications/wp-topic-gof.html#citation",
+    "href": "publications/wp-topic-gof.html#citation",
+    "title": "Goodness-of-Fit Indices and Diagnostics for Topic Models",
+    "section": "Citation",
+    "text": "Citation\nLewis, C. M. & Grossetti, F. (2026). Goodness-of-Fit Indices and Diagnostics for Topic Models. Working paper."
+  },
+  {
+    "objectID": "publications/wp-topic-gof.html#bibtex",
+    "href": "publications/wp-topic-gof.html#bibtex",
+    "title": "Goodness-of-Fit Indices and Diagnostics for Topic Models",
+    "section": "BibTeX",
+    "text": "BibTeX\n@unpublished{lewis2026gof,\n  title  = {Goodness-of-Fit Indices and Diagnostics for Topic Models},\n  author = {Lewis, Craig M. and Grossetti, Francesco},\n  note   = {Working paper, preparing for submission},\n  year   = {2026}\n}"
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "At Bocconi I have designed and direct courses that bring AI, data science, NLP, coding, and blockchain into the MSc. and BSc. curricula in Accounting, Finance, and Management.\nIn 2023–2024 I received the Bocconi Teaching Award for Innovation for the course Introduction to Blockchain."
+  },
+  {
+    "objectID": "teaching.html#current-courses-bocconi-university",
+    "href": "teaching.html#current-courses-bocconi-university",
+    "title": "Teaching",
+    "section": "Current courses | Bocconi University",
+    "text": "Current courses | Bocconi University\n\nBig Data for Business Decisions | MSc. Elective\nArtificial Intelligence for Accounting | BSc. in AI, Elective\nIntroduction to Blockchain | BSc. Elective | Bocconi Teaching Award for Innovation, 2023–2024\n\n\nSDA Bocconi School of Management\n\nMastering Data for Insurance | NLP Module, Executive Custom Program.\nThe CFO in the Age of Artificial Intelligence: Value and Responsibility | Executive Open Program."
+  },
+  {
+    "objectID": "teaching.html#nhh-and-free-university-of-bozen",
+    "href": "teaching.html#nhh-and-free-university-of-bozen",
+    "title": "Teaching",
+    "section": "NHH and Free University of Bozen",
+    "text": "NHH and Free University of Bozen\n\nIntroduction to Blockchain | NHH, Bergen | BSc. level | 2024–2027, recurring\nIntroduction to Blockchain | Free University of Bozen | MSc. level | 2024–2025"
+  },
+  {
+    "objectID": "teaching.html#service",
+    "href": "teaching.html#service",
+    "title": "Teaching",
+    "section": "Service",
+    "text": "Service\nI serve on the Editorial Board of Accounting in Europe (2026–2029), a journal of the European Accounting Association. At Bocconi, I represent the Department of Accounting on the Digital Transformation and AI Committee (since 2023) and I am a member of the Teaching Committee of the MSc. in Accounting and Financial Management (since 2020). I was the Scientific Program Coordinator of the 4th Bocconi Accounting Symposium (June 22–23, 2026) and co-organized the Accounting Department Seminar Series (2020–2021 and 2024).\nI review for the Journal of Accounting and Public Policy, the Journal of Business Finance & Accounting, Accounting Forum, Finance Research Letters, the International Review of Financial Analysis, the Journal of Management and Governance, and Health Care Management Science, and for the EAA Annual Congress, the FARS Midyear Meeting of the AAA, and the Hawaii Accounting Research Conference (HARC)."
+  },
+  {
+    "objectID": "teaching.html#advising",
+    "href": "teaching.html#advising",
+    "title": "Teaching",
+    "section": "Advising",
+    "text": "Advising\nSince 2018 I have advised more than 40 MSc. and 30 BSc. theses on corporate disclosure, NLP, machine learning, and blockchain applications in accounting. I also co-advise two third-year PhD students at Bocconi, with Prof. Pietro Bianchi as their main advisor.\nProspective advisees: please email me with a short note on your background and the questions you would like to work on."
+  },
+  {
+    "objectID": "teaching.html#past-courses-bocconi-university",
+    "href": "teaching.html#past-courses-bocconi-university",
+    "title": "Teaching",
+    "section": "Past courses | Bocconi University",
+    "text": "Past courses | Bocconi University\n\nComputational Applications in Accounting\nAccounting and Financial Statement Analysis — Module 1\nDeep Learning for Computer Vision\nComputer Programming and Database Systems"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Research",
+    "section": "",
+    "text": "My research uses NLP, machine learning, and computational statistics on large-scale textual and multimodal financial data to study corporate disclosure and its consequences — investor reactions to layered narratives, firm tax outcomes, disclosure cascades, and the diagnostics of topic models. Below: publications, working papers, work in progress, books, talks, grants and awards, and media coverage."
+  },
+  {
+    "objectID": "publications.html#publications-in-accounting-and-finance",
+    "href": "publications.html#publications-in-accounting-and-finance",
+    "title": "Research",
+    "section": "Publications in Accounting and Finance",
+    "text": "Publications in Accounting and Finance\n\n\n\nInvestor Distraction and Multi-Dimensional Financial Narrative\nReview of Accounting Studies (2026), 31, 334–373, with M. Gietzmann and C.M. Lewis\n\n\nUsing Narrative Disclosures to Predict Tax Outcomes\nReview of Accounting Studies (2026), 31, 374–412, with O. Bogachek, A. De Vito, and P. Demeré\n\n\nRisk Guidance and Anti-Corruption Language: Evidence from Corporate Codes of Conduct\nJournal of Risk Research (2024), 27(7), 735–769, with O. Bogachek and M. Gietzmann\n\n\nEnvironmental Awareness and Shareholder Proposals: The Case of the Deepwater Horizon Oil Spill Disaster\nCorporate Governance: The International Journal of Business in Society (2024), 24(1), 1–18, with C. D’Augusta and C. Imperatore\n\n\nWords and Numbers: A Disagreement Story from Post-Earnings Announcement Return and Volume Patterns\nFinance Research Letters (2023), 54, 103694, with C. D’Augusta and A. De Vito\n\n\nHow Did Covid-19 Affect Investors’ Interpretation of Earnings News? The Role of Accounting Conservatism\nFinance Research Letters (2023), 52, 103504, with C. D’Augusta\n\n\nBlockchain and Other Distributed Ledger Technologies: Where Is the Accounting?\nJournal of Accounting and Public Policy (2021), 40(5), 106881, with M. Gietzmann\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications.html#publications-in-machine-learning-physics-and-other-fields",
+    "href": "publications.html#publications-in-machine-learning-physics-and-other-fields",
+    "title": "Research",
+    "section": "Publications in Machine Learning, Physics, and Other Fields",
+    "text": "Publications in Machine Learning, Physics, and Other Fields\n\n\n\nA Statistical Approach for Optimal Topic Model Identification\nJournal of Machine Learning Research (2022), 23(58), 1–20, with C.M. Lewis\n\n\nImpact of In-Hospital Cardiac Rehabilitation on Mortality and Readmissions in Heart Failure: A Population Study in Lombardy, Italy, from 2005 to 2012\nEuropean Journal of Preventive Cardiology (2019), 26(8), 808–817, with S. Scalvini, A.M. Paganoni, M.T. La Rovere, R. Pedretti, and M. Frigerio\n\n\nA Multi-State Approach to Patients Affected by Chronic Heart Failure: The Value Added by Administrative Data\nHealth Care Management Science (2018), 21, 281–291, with F. Ieva and A.M. Paganoni\n\n\nFunctional Recovery After Rotator Cuff Repair: The Role of Biceps Surgery\nJournal of Sport Rehabilitation (2018), 27(1), 83–93, with B. Gialanella, M. Mazza, L. Danna, and L. Comini\n\n\nIs There Any Additional Effect of Tele-Assistance on Long-Term Care Programmes in Hypercapnic COPD Patients? A Retrospective Study\nCOPD: Journal of Chronic Obstructive Pulmonary Disease (2016), 13(5), 576–582, with M. Vitacca, M. Paneroni, and N. Ambrosino\n\n\nHα³: An Hα Imaging Survey of HI-Selected Galaxies from ALFALFA. II. Star Formation Properties of Galaxies in the Virgo Cluster and Surroundings\nAstronomy & Astrophysics (2013), 553, A89, with G. Gavazzi, M. Fumagalli, M. Fossati, V. Galardo, A. Boselli, R. Giovanelli, and M.P. Haynes\n\n\nHα³: An Hα Imaging Survey of HI-Selected Galaxies from ALFALFA. I. Catalogue in the Local Supercluster\nAstronomy & Astrophysics (2012), 545, A16, with G. Gavazzi, M. Fumagalli, V. Galardo, A. Boselli, R. Giovanelli, M.P. Haynes, and S. Fabello\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications.html#working-papers",
+    "href": "publications.html#working-papers",
+    "title": "Research",
+    "section": "Working papers",
+    "text": "Working papers\n\n\n\nFinTag2Text: Mapping Financial Statement Disclosures with XBRL Data\nRevising for 3rd-round resubmission at European Accounting Review, with C. Burd, E. Casi, and P. Lisowsky\n\n\nThe Information Content of Loan Contract Disclosures\nPreparing for submission, with I. Brancaccio and P. Demeré\n\n\nThe Reproducibility of Large Language Model Measures in Accounting Research\nSubmitted to Journal of Accounting Research (2027 JAR Conference), with T. Martens and C. Ferrantino\n\n\nGenerative AI and Human Judgment: Evidence from Earnings Calls\nPreparing for submission, with M. Gietzmann and C.M. Lewis\n\n\nGoodness-of-Fit Indices and Diagnostics for Topic Models\nPreparing for submission, with C.M. Lewis\n\n\nA Day in the Life: Mapping Brand DNA and Local Identities Through Multimodal User-Generated Content\nUnder revision, with M. Caprara, P. Cillo, and G. Rubera\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications.html#work-in-progress",
+    "href": "publications.html#work-in-progress",
+    "title": "Research",
+    "section": "Work in progress",
+    "text": "Work in progress\n\n\n\nThe Textual Origins of Loan Contract Amendments\nWith I. Brancaccio and P. Demeré\n\n\nM&A Bankers’ Human Capital: The Role of Expertise, Connections, and Background in Dealmaking\nWith A. Ellahie and R. Vincenzi\n\n\nDisclosure Cascade: A Hawkes Process Approach\nWith M. Gietzmann\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications.html#books-and-monographs",
+    "href": "publications.html#books-and-monographs",
+    "title": "Research",
+    "section": "Books and monographs",
+    "text": "Books and monographs\n\n\n\nValue Relevance of Textual Characteristics — Evidence from Annual Reports of U.S. Listed Firms\nSpringer – SIDREA Series in Accounting and Business Administration (2025), with O. Bogachek\n\n\nTax Avoidance Research: Exploring Networks and Dynamics of Global Academic Collaboration\nSpringer – SIDREA Series in Accounting and Business Administration (2024), with A. De Vito\n\n\nPython for Non-Pythonians: How to Win Over Programming Languages\nBocconi University Press – Egea (2019), with G. Rubera\n\n\nNo matching items"
+  },
+  {
+    "objectID": "publications.html#selected-talks",
+    "href": "publications.html#selected-talks",
+    "title": "Research",
+    "section": "Selected talks",
+    "text": "Selected talks\n\n2027 — Hawaii Accounting Research Conference (HARC, invited discussant). Scheduled: SIDREA (Roma Tre University); University of Amsterdam; Vrije Universiteit Amsterdam.\n2026 — ECB Digital Talk (invited); 48th EAA Annual Congress (Prague, presenter and discussant); Hanyang Accounting Research Symposium (Seoul, Korea); XLI AIDEA National Conference; NHH Invited Seminar (Bergen); BI Invited Seminar (Oslo).\n2025 — 47th EAA Annual Congress (Rome, discussant).\n2024 — CIVICA Faculty Short Visit Seminar, IE University.\n2023 — EAA Congress (Aalto, Helsinki); University of Padua.\n2022 — EAA Congress (NHH, Bergen); NHH Seminar Series.\n2021 — University of Bologna.\n2020 — Portsmouth Business School; Free University of Bozen-Bolzano.\n2019 — AAA Annual Meeting (San Francisco); IIRAF (Beijing).\n2018 — EAA Congress (Bocconi)."
+  },
+  {
+    "objectID": "publications.html#research-grants-and-awards",
+    "href": "publications.html#research-grants-and-awards",
+    "title": "Research",
+    "section": "Research grants and awards",
+    "text": "Research grants and awards\n\n2025, 2026 — Bocconi Research Excellence Awards, one for each of the two papers in the Review of Accounting Studies.\n2024–2026 — CIVICA Research Grant. EXECML — Using Machine Learning to Uncover Subjective Incentives in Executive Compensation, with J.P. Gomez and K. Valogianni (IE University) and M. Ivanova (NHH and Stockholm School of Economics). €35,000 (June 2024 – May 2026).\n2024 — CIVICA Faculty Short Visits Program. Optimal Benchmarking for Mutual Fund Performance Evaluation with Natural Language Processing, IE University, Madrid, Spain (March 2024).\n2020–2021 — Bocconi Senior Researchers’ Grant — Co-P.I. Multi-modal Communication in Corporate Reporting: Combining Words and Images in Corporate Disclosure. With A. Caglio (Bocconi University). €9,000 (November 2020 – November 2021).\n2019–2020 — Bocconi Junior Researchers’ Grant — P.I. edgartools: an Open Source Library to Efficiently Collect Financial Filings from SEC EDGAR Database. €8,000 (May 2019 – May 2020)."
+  },
+  {
+    "objectID": "publications.html#media-coverage",
+    "href": "publications.html#media-coverage",
+    "title": "Research",
+    "section": "Media coverage",
+    "text": "Media coverage\n\nIl Sole 24 Ore (Italy’s leading financial daily)\n\nQuando le parole anticipano le strategie fiscali, an article I wrote on our research on tax outcomes, February 12, 2026 (in Italian)\nBlockchain, un mondo oltre le criptovalute (video, in Italian)\nImprese: alla notte dei ricercatori fari accesi sulle “parole dei bilanci” (in Italian, archived copy)\n\nFT Talent Challenge Podcast\n\nHow To Navigate Blockchain\n\nBocconi Knowledge\n\nTaxation and AI, with P. Demeré (page 50, archived copy)\nCorporate Codes of Conduct Go Beyond Impression Marketing\nTo Understand Financial Disclosures, Transform Words Into Numbers\nFinding the Perfect Number\nBlockchain among the Elective Courses for BSc Students (archived copy)\n\nCorriere della Sera (Italy’s largest daily newspaper)\n\nDemocrazia e sicurezza grazie alla Blockchain? Entriamo nel futuro a occhi aperti (video, in Italian)\nFacebook cancella un miliardo di volti. Ma è davvero la fine del riconoscimento facciale? (video, in Italian)\n\nTgCom24 (Italian all-news television channel)\n\nLe criptovalute saranno le monete digitali del futuro o lo strumento per riciclaggio e illeciti? (in Italian)\n\nSüdtiroler Wirtschaftszeitung\n\nPredicting Firms’ Taxes\nFinancial Statements: What They Reveal About Firms’ Risks and Prospects"
   }
 ]

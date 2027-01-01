@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -44,14 +44,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-76fa0636f8f0471db87466b1bb44c0ae.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-25b603238559edd42d02b538ecaaa9ac.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-a846b178ceb5c1e73bb4afc552411e9c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-25b603238559edd42d02b538ecaaa9ac.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-35a4f3fdf89b025b14e29746b63ef0ff.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-d7ffb4caf65dfc74fe18c98a676bee13.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-35a4f3fdf89b025b14e29746b63ef0ff.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -82,20 +82,42 @@ ul.task-list li input[type="checkbox"] {
 <script>
 
   window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-published .list');
+    const listingTargetEl = window.document.querySelector('#listing-pubs-accounting .list');
     if (!listingTargetEl) {
       // No listing discovered, do not attach.
       return; 
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-author','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      valueNames: ['listing-project','listing-execute','listing-website','listing-filters','listing-format','listing-engines','listing-language','listing-title','listing-description','listing-author','listing-date','listing-categories','listing-venue','listing-volume','listing-pages','listing-status','listing-area','listing-cv-order','listing-cv-line','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-execute","listing-website","listing-filters","listing-format","listing-engines","listing-language","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-venue","listing-volume","listing-pages","listing-status","listing-area","listing-cv-order","listing-cv-line","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-published'] = new List('listing-published', options);
+    window['quarto-listings']['listing-pubs-accounting'] = new List('listing-pubs-accounting', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-pubs-other .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-execute','listing-website','listing-filters','listing-format','listing-engines','listing-language','listing-title','listing-description','listing-author','listing-date','listing-categories','listing-venue','listing-volume','listing-pages','listing-status','listing-area','listing-cv-order','listing-cv-line','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-execute","listing-website","listing-filters","listing-format","listing-engines","listing-language","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-venue","listing-volume","listing-pages","listing-status","listing-area","listing-cv-order","listing-cv-line","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-pubs-other'] = new List('listing-pubs-other', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -111,9 +133,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-author','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      valueNames: ['listing-project','listing-execute','listing-website','listing-filters','listing-format','listing-engines','listing-language','listing-title','listing-description','listing-author','listing-categories','listing-venue','listing-status','listing-cv-order','listing-cv-line','listing-path','listing-outputHref','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-execute","listing-website","listing-filters","listing-format","listing-engines","listing-language","listing-title","listing-description","listing-author","listing-categories","listing-venue","listing-status","listing-cv-order","listing-cv-line","listing-path","listing-outputHref","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -133,9 +155,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-author','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      valueNames: ['listing-project','listing-execute','listing-website','listing-filters','listing-format','listing-engines','listing-language','listing-title','listing-description','listing-author','listing-categories','listing-venue','listing-status','listing-cv-order','listing-cv-line','listing-path','listing-outputHref','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-execute","listing-website","listing-filters","listing-format","listing-engines","listing-language","listing-title","listing-description","listing-author","listing-categories","listing-venue","listing-status","listing-cv-order","listing-cv-line","listing-path","listing-outputHref","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -155,9 +177,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-date','listing-title','listing-author','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-project','listing-execute','listing-website','listing-filters','listing-format','listing-engines','listing-language','listing-title','listing-description','listing-author','listing-date','listing-categories','listing-venue','listing-year','listing-status','listing-cv-order','listing-cv-line','listing-path','listing-outputHref','listing-date-modified','listing-filename','listing-file-modified','listing-reading-time','listing-word-count',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-execute","listing-website","listing-filters","listing-format","listing-engines","listing-language","listing-title","listing-description","listing-author","listing-date","listing-categories","listing-venue","listing-year","listing-status","listing-cv-order","listing-cv-line","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -203,11 +225,11 @@ window.Quarto = {
 
 <link rel="stylesheet" href="styles.css">
 <meta property="og:title" content="Research – Dr.&nbsp;Francesco Grossetti">
-<meta property="og:description" content="Francesco Grossetti — Assistant Professor of Accounting Analytics and Data Science at Bocconi University. Research on corporate disclosure, tax outcomes, and investor reactions using NLP, machine learning, and computational statistics.">
+<meta property="og:description" content="Francesco Grossetti — Assistant Professor of Accounting Analytics at Bocconi University. Research on corporate disclosure, tax outcomes, and investor reactions using NLP, machine learning, and computational statistics.">
 <meta property="og:image" content="https://contefranz.github.io/profile.jpeg">
 <meta property="og:site_name" content="Dr.&nbsp;Francesco Grossetti">
 <meta name="twitter:title" content="Research – Dr.&nbsp;Francesco Grossetti">
-<meta name="twitter:description" content="Francesco Grossetti — Assistant Professor of Accounting Analytics and Data Science at Bocconi University. Research on corporate disclosure, tax outcomes, and investor reactions using NLP, machine learning, and computational statistics.">
+<meta name="twitter:description" content="Francesco Grossetti — Assistant Professor of Accounting Analytics at Bocconi University. Research on corporate disclosure, tax outcomes, and investor reactions using NLP, machine learning, and computational statistics.">
 <meta name="twitter:image" content="https://contefranz.github.io/profile.jpeg">
 <meta name="twitter:card" content="summary_large_image">
 </head>
@@ -449,12 +471,14 @@ window.Quarto = {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#published" id="toc-published" class="nav-link active" data-scroll-target="#published">Published</a></li>
+  <li><a href="#publications-in-accounting-and-finance" id="toc-publications-in-accounting-and-finance" class="nav-link active" data-scroll-target="#publications-in-accounting-and-finance">Publications in Accounting and Finance</a></li>
+  <li><a href="#publications-in-machine-learning-physics-and-other-fields" id="toc-publications-in-machine-learning-physics-and-other-fields" class="nav-link" data-scroll-target="#publications-in-machine-learning-physics-and-other-fields">Publications in Machine Learning, Physics, and Other Fields</a></li>
   <li><a href="#working-papers" id="toc-working-papers" class="nav-link" data-scroll-target="#working-papers">Working papers</a></li>
   <li><a href="#work-in-progress" id="toc-work-in-progress" class="nav-link" data-scroll-target="#work-in-progress">Work in progress</a></li>
   <li><a href="#books-and-monographs" id="toc-books-and-monographs" class="nav-link" data-scroll-target="#books-and-monographs">Books and monographs</a></li>
   <li><a href="#selected-talks" id="toc-selected-talks" class="nav-link" data-scroll-target="#selected-talks">Selected talks</a></li>
-  <li><a href="#research-grants" id="toc-research-grants" class="nav-link" data-scroll-target="#research-grants">Research grants</a></li>
+  <li><a href="#research-grants-and-awards" id="toc-research-grants-and-awards" class="nav-link" data-scroll-target="#research-grants-and-awards">Research grants and awards</a></li>
+  <li><a href="#media-coverage" id="toc-media-coverage" class="nav-link" data-scroll-target="#media-coverage">Media coverage</a></li>
   </ul>
 </nav>
     </div>
@@ -481,737 +505,211 @@ window.Quarto = {
 </header>
 
 
-<p>My research uses <strong>NLP</strong>, <strong>machine learning</strong>, and <strong>computational statistics</strong> on large-scale textual and multimodal financial data to study corporate disclosure and its consequences — investor reactions to layered narratives, firm tax outcomes, disclosure cascades, and the diagnostics of topic models. Below: published work, working papers, work in progress, books, and recent talks.</p>
-<section id="published" class="level2">
-<h2 class="anchored" data-anchor-id="published">Published</h2>
-<div id="listing-published" class="quarto-listing quarto-listing-container-default">
-<div class="listing-actions-group">
-   <div class="input-group input-group-sm quarto-listing-sort">
-    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-published-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-published'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
-      <option value="" disabled="" selected="" hidden="">Order By</option>
-      <option value="index" data-direction="asc">Default</option>
-      <option value="listing-date-sort" data-direction="asc">
-        Date - Oldest
-      </option>
-      <option value="listing-date-sort" data-direction="desc">
-        Date - Newest
-      </option>
-      <option value="listing-title" data-direction="asc">
-        Title
-      </option>
-    </select>
-  </div>
-    <div class="input-group input-group-sm quarto-listing-filter">
-      <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filter">
-    </div>
-</div>
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="cHVibGlzaGVkJTJDMjAyNiUyQ2FjY291bnRpbmclMkNOTFAlMkNkaXNjbG9zdXJlJTJDZmVhdHVyZWQ=" data-listing-date-sort="1773014400000" data-listing-file-modified-sort="1796054772939" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="222">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/2026-investor-distraction.html" class="no-external-icon">Investor Distraction and Multi-Dimensional Financial Narrative</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHVibGlzaGVk'); return false;">published</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('MjAyNg=='); return false;">2026</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YWNjb3VudGluZw=='); return false;">accounting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TkxQ'); return false;">NLP</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZGlzY2xvc3VyZQ=='); return false;">disclosure</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZmVhdHVyZWQ='); return false;">featured</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/2026-investor-distraction.html" class="no-external-icon">
-<p><em>Review of Accounting Studies</em> (2026)</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/2026-investor-distraction.html" class="no-external-icon">
-<div class="listing-date">
-Mar 9, 2026
-</div>
-<div class="listing-author">
-Miles Gietzmann, Francesco Grossetti, Craig M. Lewis
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-categories="cHVibGlzaGVkJTJDMjAyNiUyQ2FjY291bnRpbmclMkNOTFAlMkN0YXglMkNmZWF0dXJlZA==" data-listing-date-sort="1761523200000" data-listing-file-modified-sort="1796054772939" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="221">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/2026-narrative-tax-outcomes.html" class="no-external-icon">Using Narrative Disclosures to Predict Tax Outcomes</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHVibGlzaGVk'); return false;">published</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('MjAyNg=='); return false;">2026</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YWNjb3VudGluZw=='); return false;">accounting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TkxQ'); return false;">NLP</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dGF4'); return false;">tax</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZmVhdHVyZWQ='); return false;">featured</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/2026-narrative-tax-outcomes.html" class="no-external-icon">
-<p><em>Review of Accounting Studies</em> (2026)</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/2026-narrative-tax-outcomes.html" class="no-external-icon">
-<div class="listing-date">
-Oct 27, 2025
-</div>
-<div class="listing-author">
-Olga Bogachek, Antonio De Vito, Paul Demeré, Francesco Grossetti
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-categories="cHVibGlzaGVkJTJDMjAyNCUyQ2FjY291bnRpbmclMkNOTFAlMkNnb3Zlcm5hbmNl" data-listing-date-sort="1679011200000" data-listing-file-modified-sort="1796054772939" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="310">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/2024-risk-guidance-codes.html" class="no-external-icon">Risk Guidance and Anti-Corruption Language: Evidence from Corporate Codes of Conduct</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHVibGlzaGVk'); return false;">published</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('MjAyNA=='); return false;">2024</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YWNjb3VudGluZw=='); return false;">accounting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TkxQ'); return false;">NLP</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z292ZXJuYW5jZQ=='); return false;">governance</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/2024-risk-guidance-codes.html" class="no-external-icon">
-<p><em>Journal of Risk Research</em> (2024)</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/2024-risk-guidance-codes.html" class="no-external-icon">
-<div class="listing-date">
-Mar 17, 2023
-</div>
-<div class="listing-author">
-Olga Bogachek, Miles Gietzmann, Francesco Grossetti
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="3" data-categories="cHVibGlzaGVkJTJDMjAyMiUyQ21hY2hpbmUtbGVhcm5pbmclMkNOTFAlMkNtZXRob2RzJTJDZmVhdHVyZWQ=" data-listing-date-sort="1643673600000" data-listing-file-modified-sort="1796054772939" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="202">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/2022-topic-model-identification.html" class="no-external-icon">A Statistical Approach for Optimal Topic Model Identification</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHVibGlzaGVk'); return false;">published</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('MjAyMg=='); return false;">2022</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bWFjaGluZS1sZWFybmluZw=='); return false;">machine-learning</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TkxQ'); return false;">NLP</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bWV0aG9kcw=='); return false;">methods</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZmVhdHVyZWQ='); return false;">featured</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/2022-topic-model-identification.html" class="no-external-icon">
-<p><em>Journal of Machine Learning Research</em> (2022)</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/2022-topic-model-identification.html" class="no-external-icon">
-<div class="listing-date">
-Feb 1, 2022
-</div>
-<div class="listing-author">
-Craig M. Lewis, Francesco Grossetti
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="4" data-categories="cHVibGlzaGVkJTJDMjAyMSUyQ2FjY291bnRpbmclMkNibG9ja2NoYWlu" data-listing-date-sort="1628380800000" data-listing-file-modified-sort="1796054772939" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="204">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/2021-blockchain-accounting.html" class="no-external-icon">Blockchain and Other Distributed Ledger Technologies: Where Is the Accounting?</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHVibGlzaGVk'); return false;">published</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('MjAyMQ=='); return false;">2021</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YWNjb3VudGluZw=='); return false;">accounting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YmxvY2tjaGFpbg=='); return false;">blockchain</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/2021-blockchain-accounting.html" class="no-external-icon">
-<p><em>Journal of Accounting and Public Policy</em> (2021)</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/2021-blockchain-accounting.html" class="no-external-icon">
-<div class="listing-date">
-Aug 8, 2021
-</div>
-<div class="listing-author">
-Miles Gietzmann, Francesco Grossetti
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="5" data-categories="cHVibGlzaGVkJTJDMjAxOSUyQ2Jpb3N0YXRpc3RpY3MlMkNoZWFsdGhjYXJl" data-listing-date-sort="1598659200000" data-listing-file-modified-sort="1796054772939" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="324">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/2019-cardiac-rehab.html" class="no-external-icon">Impact of In-Hospital Cardiac Rehabilitation on Mortality and Readmissions in Heart Failure: A Population Study in Lombardy, Italy, from 2005 to 2012</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHVibGlzaGVk'); return false;">published</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('MjAxOQ=='); return false;">2019</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Ymlvc3RhdGlzdGljcw=='); return false;">biostatistics</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('aGVhbHRoY2FyZQ=='); return false;">healthcare</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/2019-cardiac-rehab.html" class="no-external-icon">
-<p><em>European Journal of Preventive Cardiology</em> (2019)</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/2019-cardiac-rehab.html" class="no-external-icon">
-<div class="listing-date">
-Aug 29, 2020
-</div>
-<div class="listing-author">
-Simonetta Scalvini, Francesco Grossetti, Anna Maria Paganoni, Maria Teresa La Rovere, Roberto F. E. Pedretti, Maria Frigerio
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="6" data-categories="cHVibGlzaGVkJTJDMjAxOCUyQ2Jpb3N0YXRpc3RpY3MlMkNoZWFsdGhjYXJl" data-listing-date-sort="1494288000000" data-listing-file-modified-sort="1796054772939" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="244">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/2018-multistate-readmissions.html" class="no-external-icon">A Multi-State Approach to Patients Affected by Chronic Heart Failure: The Value Added by Administrative Data</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHVibGlzaGVk'); return false;">published</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('MjAxOA=='); return false;">2018</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Ymlvc3RhdGlzdGljcw=='); return false;">biostatistics</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('aGVhbHRoY2FyZQ=='); return false;">healthcare</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/2018-multistate-readmissions.html" class="no-external-icon">
-<p><em>Health Care Management Science</em> (2018)</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/2018-multistate-readmissions.html" class="no-external-icon">
-<div class="listing-date">
-May 9, 2017
-</div>
-<div class="listing-author">
-Francesco Grossetti, Francesca Ieva, Anna Maria Paganoni
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="7" data-categories="cHVibGlzaGVkJTJDMjAxMyUyQ2FzdHJvcGh5c2ljcw==" data-listing-date-sort="1363132800000" data-listing-file-modified-sort="1796054772939" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="419">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/2013-halpha3-ii.html" class="no-external-icon">Hα³: An Hα Imaging Survey of HI-Selected Galaxies from ALFALFA. II. Star Formation Properties of Galaxies in the Virgo Cluster and Surroundings</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHVibGlzaGVk'); return false;">published</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('MjAxMw=='); return false;">2013</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YXN0cm9waHlzaWNz'); return false;">astrophysics</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/2013-halpha3-ii.html" class="no-external-icon">
-<p><em>Astronomy &amp; Astrophysics</em> (2013)</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/2013-halpha3-ii.html" class="no-external-icon">
-<div class="listing-date">
-Mar 13, 2013
-</div>
-<div class="listing-author">
-Giuseppe Gavazzi, Michele Fumagalli, Matteo Fossati, Vincenzo Galardo, Francesco Grossetti, Alessandro Boselli, Riccardo Giovanelli, Martha P. Haynes
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="8" data-categories="cHVibGlzaGVkJTJDMjAxMiUyQ2FzdHJvcGh5c2ljcw==" data-listing-date-sort="1337558400000" data-listing-file-modified-sort="1796054772938" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="333">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/2012-halpha3-i.html" class="no-external-icon">Hα³: An Hα Imaging Survey of HI-Selected Galaxies from ALFALFA. I. Catalogue in the Local Supercluster</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('cHVibGlzaGVk'); return false;">published</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('MjAxMg=='); return false;">2012</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YXN0cm9waHlzaWNz'); return false;">astrophysics</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/2012-halpha3-i.html" class="no-external-icon">
-<p><em>Astronomy &amp; Astrophysics</em> (2012)</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/2012-halpha3-i.html" class="no-external-icon">
-<div class="listing-date">
-May 21, 2012
-</div>
-<div class="listing-author">
-Giuseppe Gavazzi, Michele Fumagalli, Vincenzo Galardo, Francesco Grossetti, Alessandro Boselli, Riccardo Giovanelli, Martha P. Haynes, Silvia Fabello
-</div>
-</a>
-</div>
-</div>
-</div>
+<p>My research uses <strong>NLP</strong>, <strong>machine learning</strong>, and <strong>computational statistics</strong> on large-scale textual and multimodal financial data to study corporate disclosure and its consequences — investor reactions to layered narratives, firm tax outcomes, disclosure cascades, and the diagnostics of topic models. Below: publications, working papers, work in progress, books, talks, grants and awards, and media coverage.</p>
+<section id="publications-in-accounting-and-finance" class="level2">
+<h2 class="anchored" data-anchor-id="publications-in-accounting-and-finance">Publications in Accounting and Finance</h2>
+<div id="listing-pubs-accounting" class="quarto-listing quarto-listing-container-custom">
+<ol class="cv-list" reversed="">
+<li value="7">
+<p><a href="./publications/2026-investor-distraction.html" class="cv-title">Investor Distraction and Multi-Dimensional Financial Narrative</a></p>
+<p><span class="cv-line"><em>Review of Accounting Studies</em> (2026), 31, 334–373, with M.&nbsp;Gietzmann and C.M.&nbsp;Lewis</span></p>
+</li>
+<li value="6">
+<p><a href="./publications/2026-narrative-tax-outcomes.html" class="cv-title">Using Narrative Disclosures to Predict Tax Outcomes</a></p>
+<p><span class="cv-line"><em>Review of Accounting Studies</em> (2026), 31, 374–412, with O.&nbsp;Bogachek, A.&nbsp;De Vito, and P.&nbsp;Demeré</span></p>
+</li>
+<li value="5">
+<p><a href="./publications/2024-risk-guidance-codes.html" class="cv-title">Risk Guidance and Anti-Corruption Language: Evidence from Corporate Codes of Conduct</a></p>
+<p><span class="cv-line"><em>Journal of Risk Research</em> (2024), 27(7), 735–769, with O.&nbsp;Bogachek and M.&nbsp;Gietzmann</span></p>
+</li>
+<li value="4">
+<p><a href="./publications/2024-deepwater-proposals.html" class="cv-title">Environmental Awareness and Shareholder Proposals: The Case of the Deepwater Horizon Oil Spill Disaster</a></p>
+<p><span class="cv-line"><em>Corporate Governance: The International Journal of Business in Society</em> (2024), 24(1), 1–18, with C.&nbsp;D’Augusta and C.&nbsp;Imperatore</span></p>
+</li>
+<li value="3">
+<p><a href="./publications/2023-words-and-numbers.html" class="cv-title">Words and Numbers: A Disagreement Story from Post-Earnings Announcement Return and Volume Patterns</a></p>
+<p><span class="cv-line"><em>Finance Research Letters</em> (2023), 54, 103694, with C.&nbsp;D’Augusta and A.&nbsp;De Vito</span></p>
+</li>
+<li value="2">
+<p><a href="./publications/2023-covid-conservatism.html" class="cv-title">How Did Covid-19 Affect Investors’ Interpretation of Earnings News? The Role of Accounting Conservatism</a></p>
+<p><span class="cv-line"><em>Finance Research Letters</em> (2023), 52, 103504, with C.&nbsp;D’Augusta</span></p>
+</li>
+<li value="1">
+<p><a href="./publications/2021-blockchain-accounting.html" class="cv-title">Blockchain and Other Distributed Ledger Technologies: Where Is the Accounting?</a></p>
+<p><span class="cv-line"><em>Journal of Accounting and Public Policy</em> (2021), 40(5), 106881, with M.&nbsp;Gietzmann</span></p>
+</li>
+</ol>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
+</section>
+<section id="publications-in-machine-learning-physics-and-other-fields" class="level2">
+<h2 class="anchored" data-anchor-id="publications-in-machine-learning-physics-and-other-fields">Publications in Machine Learning, Physics, and Other Fields</h2>
+<div id="listing-pubs-other" class="quarto-listing quarto-listing-container-custom">
+<ol class="cv-list" reversed="">
+<li value="7">
+<p><a href="./publications/2022-topic-model-identification.html" class="cv-title">A Statistical Approach for Optimal Topic Model Identification</a></p>
+<p><span class="cv-line"><em>Journal of Machine Learning Research</em> (2022), 23(58), 1–20, with C.M.&nbsp;Lewis</span></p>
+</li>
+<li value="6">
+<p><a href="./publications/2019-cardiac-rehab.html" class="cv-title">Impact of In-Hospital Cardiac Rehabilitation on Mortality and Readmissions in Heart Failure: A Population Study in Lombardy, Italy, from 2005 to 2012</a></p>
+<p><span class="cv-line"><em>European Journal of Preventive Cardiology</em> (2019), 26(8), 808–817, with S.&nbsp;Scalvini, A.M.&nbsp;Paganoni, M.T.&nbsp;La Rovere, R.&nbsp;Pedretti, and M.&nbsp;Frigerio</span></p>
+</li>
+<li value="5">
+<p><a href="./publications/2018-multistate-readmissions.html" class="cv-title">A Multi-State Approach to Patients Affected by Chronic Heart Failure: The Value Added by Administrative Data</a></p>
+<p><span class="cv-line"><em>Health Care Management Science</em> (2018), 21, 281–291, with F.&nbsp;Ieva and A.M.&nbsp;Paganoni</span></p>
+</li>
+<li value="4">
+<p><a href="./publications/2018-rotator-cuff.html" class="cv-title">Functional Recovery After Rotator Cuff Repair: The Role of Biceps Surgery</a></p>
+<p><span class="cv-line"><em>Journal of Sport Rehabilitation</em> (2018), 27(1), 83–93, with B.&nbsp;Gialanella, M.&nbsp;Mazza, L.&nbsp;Danna, and L.&nbsp;Comini</span></p>
+</li>
+<li value="3">
+<p><a href="./publications/2016-tele-assistance-copd.html" class="cv-title">Is There Any Additional Effect of Tele-Assistance on Long-Term Care Programmes in Hypercapnic COPD Patients? A Retrospective Study</a></p>
+<p><span class="cv-line"><em>COPD: Journal of Chronic Obstructive Pulmonary Disease</em> (2016), 13(5), 576–582, with M.&nbsp;Vitacca, M.&nbsp;Paneroni, and N.&nbsp;Ambrosino</span></p>
+</li>
+<li value="2">
+<p><a href="./publications/2013-halpha3-ii.html" class="cv-title">Hα³: An Hα Imaging Survey of HI-Selected Galaxies from ALFALFA. II. Star Formation Properties of Galaxies in the Virgo Cluster and Surroundings</a></p>
+<p><span class="cv-line"><em>Astronomy &amp; Astrophysics</em> (2013), 553, A89, with G.&nbsp;Gavazzi, M.&nbsp;Fumagalli, M.&nbsp;Fossati, V.&nbsp;Galardo, A.&nbsp;Boselli, R.&nbsp;Giovanelli, and M.P.&nbsp;Haynes</span></p>
+</li>
+<li value="1">
+<p><a href="./publications/2012-halpha3-i.html" class="cv-title">Hα³: An Hα Imaging Survey of HI-Selected Galaxies from ALFALFA. I. Catalogue in the Local Supercluster</a></p>
+<p><span class="cv-line"><em>Astronomy &amp; Astrophysics</em> (2012), 545, A16, with G.&nbsp;Gavazzi, M.&nbsp;Fumagalli, V.&nbsp;Galardo, A.&nbsp;Boselli, R.&nbsp;Giovanelli, M.P.&nbsp;Haynes, and S.&nbsp;Fabello</span></p>
+</li>
+</ol>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 </section>
 <section id="working-papers" class="level2">
 <h2 class="anchored" data-anchor-id="working-papers">Working papers</h2>
-<div id="listing-working" class="quarto-listing quarto-listing-container-default">
-<div class="listing-actions-group">
-   <div class="input-group input-group-sm quarto-listing-sort">
-    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-working-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-working'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
-      <option value="" disabled="" selected="" hidden="">Order By</option>
-      <option value="index" data-direction="asc">Default</option>
-      <option value="listing-date-sort" data-direction="asc">
-        Date - Oldest
-      </option>
-      <option value="listing-date-sort" data-direction="desc">
-        Date - Newest
-      </option>
-      <option value="listing-title" data-direction="asc">
-        Title
-      </option>
-    </select>
-  </div>
-    <div class="input-group input-group-sm quarto-listing-filter">
-      <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filter">
-    </div>
-</div>
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="d29ya2luZyUyQ2FjY291bnRpbmclMkNOTFAlMkNYQlJMJTJDdGF4" data-listing-file-modified-sort="1796054772939" data-listing-reading-time-sort="2" data-listing-word-count-sort="255">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/wp-fintag2text.html" class="no-external-icon">FinTag2Text: Mapping Financial Statement Disclosures with XBRL Data</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('d29ya2luZw=='); return false;">working</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YWNjb3VudGluZw=='); return false;">accounting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TkxQ'); return false;">NLP</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('WEJSTA=='); return false;">XBRL</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('dGF4'); return false;">tax</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/wp-fintag2text.html" class="no-external-icon">
-<p>Working paper — revising for 3rd-round resubmission at European Accounting Review</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/wp-fintag2text.html" class="no-external-icon">
-<div class="listing-author">
-Carlyle Burd, Elisa Casi, Francesco Grossetti, Petro Lisowsky
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-categories="d29ya2luZyUyQ21hY2hpbmUtbGVhcm5pbmclMkNMTE0lMkNOTFA=" data-listing-file-modified-sort="1796054772939" data-listing-reading-time-sort="2" data-listing-word-count-sort="223">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/wp-human-touch-llm.html" class="no-external-icon">Generative AI and Human Judgment: Evidence from Earnings Calls</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('d29ya2luZw=='); return false;">working</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bWFjaGluZS1sZWFybmluZw=='); return false;">machine-learning</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TExN'); return false;">LLM</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TkxQ'); return false;">NLP</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/wp-human-touch-llm.html" class="no-external-icon">
-<p>Working paper — preparing for submission</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/wp-human-touch-llm.html" class="no-external-icon">
-<div class="listing-author">
-Miles Gietzmann, Francesco Grossetti, Craig M. Lewis
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-categories="d29ya2luZyUyQ2FjY291bnRpbmclMkNMTE0lMkNOTFAlMkNtZXRob2Rz" data-listing-file-modified-sort="1796054772939" data-listing-reading-time-sort="2" data-listing-word-count-sort="306">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/wp-llm-reproducibility.html" class="no-external-icon">The Reproducibility of Large Language Model Measures in Accounting Research</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('d29ya2luZw=='); return false;">working</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YWNjb3VudGluZw=='); return false;">accounting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TExN'); return false;">LLM</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TkxQ'); return false;">NLP</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bWV0aG9kcw=='); return false;">methods</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/wp-llm-reproducibility.html" class="no-external-icon">
-<p>Working paper — submitted to the Journal of Accounting Research</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/wp-llm-reproducibility.html" class="no-external-icon">
-<div class="listing-author">
-Tim Martens, Francesco Grossetti, Claudio Ferrantino
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="3" data-categories="d29ya2luZyUyQ2FjY291bnRpbmclMkNOTFA=" data-listing-file-modified-sort="1796054772939" data-listing-reading-time-sort="1" data-listing-word-count-sort="195">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/wp-loan-contract-disclosures.html" class="no-external-icon">The Information Content of Loan Contract Disclosures</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('d29ya2luZw=='); return false;">working</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YWNjb3VudGluZw=='); return false;">accounting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TkxQ'); return false;">NLP</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/wp-loan-contract-disclosures.html" class="no-external-icon">
-<p>Working paper — preparing for submission</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/wp-loan-contract-disclosures.html" class="no-external-icon">
-<div class="listing-author">
-Isabella Brancaccio, Paul Demeré, Francesco Grossetti
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="4" data-categories="d29ya2luZyUyQ21hY2hpbmUtbGVhcm5pbmclMkNOTFAlMkNtZXRob2Rz" data-listing-file-modified-sort="1796054772939" data-listing-reading-time-sort="2" data-listing-word-count-sort="249">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/wp-topic-gof.html" class="no-external-icon">Goodness-of-Fit Indices and Diagnostics for Topic Models</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('d29ya2luZw=='); return false;">working</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bWFjaGluZS1sZWFybmluZw=='); return false;">machine-learning</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TkxQ'); return false;">NLP</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('bWV0aG9kcw=='); return false;">methods</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/wp-topic-gof.html" class="no-external-icon">
-<p>Working paper — preparing for submission</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/wp-topic-gof.html" class="no-external-icon">
-<div class="listing-author">
-Craig M. Lewis, Francesco Grossetti
-</div>
-</a>
-</div>
-</div>
-</div>
+<div id="listing-working" class="quarto-listing quarto-listing-container-custom">
+<ol class="cv-list" reversed="">
+<li value="6">
+<p><a href="./publications/wp-fintag2text.html" class="cv-title">FinTag2Text: Mapping Financial Statement Disclosures with XBRL Data</a></p>
+<p><span class="cv-line">Revising for 3rd-round resubmission at <em>European Accounting Review</em>, with C.&nbsp;Burd, E.&nbsp;Casi, and P.&nbsp;Lisowsky</span></p>
+</li>
+<li value="5">
+<p><a href="./publications/wp-loan-contract-disclosures.html" class="cv-title">The Information Content of Loan Contract Disclosures</a></p>
+<p><span class="cv-line">Preparing for submission, with I.&nbsp;Brancaccio and P.&nbsp;Demeré</span></p>
+</li>
+<li value="4">
+<p><a href="./publications/wp-llm-reproducibility.html" class="cv-title">The Reproducibility of Large Language Model Measures in Accounting Research</a></p>
+<p><span class="cv-line">Submitted to <em>Journal of Accounting Research</em> (2027 JAR Conference), with T.&nbsp;Martens and C.&nbsp;Ferrantino</span></p>
+</li>
+<li value="3">
+<p><a href="./publications/wp-human-touch-llm.html" class="cv-title">Generative AI and Human Judgment: Evidence from Earnings Calls</a></p>
+<p><span class="cv-line">Preparing for submission, with M.&nbsp;Gietzmann and C.M.&nbsp;Lewis</span></p>
+</li>
+<li value="2">
+<p><a href="./publications/wp-topic-gof.html" class="cv-title">Goodness-of-Fit Indices and Diagnostics for Topic Models</a></p>
+<p><span class="cv-line">Preparing for submission, with C.M.&nbsp;Lewis</span></p>
+</li>
+<li value="1">
+<p><a href="./publications/wp-day-in-the-life.html" class="cv-title">A Day in the Life: Mapping Brand DNA and Local Identities Through Multimodal User-Generated Content</a></p>
+<p><span class="cv-line">Under revision, with M.&nbsp;Caprara, P.&nbsp;Cillo, and G.&nbsp;Rubera</span></p>
+</li>
+</ol>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 </section>
 <section id="work-in-progress" class="level2">
 <h2 class="anchored" data-anchor-id="work-in-progress">Work in progress</h2>
-<div id="listing-wip" class="quarto-listing quarto-listing-container-default">
-<div class="listing-actions-group">
-   <div class="input-group input-group-sm quarto-listing-sort">
-    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-wip-sort" class="form-select" aria-label="Order By" onchange="window['quarto-listings']['listing-wip'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
-      <option value="" disabled="" selected="" hidden="">Order By</option>
-      <option value="index" data-direction="asc">Default</option>
-      <option value="listing-date-sort" data-direction="asc">
-        Date - Oldest
-      </option>
-      <option value="listing-date-sort" data-direction="desc">
-        Date - Newest
-      </option>
-      <option value="listing-title" data-direction="asc">
-        Title
-      </option>
-    </select>
-  </div>
-    <div class="input-group input-group-sm quarto-listing-filter">
-      <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filter">
-    </div>
-</div>
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="d2lwJTJDYWNjb3VudGluZyUyQ05MUCUyQ3N0b2NoYXN0aWMtcHJvY2Vzc2Vz" data-listing-file-modified-sort="1796054772939" data-listing-reading-time-sort="1" data-listing-word-count-sort="48">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/wip-disclosure-cascade.html" class="no-external-icon">Disclosure Cascade: A Hawkes Process Approach</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('d2lw'); return false;">wip</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YWNjb3VudGluZw=='); return false;">accounting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TkxQ'); return false;">NLP</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('c3RvY2hhc3RpYy1wcm9jZXNzZXM='); return false;">stochastic-processes</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/wip-disclosure-cascade.html" class="no-external-icon">
-<p>Work in progress</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/wip-disclosure-cascade.html" class="no-external-icon">
-<div class="listing-author">
-Miles Gietzmann, Francesco Grossetti
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-categories="d2lwJTJDYWNjb3VudGluZyUyQ2NvcnBvcmF0ZS1maW5hbmNl" data-listing-file-modified-sort="1796054772939" data-listing-reading-time-sort="1" data-listing-word-count-sort="66">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/wip-ma-bankers.html" class="no-external-icon">M&amp;A Bankers’ Human Capital: The Role of Expertise, Connections, and Background in Dealmaking</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('d2lw'); return false;">wip</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YWNjb3VudGluZw=='); return false;">accounting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Y29ycG9yYXRlLWZpbmFuY2U='); return false;">corporate-finance</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/wip-ma-bankers.html" class="no-external-icon">
-<p>Work in progress</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/wip-ma-bankers.html" class="no-external-icon">
-<div class="listing-author">
-Atif Ellahie, Francesco Grossetti, Riccardo Vincenzi
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-categories="d2lwJTJDYWNjb3VudGluZyUyQ2dvdmVybmFuY2U=" data-listing-file-modified-sort="1796054772939" data-listing-reading-time-sort="1" data-listing-word-count-sort="68">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/wip-ties-that-blind.html" class="no-external-icon">Ties That Blind: Social Networks, Pressure, and CEO Wrongdoing</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('d2lw'); return false;">wip</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('YWNjb3VudGluZw=='); return false;">accounting</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Z292ZXJuYW5jZQ=='); return false;">governance</div>
-
-</div>
-<div class="listing-description">
-<a href="./publications/wip-ties-that-blind.html" class="no-external-icon">
-<p>Work in progress</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/wip-ties-that-blind.html" class="no-external-icon">
-<div class="listing-author">
-Ludovica Bullini Orlandi, Antonio De Vito, Paul Demeré, Francesco Grossetti
-</div>
-</a>
-</div>
-</div>
-</div>
+<div id="listing-wip" class="quarto-listing quarto-listing-container-custom">
+<ol class="cv-list" reversed="">
+<li value="3">
+<p><a href="./publications/wip-loan-amendments.html" class="cv-title">The Textual Origins of Loan Contract Amendments</a></p>
+<p><span class="cv-line">With I.&nbsp;Brancaccio and P.&nbsp;Demeré</span></p>
+</li>
+<li value="2">
+<p><a href="./publications/wip-ma-bankers.html" class="cv-title">M&amp;A Bankers’ Human Capital: The Role of Expertise, Connections, and Background in Dealmaking</a></p>
+<p><span class="cv-line">With A.&nbsp;Ellahie and R.&nbsp;Vincenzi</span></p>
+</li>
+<li value="1">
+<p><a href="./publications/wip-disclosure-cascade.html" class="cv-title">Disclosure Cascade: A Hawkes Process Approach</a></p>
+<p><span class="cv-line">With M.&nbsp;Gietzmann</span></p>
+</li>
+</ol>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 </section>
 <section id="books-and-monographs" class="level2">
 <h2 class="anchored" data-anchor-id="books-and-monographs">Books and monographs</h2>
-<div id="listing-books" class="quarto-listing quarto-listing-container-default">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="Ym9vayUyQzIwMjUlMkNhY2NvdW50aW5nJTJDTkxQ" data-listing-date-sort="1735689600000" data-listing-file-modified-sort="1796054772939" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="458">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/book-value-relevance-2025.html" class="no-external-icon">Value Relevance of Textual Characteristics — Evidence from Annual Reports of U.S. Listed Firms</a>
-</h3>
-<div class="listing-description">
-<a href="./publications/book-value-relevance-2025.html" class="no-external-icon">
-<p><em>Springer – SIDREA Series in Accounting and Business Administration</em> (2025)</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/book-value-relevance-2025.html" class="no-external-icon">
-<div class="listing-date">
-Jan 1, 2025
-</div>
-<div class="listing-author">
-Olga Bogachek, Francesco Grossetti
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-categories="Ym9vayUyQzIwMjQlMkNhY2NvdW50aW5nJTJDdGF4JTJDYmlibGlvbWV0cmljcw==" data-listing-date-sort="1704067200000" data-listing-file-modified-sort="1796054772939" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="279">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/book-tax-avoidance-2024.html" class="no-external-icon">Tax Avoidance Research: Exploring Networks and Dynamics of Global Academic Collaboration</a>
-</h3>
-<div class="listing-description">
-<a href="./publications/book-tax-avoidance-2024.html" class="no-external-icon">
-<p><em>Springer – SIDREA Series in Accounting and Business Administration</em> (2024)</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/book-tax-avoidance-2024.html" class="no-external-icon">
-<div class="listing-date">
-Jan 1, 2024
-</div>
-<div class="listing-author">
-Antonio De Vito, Francesco Grossetti
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-categories="Ym9vayUyQzIwMTklMkNwcm9ncmFtbWluZyUyQ2VkdWNhdGlvbg==" data-listing-date-sort="1546300800000" data-listing-file-modified-sort="1796054772939" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="88">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./publications/book-python-2019.html" class="no-external-icon">Python for Non-Pythonians: How to Win Over Programming Languages</a>
-</h3>
-<div class="listing-description">
-<a href="./publications/book-python-2019.html" class="no-external-icon">
-<p><em>Bocconi University Press – Egea</em> (2019)</p>
-</a>
-</div>
-</div>
-<div class="metadata">
-<a href="./publications/book-python-2019.html" class="no-external-icon">
-<div class="listing-date">
-Jan 1, 2019
-</div>
-<div class="listing-author">
-Francesco Grossetti, Gaia Rubera
-</div>
-</a>
-</div>
-</div>
-</div>
+<div id="listing-books" class="quarto-listing quarto-listing-container-custom">
+<ol class="cv-list" reversed="">
+<li value="3">
+<p><a href="./publications/book-value-relevance-2025.html" class="cv-title">Value Relevance of Textual Characteristics — Evidence from Annual Reports of U.S. Listed Firms</a></p>
+<p><span class="cv-line">Springer – SIDREA Series in Accounting and Business Administration (2025), with O.&nbsp;Bogachek</span></p>
+</li>
+<li value="2">
+<p><a href="./publications/book-tax-avoidance-2024.html" class="cv-title">Tax Avoidance Research: Exploring Networks and Dynamics of Global Academic Collaboration</a></p>
+<p><span class="cv-line">Springer – SIDREA Series in Accounting and Business Administration (2024), with A.&nbsp;De Vito</span></p>
+</li>
+<li value="1">
+<p><a href="./publications/book-python-2019.html" class="cv-title">Python for Non-Pythonians: How to Win Over Programming Languages</a></p>
+<p><span class="cv-line">Bocconi University Press – Egea (2019), with G.&nbsp;Rubera</span></p>
+</li>
+</ol>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 </section>
 <section id="selected-talks" class="level2">
 <h2 class="anchored" data-anchor-id="selected-talks">Selected talks</h2>
 <ul>
-<li><strong>2026</strong> — ECB Digital Talk (invited); 48th EAA Annual Congress (Prague); Hanyang Accounting Research Symposium (Seoul, Korea); NHH Invited Seminar (Bergen); BI Invited Seminar (Oslo).</li>
+<li><strong>2027</strong> — Hawaii Accounting Research Conference (HARC, invited discussant). Scheduled: SIDREA (Roma Tre University); University of Amsterdam; Vrije Universiteit Amsterdam.</li>
+<li><strong>2026</strong> — ECB Digital Talk (invited); 48th EAA Annual Congress (Prague, presenter and discussant); Hanyang Accounting Research Symposium (Seoul, Korea); XLI AIDEA National Conference; NHH Invited Seminar (Bergen); BI Invited Seminar (Oslo).</li>
 <li><strong>2025</strong> — 47th EAA Annual Congress (Rome, discussant).</li>
 <li><strong>2024</strong> — CIVICA Faculty Short Visit Seminar, IE University.</li>
 <li><strong>2023</strong> — EAA Congress (Aalto, Helsinki); University of Padua.</li>
 <li><strong>2022</strong> — EAA Congress (NHH, Bergen); NHH Seminar Series.</li>
 <li><strong>2021</strong> — University of Bologna.</li>
-<li><strong>2020</strong> — Portsmouth Business School.</li>
+<li><strong>2020</strong> — Portsmouth Business School; Free University of Bozen-Bolzano.</li>
 <li><strong>2019</strong> — AAA Annual Meeting (San Francisco); IIRAF (Beijing).</li>
 <li><strong>2018</strong> — EAA Congress (Bocconi).</li>
 </ul>
 </section>
-<section id="research-grants" class="level2">
-<h2 class="anchored" data-anchor-id="research-grants">Research grants</h2>
+<section id="research-grants-and-awards" class="level2">
+<h2 class="anchored" data-anchor-id="research-grants-and-awards">Research grants and awards</h2>
 <ul>
-<li><strong>2024–2026</strong> — <em>CIVICA Research Grant.</em> <strong>EXECML — Using Machine Learning to Uncover Subjective Incentives in Executive Compensation</strong>, with IE University and Stockholm School of Economics. €35,000 (June 2024 – May 2026).</li>
+<li><strong>2025, 2026</strong> — <em>Bocconi Research Excellence Awards</em>, one for each of the two papers in the <em>Review of Accounting Studies</em>.</li>
+<li><strong>2024–2026</strong> — <em>CIVICA Research Grant.</em> <strong>EXECML — Using Machine Learning to Uncover Subjective Incentives in Executive Compensation</strong>, with J.P. Gomez and K. Valogianni (IE University) and M. Ivanova (NHH and Stockholm School of Economics). €35,000 (June 2024 – May 2026).</li>
 <li><strong>2024</strong> — <em>CIVICA Faculty Short Visits Program.</em> <strong>Optimal Benchmarking for Mutual Fund Performance Evaluation with Natural Language Processing</strong>, IE University, Madrid, Spain (March 2024).</li>
-<li><strong>2020–2021</strong> — <em>Bocconi Senior Researchers’ Grant — Co-P.I.</em> <strong>Multi-modal Communication in Corporate Reporting: Combining Words and Images in Corporate Disclosure.</strong> €9,000 (November 2020 – November 2021).</li>
+<li><strong>2020–2021</strong> — <em>Bocconi Senior Researchers’ Grant — Co-P.I.</em> <strong>Multi-modal Communication in Corporate Reporting: Combining Words and Images in Corporate Disclosure.</strong> With A. Caglio (Bocconi University). €9,000 (November 2020 – November 2021).</li>
 <li><strong>2019–2020</strong> — <em>Bocconi Junior Researchers’ Grant — P.I.</em> <strong>edgartools: an Open Source Library to Efficiently Collect Financial Filings from SEC EDGAR Database.</strong> €8,000 (May 2019 – May 2020).</li>
+</ul>
+</section>
+<section id="media-coverage" class="level2">
+<h2 class="anchored" data-anchor-id="media-coverage">Media coverage</h2>
+<ul>
+<li><strong>Il Sole 24 Ore</strong> (Italy’s leading financial daily)
+<ul>
+<li><em>Quando le parole anticipano le strategie fiscali</em>, an article I wrote on our research on tax outcomes, February 12, 2026 (in Italian)</li>
+<li><a href="https://www.youtube.com/watch?v=N3tCFIBSnfA">Blockchain, un mondo oltre le criptovalute</a> (video, in Italian)</li>
+<li><a href="https://web.archive.org/web/20250927132145/https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/imprese-alla-notte-dei-ricercatori-fari-accesi-sulle-parole-dei-bilanci-nRC_27092025_1403_271310679.html">Imprese: alla notte dei ricercatori fari accesi sulle “parole dei bilanci”</a> (in Italian, archived copy)</li>
+</ul></li>
+<li><strong>FT Talent Challenge Podcast</strong>
+<ul>
+<li><a href="https://www.spreaker.com/episode/how-to-navigate-blockchain-with-francesco-grossetti--51416237">How To Navigate Blockchain</a></li>
+</ul></li>
+<li><strong>Bocconi Knowledge</strong>
+<ul>
+<li><a href="https://web.archive.org/web/20251120152910/https://www.viasarfatti25.unibocconi.it/rivista/2025/3/">Taxation and AI</a>, with P. Demeré (page 50, archived copy)</li>
+<li><a href="https://www.unibocconi.it/en/news/corporate-codes-conduct-go-beyond-impression-marketing">Corporate Codes of Conduct Go Beyond Impression Marketing</a></li>
+<li><a href="https://www.unibocconi.it/en/news/understand-financial-disclosures-transform-words-numbers">To Understand Financial Disclosures, Transform Words Into Numbers</a></li>
+<li><a href="https://www.unibocconi.it/en/news/finding-perfect-number">Finding the Perfect Number</a></li>
+<li><a href="https://web.archive.org/web/20240421025602/https://www.viasarfatti25.unibocconi.eu/notizia.php?idArt=20025">Blockchain among the Elective Courses for BSc Students</a> (archived copy)</li>
+</ul></li>
+<li><strong>Corriere della Sera</strong> (Italy’s largest daily newspaper)
+<ul>
+<li><a href="https://video.corriere.it/democrazia-sicurezza-grazie-blockchain-entriamo-futuro-occhi-aperti/37ea4f1c-f3bc-11e8-b6fd-3556737c89de">Democrazia e sicurezza grazie alla Blockchain? Entriamo nel futuro a occhi aperti</a> (video, in Italian)</li>
+<li><a href="https://video.corriere.it/news/snack-news/facebook-cancella-miliardo-volti-ma-davvero-fine-riconoscimento-facciale/32983d50-46f5-11ec-8bc9-3ede90e62115">Facebook cancella un miliardo di volti. Ma è davvero la fine del riconoscimento facciale?</a> (video, in Italian)</li>
+</ul></li>
+<li><strong>TgCom24</strong> (Italian all-news television channel)
+<ul>
+<li><a href="https://www.tgcom24.mediaset.it/tgcomlab/news-on-demand/le-criptovalute-saranno-le-monete-digitali-del-futuro-o-lo-strumento-per-riciclaggio-e-illeciti-_23253392-202002a.shtml">Le criptovalute saranno le monete digitali del futuro o lo strumento per riciclaggio e illeciti?</a> (in Italian)</li>
+</ul></li>
+<li><strong>Südtiroler Wirtschaftszeitung</strong>
+<ul>
+<li><a href="https://swz.it/predicting-firms-taxes/">Predicting Firms’ Taxes</a></li>
+<li><a href="https://swz.it/financial-statements-what-they-reveal-about-firms-risks-and-prospects/">Financial Statements: What They Reveal About Firms’ Risks and Prospects</a></li>
+</ul></li>
 </ul>
 
 
@@ -1773,7 +1271,7 @@ Francesco Grossetti, Gaia Rubera
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>© 2026 Francesco Grossetti</p>
+<p>© 2027 Francesco Grossetti</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

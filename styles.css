@@ -40,25 +40,29 @@ body {
 /* Research and Teaching pages: widen the body content column while keeping
    the right-side TOC. Targets `body-classes: page-wide` set in the
    respective .qmd frontmatter. Overrides Quarto's default
-   `minmax(500px, calc(850px - 3em))` body column with a higher cap. */
+   `minmax(500px, calc(850px - 3em))` body column with a higher cap.
+   Large screens only: the 500px minimum plus the margins is wider than a
+   phone or small tablet, where Quarto's own responsive grid takes over. */
 body.page-wide #quarto-content {
   max-width: 1500px;
 }
-body.page-wide #quarto-content.page-columns {
-  grid-template-columns:
-    [screen-start] 1.5em
-    [screen-start-inset] 5fr
-    [page-start page-start-inset] 35px
-    [body-start-outset] 35px
-    [body-start] 1.5em
-    [body-content-start] minmax(500px, 1100px)
-    [body-content-end] 1.5em
-    [body-end] 35px
-    [body-end-outset] minmax(75px, 145px)
-    [page-end-inset] 35px
-    [page-end] 5fr
-    [screen-end-inset] 1.5em
-    [screen-end] !important;
+@media (min-width: 992px) {
+  body.page-wide #quarto-content.page-columns {
+    grid-template-columns:
+      [screen-start] 1.5em
+      [screen-start-inset] 5fr
+      [page-start page-start-inset] 35px
+      [body-start-outset] 35px
+      [body-start] 1.5em
+      [body-content-start] minmax(500px, 1100px)
+      [body-content-end] 1.5em
+      [body-end] 35px
+      [body-end-outset] minmax(75px, 145px)
+      [page-end-inset] 35px
+      [page-end] 5fr
+      [screen-end-inset] 1.5em
+      [screen-end] !important;
+  }
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -299,6 +303,31 @@ ol li, ul li {
 .quarto-listing-default .listing-item:hover {
   border-color: var(--accent);
   background: var(--accent-soft);
+}
+
+/* CV-style numbered lists (Research page), from _templates/cv-list.ejs */
+.cv-list {
+  padding-left: 2.2rem;
+}
+.cv-list > li {
+  padding-left: 0.4rem;
+  margin-bottom: 1rem;
+}
+.cv-list > li::marker {
+  content: "[" counter(list-item) "] ";
+  color: var(--fg-muted);
+  font-size: 0.9em;
+  font-variant-numeric: tabular-nums;
+}
+.cv-list > li > p {
+  margin-bottom: 0;
+}
+.cv-list .cv-title {
+  font-weight: 600;
+}
+.cv-list .cv-line {
+  color: var(--fg-muted);
+  font-size: 0.95em;
 }
 
 /* Grid-type listing (Code page) */
