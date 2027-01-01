@@ -1,0 +1,51 @@
+---
+title: "Environmental Awareness and Shareholder Proposals: The Case of the Deepwater Horizon Oil Spill Disaster"
+description: "*Corporate Governance: The International Journal of Business in Society* (2024)"
+author:
+  - Carlo D'Augusta
+  - Francesco Grossetti
+  - Claudia Imperatore
+date: 2024-01-05
+categories: [published, 2024, accounting, NLP, governance]
+venue: "Corporate Governance: The International Journal of Business in Society"
+volume: "24"
+pages: "1–18"
+status: published
+area: accounting
+cv-order: 4
+cv-line: "*Corporate Governance: The International Journal of Business in Society* (2024), 24(1), 1–18, with C. D'Augusta and C. Imperatore"
+---
+
+[DOI](https://doi.org/10.1108/CG-03-2022-0139)
+
+## Abstract
+
+**Purpose**: We study the effect of increasing environmental awareness on shareholders' activism. Specifically, we examine whether growing environmental awareness is reflected in more aggressive environmental shareholder proposals.
+
+**Design/methodology/approach**: We use the 2010 Deepwater Horizon oil spill disaster as an exogenous event that increased shareholders' environmental awareness. We analyze the spill's effect on the tone of proposals about environmental issues and non-environmental topics.
+
+**Findings**: After the disaster, the tone of environmental proposals (i.e., the treatment group) is significantly more negative. In contrast, the tone of non-environmental proposals (i.e., the control group) is unaffected. We interpret this finding as direct evidence that the oil spill led to increased shareholder environmental activism through proposals that targeted the environmental risks surrounding the business more aggressively. By contrast, we find no effect of the oil spill on the tone of managers' responses to the proposals, consistent with managers refraining from emphasizing environmental threats.
+
+**Originality/value**: Anecdotal evidence and recent studies suggest a link between environmental disasters and shareholder pressure for corporate change. However, no prior research has investigated the channel through which shareholders could have exerted such pressure or has looked for direct evidence of it in the negotiations between shareholders and managers. By finding such evidence in shareholder proposals, we fill in this gap.
+
+## Citation
+
+D'Augusta, C., Grossetti, F. & Imperatore, C. (2024). Environmental
+Awareness and Shareholder Proposals: The Case of the Deepwater Horizon Oil
+Spill Disaster. *Corporate Governance: The International Journal of Business
+in Society*, 24(1), 1–18.
+
+## BibTeX
+
+```{.bibtex}
+@article{daugusta2024environmental,
+  title   = {Environmental Awareness and Shareholder Proposals: The Case of the {Deepwater Horizon} Oil Spill Disaster},
+  author  = {D'Augusta, Carlo and Grossetti, Francesco and Imperatore, Claudia},
+  journal = {Corporate Governance: The International Journal of Business in Society},
+  volume  = {24},
+  number  = {1},
+  pages   = {1--18},
+  year    = {2024},
+  doi     = {10.1108/CG-03-2022-0139}
+}
+```

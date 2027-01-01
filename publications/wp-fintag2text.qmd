@@ -10,6 +10,8 @@ author:
 categories: [working, accounting, NLP, XBRL, tax]
 venue: "Revising for 3rd-round resubmission at European Accounting Review"
 status: working
+cv-order: 6
+cv-line: "Revising for 3rd-round resubmission at *European Accounting Review*, with C. Burd, E. Casi, and P. Lisowsky"
 ---
 
 [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4070703)

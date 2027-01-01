@@ -16,6 +16,9 @@ venue: "Astronomy & Astrophysics"
 volume: "553"
 pages: "A89"
 status: published
+area: other
+cv-order: 2
+cv-line: "*Astronomy & Astrophysics* (2013), 553, A89, with G. Gavazzi, M. Fumagalli, M. Fossati, V. Galardo, A. Boselli, R. Giovanelli, and M.P. Haynes"
 ---
 
 [PDF](https://arxiv.org/pdf/1303.2846) | [arXiv](https://arxiv.org/abs/1303.2846)

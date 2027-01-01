@@ -10,6 +10,9 @@ venue: "Journal of Accounting and Public Policy"
 volume: "40"
 pages: "106881"
 status: published
+area: accounting
+cv-order: 1
+cv-line: "*Journal of Accounting and Public Policy* (2021), 40(5), 106881, with M. Gietzmann"
 ---
 
 [DOI](https://doi.org/10.1016/j.jaccpubpol.2021.106881)

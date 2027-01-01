@@ -10,6 +10,9 @@ venue: "Journal of Machine Learning Research"
 volume: "23"
 pages: "1–20"
 status: published
+area: other
+cv-order: 7
+cv-line: "*Journal of Machine Learning Research* (2022), 23(58), 1–20, with C.M. Lewis"
 ---
 
 [PDF](https://www.jmlr.org/papers/volume23/19-297/19-297.pdf) | [JMLR](https://www.jmlr.org/papers/v23/19-297.html) | [Code](https://github.com/contefranz/OpTop)

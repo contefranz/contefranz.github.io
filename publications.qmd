@@ -5,63 +5,55 @@ toc: true
 toc-location: right
 body-classes: page-wide
 listing:
-  - id: published
+  - id: pubs-accounting
     contents: "publications/*.qmd"
     include:
       status: "published"
-    type: default
-    sort: "date desc"
-    categories: false
-    sort-ui: [date, title]
-    filter-ui: true
-    fields: [date, title, author, description, categories]
-    field-display-names:
-      description: "Venue"
+      area: "accounting"
+    template: _templates/cv-list.ejs
+    sort: "cv-order desc"
+  - id: pubs-other
+    contents: "publications/*.qmd"
+    include:
+      status: "published"
+      area: "other"
+    template: _templates/cv-list.ejs
+    sort: "cv-order desc"
   - id: working
     contents: "publications/*.qmd"
     include:
       status: "working"
-    type: default
-    sort: "date desc"
-    categories: false
-    sort-ui: [date, title]
-    filter-ui: true
-    fields: [date, title, author, description, categories]
-    field-display-names:
-      description: "Status"
+    template: _templates/cv-list.ejs
+    sort: "cv-order desc"
   - id: wip
     contents: "publications/*.qmd"
     include:
       status: "wip"
-    type: default
-    sort: "date desc"
-    categories: false
-    sort-ui: [date, title]
-    filter-ui: true
-    fields: [date, title, author, description, categories]
-    field-display-names:
-      description: "Status"
+    template: _templates/cv-list.ejs
+    sort: "cv-order desc"
   - id: books
     contents: "publications/*.qmd"
     include:
       status: "book"
-    type: default
-    sort: "date desc"
-    fields: [date, title, author, description]
-    field-display-names:
-      description: "Publisher"
+    template: _templates/cv-list.ejs
+    sort: "cv-order desc"
 ---
 
 My research uses **NLP**, **machine learning**, and **computational
 statistics** on large-scale textual and multimodal financial data to study
 corporate disclosure and its consequences — investor reactions to layered
 narratives, firm tax outcomes, disclosure cascades, and the diagnostics of
-topic models. Below: published work, working papers, work in progress,
-books, and recent talks.
+topic models. Below: publications, working papers, work in progress, books,
+talks, grants and awards, and media coverage.
 
-## Published
+## Publications in Accounting and Finance
 
-::: {#published}
+::: {#pubs-accounting}
+:::
+
+## Publications in Machine Learning, Physics, and Other Fields
+
+::: {#pubs-other}
 :::
 
 ## Working papers
@@ -81,31 +73,68 @@ books, and recent talks.
 
 ## Selected talks
 
-- **2026** — ECB Digital Talk (invited); 48th EAA Annual Congress (Prague); Hanyang Accounting
-Research Symposium (Seoul, Korea); NHH Invited Seminar
-  (Bergen); BI Invited Seminar (Oslo).
+- **2027** — Hawaii Accounting Research Conference (HARC, invited
+  discussant). Scheduled: SIDREA (Roma Tre University); University of
+  Amsterdam; Vrije Universiteit Amsterdam.
+- **2026** — ECB Digital Talk (invited); 48th EAA Annual Congress (Prague,
+  presenter and discussant); Hanyang Accounting Research Symposium (Seoul,
+  Korea); XLI AIDEA National Conference; NHH Invited Seminar (Bergen); BI
+  Invited Seminar (Oslo).
 - **2025** — 47th EAA Annual Congress (Rome, discussant).
 - **2024** — CIVICA Faculty Short Visit Seminar, IE University.
 - **2023** — EAA Congress (Aalto, Helsinki); University of Padua.
 - **2022** — EAA Congress (NHH, Bergen); NHH Seminar Series.
 - **2021** — University of Bologna.
-- **2020** — Portsmouth Business School.
+- **2020** — Portsmouth Business School; Free University of Bozen-Bolzano.
 - **2019** — AAA Annual Meeting (San Francisco); IIRAF (Beijing).
 - **2018** — EAA Congress (Bocconi).
 
-## Research grants
+## Research grants and awards
 
+- **2025, 2026** — *Bocconi Research Excellence Awards*, one for each of the
+  two papers in the *Review of Accounting Studies*.
 - **2024–2026** — *CIVICA Research Grant.* **EXECML — Using Machine
   Learning to Uncover Subjective Incentives in Executive Compensation**,
-  with IE University and Stockholm School of Economics. €35,000 (June
-  2024 – May 2026).
+  with J.P. Gomez and K. Valogianni (IE University) and M. Ivanova (NHH and
+  Stockholm School of Economics). €35,000 (June 2024 – May 2026).
 - **2024** — *CIVICA Faculty Short Visits Program.* **Optimal Benchmarking
   for Mutual Fund Performance Evaluation with Natural Language
   Processing**, IE University, Madrid, Spain (March 2024).
 - **2020–2021** — *Bocconi Senior Researchers' Grant — Co-P.I.*
   **Multi-modal Communication in Corporate Reporting: Combining Words and
-  Images in Corporate Disclosure.** €9,000 (November 2020 – November
-  2021).
+  Images in Corporate Disclosure.** With A. Caglio (Bocconi University).
+  €9,000 (November 2020 – November 2021).
 - **2019–2020** — *Bocconi Junior Researchers' Grant — P.I.*
   **edgartools: an Open Source Library to Efficiently Collect Financial
   Filings from SEC EDGAR Database.** €8,000 (May 2019 – May 2020).
+
+## Media coverage
+
+- **Il Sole 24 Ore** (Italy's leading financial daily)
+  - *Quando le parole anticipano le strategie fiscali*, an article I wrote on
+    our research on tax outcomes, February 12, 2026 (in Italian)
+  - [Blockchain, un mondo oltre le criptovalute](https://www.youtube.com/watch?v=N3tCFIBSnfA)
+    (video, in Italian)
+  - [Imprese: alla notte dei ricercatori fari accesi sulle "parole dei bilanci"](https://web.archive.org/web/20250927132145/https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/imprese-alla-notte-dei-ricercatori-fari-accesi-sulle-parole-dei-bilanci-nRC_27092025_1403_271310679.html)
+    (in Italian, archived copy)
+- **FT Talent Challenge Podcast**
+  - [How To Navigate Blockchain](https://www.spreaker.com/episode/how-to-navigate-blockchain-with-francesco-grossetti--51416237)
+- **Bocconi Knowledge**
+  - [Taxation and AI](https://web.archive.org/web/20251120152910/https://www.viasarfatti25.unibocconi.it/rivista/2025/3/),
+    with P. Demeré (page 50, archived copy)
+  - [Corporate Codes of Conduct Go Beyond Impression Marketing](https://www.unibocconi.it/en/news/corporate-codes-conduct-go-beyond-impression-marketing)
+  - [To Understand Financial Disclosures, Transform Words Into Numbers](https://www.unibocconi.it/en/news/understand-financial-disclosures-transform-words-numbers)
+  - [Finding the Perfect Number](https://www.unibocconi.it/en/news/finding-perfect-number)
+  - [Blockchain among the Elective Courses for BSc Students](https://web.archive.org/web/20240421025602/https://www.viasarfatti25.unibocconi.eu/notizia.php?idArt=20025)
+    (archived copy)
+- **Corriere della Sera** (Italy's largest daily newspaper)
+  - [Democrazia e sicurezza grazie alla Blockchain? Entriamo nel futuro a occhi aperti](https://video.corriere.it/democrazia-sicurezza-grazie-blockchain-entriamo-futuro-occhi-aperti/37ea4f1c-f3bc-11e8-b6fd-3556737c89de)
+    (video, in Italian)
+  - [Facebook cancella un miliardo di volti. Ma è davvero la fine del riconoscimento facciale?](https://video.corriere.it/news/snack-news/facebook-cancella-miliardo-volti-ma-davvero-fine-riconoscimento-facciale/32983d50-46f5-11ec-8bc9-3ede90e62115)
+    (video, in Italian)
+- **TgCom24** (Italian all-news television channel)
+  - [Le criptovalute saranno le monete digitali del futuro o lo strumento per riciclaggio e illeciti?](https://www.tgcom24.mediaset.it/tgcomlab/news-on-demand/le-criptovalute-saranno-le-monete-digitali-del-futuro-o-lo-strumento-per-riciclaggio-e-illeciti-_23253392-202002a.shtml)
+    (in Italian)
+- **Südtiroler Wirtschaftszeitung**
+  - [Predicting Firms' Taxes](https://swz.it/predicting-firms-taxes/)
+  - [Financial Statements: What They Reveal About Firms' Risks and Prospects](https://swz.it/financial-statements-what-they-reveal-about-firms-risks-and-prospects/)

@@ -9,6 +9,8 @@ categories: [book, 2019, programming, education]
 venue: "Bocconi University Press – Egea"
 year: "2019"
 status: book
+cv-order: 1
+cv-line: "Bocconi University Press – Egea (2019), with G. Rubera"
 ---
 
 ## Abstract

@@ -1,0 +1,35 @@
+---
+title: "A Day in the Life: Mapping Brand DNA and Local Identities Through Multimodal User-Generated Content"
+description: "Working paper — under revision"
+author:
+  - Margherita Caprara
+  - Paola Cillo
+  - Francesco Grossetti
+  - Gaia Rubera
+categories: [working, marketing, computer-vision, NLP]
+venue: "Under revision"
+status: working
+cv-order: 1
+cv-line: "Under revision, with M. Caprara, P. Cillo, and G. Rubera"
+---
+
+## Abstract
+
+*Abstract forthcoming.*
+
+## Citation
+
+Caprara, M., Cillo, P., Grossetti, F. & Rubera, G. (2026). A Day in the
+Life: Mapping Brand DNA and Local Identities Through Multimodal
+User-Generated Content. *Working paper*.
+
+## BibTeX
+
+```{.bibtex}
+@unpublished{caprara2026day,
+  title  = {A Day in the Life: Mapping Brand {DNA} and Local Identities Through Multimodal User-Generated Content},
+  author = {Caprara, Margherita and Cillo, Paola and Grossetti, Francesco and Rubera, Gaia},
+  note   = {Working paper, under revision},
+  year   = {2026}
+}
+```

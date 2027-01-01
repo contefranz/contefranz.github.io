@@ -11,6 +11,9 @@ venue: "Review of Accounting Studies"
 volume: "31"
 pages: "334–373"
 status: published
+area: accounting
+cv-order: 7
+cv-line: "*Review of Accounting Studies* (2026), 31, 334–373, with M. Gietzmann and C.M. Lewis"
 ---
 
 [PDF](https://link.springer.com/content/pdf/10.1007/s11142-026-09950-7.pdf) | [DOI](https://doi.org/10.1007/s11142-026-09950-7) | [Code](https://github.com/contefranz/aaiNB)

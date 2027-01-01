@@ -8,6 +8,8 @@ author:
 categories: [working, machine-learning, NLP, methods]
 venue: "Preparing for submission"
 status: working
+cv-order: 2
+cv-line: "Preparing for submission, with C.M. Lewis"
 ---
 
 ## Abstract
@@ -17,16 +19,16 @@ their evaluation still lacks continuous effect-size measures and residual diagno
   
 ## Citation
 
-Lewis, C. M. & Grossetti, F (2026). Goodness-of-Fit Indices and
+Lewis, C. M. & Grossetti, F. (2026). Goodness-of-Fit Indices and
 Diagnostics for Topic Models. *Working paper*.
 
 ## BibTeX
 
 ```{.bibtex}
-@unpublished{grossetti2025gof,
+@unpublished{lewis2026gof,
   title  = {Goodness-of-Fit Indices and Diagnostics for Topic Models},
-  author = {Grossetti, Francesco and Lewis, Craig M.},
+  author = {Lewis, Craig M. and Grossetti, Francesco},
   note   = {Working paper, preparing for submission},
-  year   = {2025}
+  year   = {2026}
 }
 ```

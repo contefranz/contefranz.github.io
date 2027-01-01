@@ -1,0 +1,33 @@
+---
+title: "The Textual Origins of Loan Contract Amendments"
+description: "Work in progress"
+author:
+  - Isabella Brancaccio
+  - Paul Demeré
+  - Francesco Grossetti
+categories: [wip, accounting, NLP]
+venue: "Work in progress"
+status: wip
+cv-order: 3
+cv-line: "With I. Brancaccio and P. Demeré"
+---
+
+## Abstract
+
+*Abstract forthcoming.*
+
+## Citation
+
+Brancaccio, I., Demeré, P. & Grossetti, F. (work in progress). The Textual
+Origins of Loan Contract Amendments.
+
+## BibTeX
+
+```{.bibtex}
+@unpublished{brancaccio_loan_amendments,
+  title  = {The Textual Origins of Loan Contract Amendments},
+  author = {Brancaccio, Isabella and Demer{\'e}, Paul and Grossetti, Francesco},
+  note   = {Work in progress},
+  year   = {2026}
+}
+```

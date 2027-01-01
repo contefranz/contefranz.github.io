@@ -1,0 +1,43 @@
+---
+title: "Words and Numbers: A Disagreement Story from Post-Earnings Announcement Return and Volume Patterns"
+description: "*Finance Research Letters* (2023)"
+author:
+  - Carlo D'Augusta
+  - Antonio De Vito
+  - Francesco Grossetti
+date: 2023-06-01
+categories: [published, 2023, accounting, finance, disclosure]
+venue: "Finance Research Letters"
+volume: "54"
+pages: "103694"
+status: published
+area: accounting
+cv-order: 3
+cv-line: "*Finance Research Letters* (2023), 54, 103694, with C. D'Augusta and A. De Vito"
+---
+
+[DOI](https://doi.org/10.1016/j.frl.2023.103694)
+
+## Abstract
+
+We examine whether disclosure readability affects investor disagreement following earnings announcements. Analyzing annual announcements by U.S.-listed firms between 2007 and 2018, we find that firms with lower disclosure readability experience higher unexplained trade volume and abnormal volatility after the announcement, consistent with low readability generating investor disagreement. We also show that financial analysts help alleviate the disagreement induced by low readability. Moreover, we document that low readability is unassociated with post-announcement returns, indicating that readability-driven disagreement spurs unexplained trade volume and volatility without affecting the aggregate market valuation. Overall, the results suggest that low disclosure readability increases stock-market investor disagreement.
+
+## Citation
+
+D'Augusta, C., De Vito, A. & Grossetti, F. (2023). Words and Numbers: A
+Disagreement Story from Post-Earnings Announcement Return and Volume
+Patterns. *Finance Research Letters*, 54, 103694.
+
+## BibTeX
+
+```{.bibtex}
+@article{daugusta2023words,
+  title   = {Words and Numbers: A Disagreement Story from Post-Earnings Announcement Return and Volume Patterns},
+  author  = {D'Augusta, Carlo and De Vito, Antonio and Grossetti, Francesco},
+  journal = {Finance Research Letters},
+  volume  = {54},
+  pages   = {103694},
+  year    = {2023},
+  doi     = {10.1016/j.frl.2023.103694}
+}
+```

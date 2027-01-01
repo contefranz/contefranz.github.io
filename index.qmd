@@ -1,6 +1,6 @@
 ---
 title: "Dr. Francesco Grossetti"
-subtitle: "Assistant Professor of Accounting Analytics and Data Science"
+subtitle: "Assistant Professor of Accounting Analytics"
 about:
   template: trestles
   image: profile.jpeg
@@ -32,7 +32,7 @@ include-in-header:
         "name": "Francesco Grossetti",
         "givenName": "Francesco",
         "familyName": "Grossetti",
-        "jobTitle": "Assistant Professor of Accounting Analytics and Data Science",
+        "jobTitle": "Assistant Professor of Accounting Analytics",
         "affiliation": [
           {
             "@type": "CollegeOrUniversity",
@@ -106,21 +106,20 @@ document.addEventListener('DOMContentLoaded', () => {
 
 ## Short Bio
 
-I am an Assistant Professor of Accounting Analytics and Data Science at the
+I am an Assistant Professor of Accounting Analytics at the
 [Department of Accounting](https://accounting.unibocconi.eu) at Bocconi
 University, a Fellow at the
 [Bocconi Institute for Data Science and Analytics](https://bidsa.unibocconi.eu),
 and a member of the Bocconi Digital Transformation and AI Committee.
 
-I study core questions in **accounting and finance** — corporate
-disclosure and its consequences for firm tax outcomes, investor reactions
-to multi-dimensional financial narratives, and the dynamics through which
-corporate information reaches the market — using **Natural Language
-Processing**, **machine learning**, and **computational statistics** on
-large-scale textual and multimodal financial data. Methodologically, I
-draw on statistical learning and stochastic processes for sequential
-data, which let me model how corporate information evolves over time
-(disclosure cascades, topic model identification, and more).
+I study the **text that firms disclose** and its relation to the numbers they
+report, through three questions: what narrative and contractual disclosures
+add to the numbers; how the form of a disclosure affects how well and how
+quickly it is processed; and how reliably the constructs we extract from text,
+with topic models or large language models, are measured. I came to accounting
+from physics and statistics, and I use **natural language processing**,
+**machine learning**, and **computational statistics** to build these measures
+and test them.
 
 A second strand of my work is deliberately **cross-disciplinary**, cutting
 across accounting, marketing, statistics, and computer science. There I
@@ -128,9 +127,8 @@ treat **artificial intelligence** and **generative AI** as objects of study
 rather than instruments: how **large language models** behave when asked to
 measure, judge, or stand in for people, and what researchers can
 legitimately expect of them — whether general-purpose models rival
-domain-calibrated ones, how much of a measure survives the numerical
-details of the computation behind it, and whether reproducing canonical
-behavioral effects is enough to call a model human-like. The same
+domain-calibrated ones, and how much of a measure survives the numerical
+details of the computation behind it. The same
 methodological impulse runs through my work on **diagnostics for topic
 models**, which brings regression-style effect sizes and residual checks to
 unsupervised text models.
@@ -144,7 +142,7 @@ Public Policy*, and other outlets.
 
 - **Assistant Professor**, Department of Accounting, Bocconi University · 2018 – present
 - **Fellow**, Bocconi Institute for Data Science and Analytics · 2018 – present
-- **Visiting Associate Professor** (recurrent), NHH, Bergen · 2024 – present
+- **Visiting Associate Professor** (recurrent), NHH, Bergen · 2024 – 2027
 - **Visiting Assistant Professor**, IE University, Madrid · October 2022
 - **Postdoctoral Fellow**, Bocconi University · 2017 – 2018
 - **Research Fellow**, Politecnico di Milano · 2011 – 2013

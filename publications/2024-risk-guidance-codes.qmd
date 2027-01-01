@@ -11,6 +11,9 @@ venue: "Journal of Risk Research"
 volume: "27"
 pages: "735–769"
 status: published
+area: accounting
+cv-order: 5
+cv-line: "*Journal of Risk Research* (2024), 27(7), 735–769, with O. Bogachek and M. Gietzmann"
 ---
 
 [DOI](https://doi.org/10.1080/13669877.2023.2181857) | [Publisher](https://www.tandfonline.com/doi/full/10.1080/13669877.2023.2181857)

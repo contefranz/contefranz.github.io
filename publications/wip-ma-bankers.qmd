@@ -4,11 +4,13 @@ description: "Work in progress"
 author:
   - Atif Ellahie
   - Francesco Grossetti
-  - Riccardo Vincenzi
+  - Roberto Vincenzi
 # date: 2025-06-01
 categories: [wip, accounting, corporate-finance]
 venue: "Work in progress"
 status: wip
+cv-order: 2
+cv-line: "With A. Ellahie and R. Vincenzi"
 ---
 
 ## Abstract
@@ -26,7 +28,7 @@ Dealmaking.
 ```{.bibtex}
 @unpublished{ellahie_ma_bankers,
   title  = {M\&A Bankers' Human Capital: The Role of Expertise, Connections, and Background in Dealmaking},
-  author = {Ellahie, Atif and Grossetti, Francesco and Vincenzi, Riccardo},
+  author = {Ellahie, Atif and Grossetti, Francesco and Vincenzi, Roberto},
   note   = {Work in progress},
   year   = {2025}
 }

@@ -23,28 +23,39 @@ Innovation** for the course *Introduction to Blockchain*.
 ### SDA Bocconi School of Management
 
 - Mastering Data for Insurance | NLP Module, Executive Custom Program.
-<!-- - Il CFO nell'era dell'Intelligenza Artificiale: valore e responsabilità | SDA Bocconi Open Program -->
+- The CFO in the Age of Artificial Intelligence: Value and Responsibility | Executive Open Program.
 
 ## NHH and Free University of Bozen
 
-- Introduction to Blockchain | *NHH, Bergen* | *BSc. level* | *2024–present,
+- Introduction to Blockchain | *NHH, Bergen* | *BSc. level* | *2024–2027,
   recurring*
 - Introduction to Blockchain | *Free University of Bozen* | *MSc. level* |
-  *2025*
+  *2024–2025*
 
 ## Service
 
-I serve on the **Editorial Board** of *Accounting in Europe* (2026–2029)
-and as **Scientific Program Coordinator** of the 4th Bocconi Accounting
-Symposium (June 22–23, 2026). I review for the *Journal of Accounting and
-Public Policy*, the *Journal of Business, Finance, and Accounting*, and
-the FARS section of AAA.
+I serve on the **Editorial Board** of *Accounting in Europe* (2026–2029), a
+journal of the European Accounting Association. At Bocconi, I represent the
+Department of Accounting on the **Digital Transformation and AI Committee**
+(since 2023) and I am a member of the **Teaching Committee** of the MSc. in
+Accounting and Financial Management (since 2020). I was the **Scientific
+Program Coordinator** of the 4th Bocconi Accounting Symposium (June 22–23,
+2026) and co-organized the Accounting Department Seminar Series (2020–2021 and
+2024).
+
+I review for the *Journal of Accounting and Public Policy*, the *Journal of
+Business Finance & Accounting*, *Accounting Forum*, *Finance Research
+Letters*, the *International Review of Financial Analysis*, the *Journal of
+Management and Governance*, and *Health Care Management Science*, and for the
+EAA Annual Congress, the FARS Midyear Meeting of the AAA, and the Hawaii
+Accounting Research Conference (HARC).
 
 ## Advising
 
 Since 2018 I have advised more than **40 MSc.** and **30 BSc.** theses on
 corporate disclosure, NLP, machine learning, and blockchain applications
-in accounting.
+in accounting. I also co-advise two third-year PhD students at Bocconi, with
+Prof. Pietro Bianchi as their main advisor.
 
 Prospective advisees: please [email me](mailto:francesco.grossetti@unibocconi.it)
 with a short note on your background and the questions you would like to
@@ -52,7 +63,7 @@ work on.
 
 ## Past courses | Bocconi University
 
-- Statistical and Computational Methods in Accounting
-- Accounting and Financial Statement Analysis — Module I
+- Computational Applications in Accounting
+- Accounting and Financial Statement Analysis — Module 1
 - Deep Learning for Computer Vision
 - Computer Programming and Database Systems

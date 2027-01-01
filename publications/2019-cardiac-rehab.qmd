@@ -8,12 +8,15 @@ author:
   - Maria Teresa La Rovere
   - Roberto F. E. Pedretti
   - Maria Frigerio
-date: 2020-08-29
+date: 2019-02-27
 categories: [published, 2019, biostatistics, healthcare]
 venue: "European Journal of Preventive Cardiology"
 volume: "26"
 pages: "808–817"
 status: published
+area: other
+cv-order: 6
+cv-line: "*European Journal of Preventive Cardiology* (2019), 26(8), 808–817, with S. Scalvini, A.M. Paganoni, M.T. La Rovere, R. Pedretti, and M. Frigerio"
 ---
 
 [DOI](https://doi.org/10.1177/2047487319833512) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/30813817/)

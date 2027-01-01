@@ -11,6 +11,9 @@ venue: "Health Care Management Science"
 volume: "21"
 pages: "281–291"
 status: published
+area: other
+cv-order: 5
+cv-line: "*Health Care Management Science* (2018), 21, 281–291, with F. Ieva and A.M. Paganoni"
 ---
 
 [DOI](https://doi.org/10.1007/s10729-017-9400-z) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/28488196/) | [Code](https://github.com/contefranz/msmtools)

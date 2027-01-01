@@ -1,6 +1,6 @@
 ### Hi, I am Francesco! 👋
 
-I am an Assistant Professor of Accounting Analytics and Data Science at the Department of Accounting at Bocconi University.
+I am an Assistant Professor of Accounting Analytics at the Department of Accounting at Bocconi University.
 
 I am also a fellow at the Bocconi Institute for Data Science and Analyics. 
 

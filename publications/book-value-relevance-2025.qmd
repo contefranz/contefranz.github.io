@@ -9,6 +9,8 @@ categories: [book, 2025, accounting, NLP]
 venue: "Springer – SIDREA Series in Accounting and Business Administration"
 year: "2025"
 status: book
+cv-order: 3
+cv-line: "Springer – SIDREA Series in Accounting and Business Administration (2025), with O. Bogachek"
 ---
 
 ## About this book

@@ -1,0 +1,42 @@
+---
+title: "How Did Covid-19 Affect Investors' Interpretation of Earnings News? The Role of Accounting Conservatism"
+description: "*Finance Research Letters* (2023)"
+author:
+  - Carlo D'Augusta
+  - Francesco Grossetti
+date: 2023-03-01
+categories: [published, 2023, accounting, finance]
+venue: "Finance Research Letters"
+volume: "52"
+pages: "103504"
+status: published
+area: accounting
+cv-order: 2
+cv-line: "*Finance Research Letters* (2023), 52, 103504, with C. D'Augusta"
+---
+
+[DOI](https://doi.org/10.1016/j.frl.2022.103504)
+
+## Abstract
+
+We examine how investors interpreted earnings news when the Covid-19 pandemic began. We argue the pandemic made investors unsure about the earnings news' reliability and valuation implications. We compare earnings announcements in early 2020 to those between 2015 and 2019. During Covid, earnings news significantly increased (decreased) post-announcement abnormal volatility (returns), consistent with investors' struggling to price the news. However, we find that Covid did not have such an effect on firms that had priorly established a reputation for conservative accounting. This suggests that conservatism, whose information effects have been debated by prior literature, alleviated investors' concerns during the pandemic.
+
+## Citation
+
+D'Augusta, C. & Grossetti, F. (2023). How Did Covid-19 Affect Investors'
+Interpretation of Earnings News? The Role of Accounting Conservatism.
+*Finance Research Letters*, 52, 103504.
+
+## BibTeX
+
+```{.bibtex}
+@article{daugusta2023covid,
+  title   = {How Did {Covid-19} Affect Investors' Interpretation of Earnings News? {The} Role of Accounting Conservatism},
+  author  = {D'Augusta, Carlo and Grossetti, Francesco},
+  journal = {Finance Research Letters},
+  volume  = {52},
+  pages   = {103504},
+  year    = {2023},
+  doi     = {10.1016/j.frl.2022.103504}
+}
+```

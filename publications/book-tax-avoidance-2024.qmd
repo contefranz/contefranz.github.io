@@ -9,6 +9,8 @@ categories: [book, 2024, accounting, tax, bibliometrics]
 venue: "Springer – SIDREA Series in Accounting and Business Administration"
 year: "2024"
 status: book
+cv-order: 2
+cv-line: "Springer – SIDREA Series in Accounting and Business Administration (2024), with A. De Vito"
 ---
 
 ## About this book

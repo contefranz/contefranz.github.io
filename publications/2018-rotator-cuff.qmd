@@ -1,0 +1,46 @@
+---
+title: "Functional Recovery After Rotator Cuff Repair: The Role of Biceps Surgery"
+description: "*Journal of Sport Rehabilitation* (2018)"
+author:
+  - Bernardo Gialanella
+  - Francesco Grossetti
+  - Marina Mazza
+  - Laura Danna
+  - Laura Comini
+date: 2018-01-01
+categories: [published, 2018, biostatistics, healthcare]
+venue: "Journal of Sport Rehabilitation"
+volume: "27"
+pages: "83–93"
+status: published
+area: other
+cv-order: 4
+cv-line: "*Journal of Sport Rehabilitation* (2018), 27(1), 83–93, with B. Gialanella, M. Mazza, L. Danna, and L. Comini"
+---
+
+[DOI](https://doi.org/10.1123/jsr.2015-0055) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/28530504/)
+
+## Summary
+
+This prospective study asks whether having biceps tendon surgery together with a rotator cuff repair slows the recovery of the shoulder. We follow 93 patients through rehabilitation and compare those who had both procedures with those who had the cuff repair alone. Shoulder function, measured with the Constant score, is lower in the first group both at the end of rehabilitation and six months after surgery.
+
+## Citation
+
+Gialanella, B., Grossetti, F., Mazza, M., Danna, L. & Comini, L. (2018).
+Functional Recovery After Rotator Cuff Repair: The Role of Biceps Surgery.
+*Journal of Sport Rehabilitation*, 27(1), 83–93.
+
+## BibTeX
+
+```{.bibtex}
+@article{gialanella2018functional,
+  title   = {Functional Recovery After Rotator Cuff Repair: The Role of Biceps Surgery},
+  author  = {Gialanella, Bernardo and Grossetti, Francesco and Mazza, Marina and Danna, Laura and Comini, Laura},
+  journal = {Journal of Sport Rehabilitation},
+  volume  = {27},
+  number  = {1},
+  pages   = {83--93},
+  year    = {2018},
+  doi     = {10.1123/jsr.2015-0055}
+}
+```

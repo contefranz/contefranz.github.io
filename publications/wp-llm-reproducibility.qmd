@@ -9,6 +9,8 @@ author:
 categories: [working, accounting, LLM, NLP, methods]
 venue: "Submitted to the Journal of Accounting Research (2027 JAR Conference)"
 status: working
+cv-order: 4
+cv-line: "Submitted to *Journal of Accounting Research* (2027 JAR Conference), with T. Martens and C. Ferrantino"
 ---
 
 ## Abstract

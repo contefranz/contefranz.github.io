@@ -7,7 +7,7 @@ execute:
 
 website:
   title: "Dr. Francesco Grossetti"
-  description: "Francesco Grossetti — Assistant Professor of Accounting Analytics and Data Science at Bocconi University. Research on corporate disclosure, tax outcomes, and investor reactions using NLP, machine learning, and computational statistics."
+  description: "Francesco Grossetti — Assistant Professor of Accounting Analytics at Bocconi University. Research on corporate disclosure, tax outcomes, and investor reactions using NLP, machine learning, and computational statistics."
   site-url: https://contefranz.github.io
   repo-url: https://github.com/contefranz/contefranz.github.io
   image: https://contefranz.github.io/profile.jpeg
@@ -37,7 +37,7 @@ website:
         aria-label: Email
   page-footer:
     background: light
-    left: "© 2026 Francesco Grossetti"
+    left: "© 2027 Francesco Grossetti"
     right:
       - icon: github
         href: https://github.com/contefranz

@@ -1,0 +1,33 @@
+<%
+// CV-style publication list: reverse-numbered title + one line with the venue
+// and co-authors. Each item is a publications/*.qmd page; its frontmatter sets
+//   cv-order: position in its section, counted from the oldest (1) upwards
+//   cv-line:  the line under the title, in markdown
+// Initials are glued to surnames with a non-breaking space ("M. Gietzmann").
+const line = (item) => (item['cv-line'] || item.description || '')
+  .replace(/([A-Z]\.) (?=[A-Z])/g, '$1\u00a0');
+// Every <li> carries its number: browsers can miscount a bare <ol reversed>
+// when the custom "[n]" marker is drawn before the whole list has loaded.
+%>
+
+```{=html}
+<ol class="cv-list" reversed>
+```
+<% items.forEach((item, i) => { %>
+
+```{=html}
+<li value="<%= items.length - i %>">
+```
+
+[<%= item.title %>](<%- item.path %>){.cv-title}
+
+[<%= line(item) %>]{.cv-line}
+
+```{=html}
+</li>
+```
+<% }); %>
+
+```{=html}
+</ol>
+```

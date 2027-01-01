@@ -8,6 +8,8 @@ author:
 categories: [wip, accounting, NLP, stochastic-processes]
 venue: "Work in progress"
 status: wip
+cv-order: 1
+cv-line: "With M. Gietzmann"
 ---
 
 ## Abstract

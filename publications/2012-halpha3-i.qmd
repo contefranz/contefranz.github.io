@@ -16,6 +16,9 @@ venue: "Astronomy & Astrophysics"
 volume: "545"
 pages: "A16"
 status: published
+area: other
+cv-order: 1
+cv-line: "*Astronomy & Astrophysics* (2012), 545, A16, with G. Gavazzi, M. Fumagalli, V. Galardo, A. Boselli, R. Giovanelli, M.P. Haynes, and S. Fabello"
 ---
 
 [PDF](https://www.aanda.org/articles/aa/pdf/2012/09/aa18788-12.pdf) | [DOI](https://doi.org/10.1051/0004-6361/201218788)

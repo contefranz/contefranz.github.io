@@ -1,0 +1,46 @@
+---
+title: "Is There Any Additional Effect of Tele-Assistance on Long-Term Care Programmes in Hypercapnic COPD Patients? A Retrospective Study"
+description: "*COPD: Journal of Chronic Obstructive Pulmonary Disease* (2016)"
+author:
+  - Michele Vitacca
+  - Mara Paneroni
+  - Francesco Grossetti
+  - Nicolino Ambrosino
+date: 2016-03-28
+categories: [published, 2016, biostatistics, healthcare]
+venue: "COPD: Journal of Chronic Obstructive Pulmonary Disease"
+volume: "13"
+pages: "576–582"
+status: published
+area: other
+cv-order: 3
+cv-line: "*COPD: Journal of Chronic Obstructive Pulmonary Disease* (2016), 13(5), 576–582, with M. Vitacca, M. Paneroni, and N. Ambrosino"
+---
+
+[DOI](https://doi.org/10.3109/15412555.2016.1147542) | [PubMed](https://pubmed.ncbi.nlm.nih.gov/27018995/)
+
+## Summary
+
+We study whether remote monitoring (tele-assistance) helps patients with severe chronic obstructive pulmonary disease who already receive oxygen therapy at home, with or without non-invasive ventilation. Re-analyzing one year of data from an earlier randomized study, we find that tele-assistance may lower the risk of exacerbations, most clearly when it is combined with ventilation. It may also reduce hospitalizations when added to oxygen therapy alone. We find no difference in mortality.
+
+## Citation
+
+Vitacca, M., Paneroni, M., Grossetti, F. & Ambrosino, N. (2016). Is There
+Any Additional Effect of Tele-Assistance on Long-Term Care Programmes in
+Hypercapnic COPD Patients? A Retrospective Study. *COPD: Journal of Chronic
+Obstructive Pulmonary Disease*, 13(5), 576–582.
+
+## BibTeX
+
+```{.bibtex}
+@article{vitacca2016teleassistance,
+  title   = {Is There Any Additional Effect of Tele-Assistance on Long-Term Care Programmes in Hypercapnic {COPD} Patients? {A} Retrospective Study},
+  author  = {Vitacca, Michele and Paneroni, Mara and Grossetti, Francesco and Ambrosino, Nicolino},
+  journal = {COPD: Journal of Chronic Obstructive Pulmonary Disease},
+  volume  = {13},
+  number  = {5},
+  pages   = {576--582},
+  year    = {2016},
+  doi     = {10.3109/15412555.2016.1147542}
+}
+```
