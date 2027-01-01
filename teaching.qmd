@@ -6,11 +6,11 @@ toc-location: right
 body-classes: page-wide
 ---
 
-At Bocconi I have designed and direct courses that bring **AI**, **data science**,
-**NLP**, **coding**, and **blockchain** into the MSc. and BSc. curricula in Accounting, Finance, and Management. 
+At Bocconi I have designed and direct courses that bring *AI*, *data science*,
+*NLP*, *coding*, and *blockchain* into the MSc. and BSc. curricula in Accounting, Finance, and Management. 
 
-In 2023–2024 I received the **Bocconi Teaching Award for
-Innovation** for the course *Introduction to Blockchain*.
+In 2023–2024 I received the *Bocconi Teaching Award for
+Innovation* for the course *Introduction to Blockchain*.
 
 ## Current courses | Bocconi University
 

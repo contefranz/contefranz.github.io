@@ -112,25 +112,25 @@ University, a Fellow at the
 [Bocconi Institute for Data Science and Analytics](https://bidsa.unibocconi.eu),
 and a member of the Bocconi Digital Transformation and AI Committee.
 
-I study the **text that firms disclose** and its relation to the numbers they
+I study the *text that firms disclose* and its relation to the numbers they
 report, through three questions: what narrative and contractual disclosures
 add to the numbers; how the form of a disclosure affects how well and how
 quickly it is processed; and how reliably the constructs we extract from text,
 with topic models or large language models, are measured. I came to accounting
-from physics and statistics, and I use **natural language processing**,
-**machine learning**, and **computational statistics** to build these measures
+from physics and statistics, and I use *natural language processing*,
+*machine learning*, and *computational statistics* to build these measures
 and test them.
 
-A second strand of my work is deliberately **cross-disciplinary**, cutting
+A second strand of my work is deliberately *cross-disciplinary*, cutting
 across accounting, marketing, statistics, and computer science. There I
-treat **artificial intelligence** and **generative AI** as objects of study
-rather than instruments: how **large language models** behave when asked to
+treat *artificial intelligence* and *generative AI* as objects of study
+rather than instruments: how *large language models* behave when asked to
 measure, judge, or stand in for people, and what researchers can
 legitimately expect of them — whether general-purpose models rival
 domain-calibrated ones, and how much of a measure survives the numerical
 details of the computation behind it. The same
-methodological impulse runs through my work on **diagnostics for topic
-models**, which brings regression-style effect sizes and residual checks to
+methodological impulse runs through my work on *diagnostics for topic
+models*, which brings regression-style effect sizes and residual checks to
 unsupervised text models.
 
 My work has appeared in the *Review of Accounting Studies*, the
