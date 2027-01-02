@@ -22,7 +22,7 @@ website:
       - href: publications.qmd
         text: Research
       - href: teaching.qmd
-        text: Teaching
+        text: "Teaching & Service"
       - href: code.qmd
         text: Code
     right:

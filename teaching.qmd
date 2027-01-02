@@ -1,5 +1,5 @@
 ---
-title: "Teaching"
+title: "Teaching & Service"
 page-layout: article
 toc: true
 toc-location: right
@@ -19,8 +19,14 @@ Innovation* for the course *Introduction to Blockchain*.
 - Introduction to Blockchain | *BSc. Elective* | *Bocconi Teaching Award
   for Innovation, 2023–2024*
 
+## Past courses | Bocconi University
 
-### SDA Bocconi School of Management
+- Computational Applications in Accounting
+- Accounting and Financial Statement Analysis — Module 1
+- Deep Learning for Computer Vision
+- Computer Programming and Database Systems
+
+## SDA Bocconi School of Management
 
 - Mastering Data for Insurance | NLP Module, Executive Custom Program.
 - The CFO in the Age of Artificial Intelligence: Value and Responsibility | Executive Open Program.
@@ -34,12 +40,12 @@ Innovation* for the course *Introduction to Blockchain*.
 
 ## Service
 
-I serve on the **Editorial Board** of *Accounting in Europe* (2026–2029), a
+I serve on the Editorial Board of *Accounting in Europe* (2026–2029), a
 journal of the European Accounting Association. At Bocconi, I represent the
-Department of Accounting on the **Digital Transformation and AI Committee**
-(since 2023) and I am a member of the **Teaching Committee** of the MSc. in
-Accounting and Financial Management (since 2020). I was the **Scientific
-Program Coordinator** of the 4th Bocconi Accounting Symposium (June 22–23,
+Department of Accounting on the Digital Transformation and AI Committee
+(since 2023) and I am a member of the Teaching Committee of the MSc. in
+Accounting and Financial Management (since 2020). I was the Scientific
+Program Coordinator of the 4th Bocconi Accounting Symposium (June 22–23,
 2026) and co-organized the Accounting Department Seminar Series (2020–2021 and
 2024).
 
@@ -52,18 +58,36 @@ Accounting Research Conference (HARC).
 
 ## Advising
 
-Since 2018 I have advised more than **40 MSc.** and **30 BSc.** theses on
+Since 2018 I have advised more than 40 MSc. and 30 BSc. theses on
 corporate disclosure, NLP, machine learning, and blockchain applications
 in accounting. I also co-advise two third-year PhD students at Bocconi, with
 Prof. Pietro Bianchi as their main advisor.
 
-Prospective advisees: please [email me](mailto:francesco.grossetti@unibocconi.it)
-with a short note on your background and the questions you would like to
-work on.
+## Media coverage
 
-## Past courses | Bocconi University
-
-- Computational Applications in Accounting
-- Accounting and Financial Statement Analysis — Module 1
-- Deep Learning for Computer Vision
-- Computer Programming and Database Systems
+- **Il Sole 24 Ore** (Italy's leading financial daily)
+  - *Quando le parole anticipano le strategie fiscali*, an article I wrote on
+    our research on tax outcomes, February 12, 2026 (in Italian)
+  - [Blockchain, un mondo oltre le criptovalute](https://www.youtube.com/watch?v=N3tCFIBSnfA)
+    (video, in Italian)
+  - [Imprese: alla notte dei ricercatori fari accesi sulle "parole dei bilanci"](https://web.archive.org/web/20250927132145/https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/imprese-alla-notte-dei-ricercatori-fari-accesi-sulle-parole-dei-bilanci-nRC_27092025_1403_271310679.html)
+    (in Italian, archived copy)
+- **FT Talent Challenge Podcast**
+  - [How To Navigate Blockchain](https://www.spreaker.com/episode/how-to-navigate-blockchain-with-francesco-grossetti--51416237)
+- **Bocconi Knowledge**
+  - [What Companies Don't Say (But Do Write)](https://www.unibocconi.it/en/news/what-companies-dont-say-do-write)
+  - [Corporate Codes of Conduct Go Beyond Impression Marketing](https://www.unibocconi.it/en/news/corporate-codes-conduct-go-beyond-impression-marketing)
+  - [To Understand Financial Disclosures, Transform Words Into Numbers](https://www.unibocconi.it/en/news/understand-financial-disclosures-transform-words-numbers)
+  - [Finding the Perfect Number](https://www.unibocconi.it/en/news/finding-perfect-number)
+  - [Blockchain among the Elective Courses for BSc Students](https://www.unibocconi.it/en/news/technologies-blockchain-among-elective-courses-bsc-students)
+- **Corriere della Sera** (Italy's largest daily newspaper)
+  - [Democrazia e sicurezza grazie alla Blockchain? Entriamo nel futuro a occhi aperti](https://video.corriere.it/democrazia-sicurezza-grazie-blockchain-entriamo-futuro-occhi-aperti/37ea4f1c-f3bc-11e8-b6fd-3556737c89de)
+    (video, in Italian)
+  - [Facebook cancella un miliardo di volti. Ma è davvero la fine del riconoscimento facciale?](https://video.corriere.it/news/snack-news/facebook-cancella-miliardo-volti-ma-davvero-fine-riconoscimento-facciale/32983d50-46f5-11ec-8bc9-3ede90e62115)
+    (video, in Italian)
+- **TgCom24** (Italian all-news television channel)
+  - [Le criptovalute saranno le monete digitali del futuro o lo strumento per riciclaggio e illeciti?](https://www.tgcom24.mediaset.it/tgcomlab/news-on-demand/le-criptovalute-saranno-le-monete-digitali-del-futuro-o-lo-strumento-per-riciclaggio-e-illeciti-_23253392-202002a.shtml)
+    (in Italian)
+- **Südtiroler Wirtschaftszeitung**
+  - [Predicting Firms' Taxes](https://swz.it/predicting-firms-taxes/)
+  - [Financial Statements: What They Reveal About Firms' Risks and Prospects](https://swz.it/financial-statements-what-they-reveal-about-firms-risks-and-prospects/)
