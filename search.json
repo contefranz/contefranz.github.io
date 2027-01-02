@@ -765,51 +765,65 @@
   {
     "objectID": "teaching.html",
     "href": "teaching.html",
-    "title": "Teaching",
+    "title": "Teaching & Service",
     "section": "",
     "text": "At Bocconi I have designed and direct courses that bring AI, data science, NLP, coding, and blockchain into the MSc. and BSc. curricula in Accounting, Finance, and Management.\nIn 2023–2024 I received the Bocconi Teaching Award for Innovation for the course Introduction to Blockchain."
   },
   {
     "objectID": "teaching.html#current-courses-bocconi-university",
     "href": "teaching.html#current-courses-bocconi-university",
-    "title": "Teaching",
+    "title": "Teaching & Service",
     "section": "Current courses | Bocconi University",
-    "text": "Current courses | Bocconi University\n\nBig Data for Business Decisions | MSc. Elective\nArtificial Intelligence for Accounting | BSc. in AI, Elective\nIntroduction to Blockchain | BSc. Elective | Bocconi Teaching Award for Innovation, 2023–2024\n\n\nSDA Bocconi School of Management\n\nMastering Data for Insurance | NLP Module, Executive Custom Program.\nThe CFO in the Age of Artificial Intelligence: Value and Responsibility | Executive Open Program."
+    "text": "Current courses | Bocconi University\n\nBig Data for Business Decisions | MSc. Elective\nArtificial Intelligence for Accounting | BSc. in AI, Elective\nIntroduction to Blockchain | BSc. Elective | Bocconi Teaching Award for Innovation, 2023–2024"
+  },
+  {
+    "objectID": "teaching.html#past-courses-bocconi-university",
+    "href": "teaching.html#past-courses-bocconi-university",
+    "title": "Teaching & Service",
+    "section": "Past courses | Bocconi University",
+    "text": "Past courses | Bocconi University\n\nComputational Applications in Accounting\nAccounting and Financial Statement Analysis — Module 1\nDeep Learning for Computer Vision\nComputer Programming and Database Systems"
+  },
+  {
+    "objectID": "teaching.html#sda-bocconi-school-of-management",
+    "href": "teaching.html#sda-bocconi-school-of-management",
+    "title": "Teaching & Service",
+    "section": "SDA Bocconi School of Management",
+    "text": "SDA Bocconi School of Management\n\nMastering Data for Insurance | NLP Module, Executive Custom Program.\nThe CFO in the Age of Artificial Intelligence: Value and Responsibility | Executive Open Program."
   },
   {
     "objectID": "teaching.html#nhh-and-free-university-of-bozen",
     "href": "teaching.html#nhh-and-free-university-of-bozen",
-    "title": "Teaching",
+    "title": "Teaching & Service",
     "section": "NHH and Free University of Bozen",
     "text": "NHH and Free University of Bozen\n\nIntroduction to Blockchain | NHH, Bergen | BSc. level | 2024–2027, recurring\nIntroduction to Blockchain | Free University of Bozen | MSc. level | 2024–2025"
   },
   {
     "objectID": "teaching.html#service",
     "href": "teaching.html#service",
-    "title": "Teaching",
+    "title": "Teaching & Service",
     "section": "Service",
     "text": "Service\nI serve on the Editorial Board of Accounting in Europe (2026–2029), a journal of the European Accounting Association. At Bocconi, I represent the Department of Accounting on the Digital Transformation and AI Committee (since 2023) and I am a member of the Teaching Committee of the MSc. in Accounting and Financial Management (since 2020). I was the Scientific Program Coordinator of the 4th Bocconi Accounting Symposium (June 22–23, 2026) and co-organized the Accounting Department Seminar Series (2020–2021 and 2024).\nI review for the Journal of Accounting and Public Policy, the Journal of Business Finance & Accounting, Accounting Forum, Finance Research Letters, the International Review of Financial Analysis, the Journal of Management and Governance, and Health Care Management Science, and for the EAA Annual Congress, the FARS Midyear Meeting of the AAA, and the Hawaii Accounting Research Conference (HARC)."
   },
   {
     "objectID": "teaching.html#advising",
     "href": "teaching.html#advising",
-    "title": "Teaching",
+    "title": "Teaching & Service",
     "section": "Advising",
-    "text": "Advising\nSince 2018 I have advised more than 40 MSc. and 30 BSc. theses on corporate disclosure, NLP, machine learning, and blockchain applications in accounting. I also co-advise two third-year PhD students at Bocconi, with Prof. Pietro Bianchi as their main advisor.\nProspective advisees: please email me with a short note on your background and the questions you would like to work on."
+    "text": "Advising\nSince 2018 I have advised more than 40 MSc. and 30 BSc. theses on corporate disclosure, NLP, machine learning, and blockchain applications in accounting. I also co-advise two third-year PhD students at Bocconi, with Prof. Pietro Bianchi as their main advisor."
   },
   {
-    "objectID": "teaching.html#past-courses-bocconi-university",
-    "href": "teaching.html#past-courses-bocconi-university",
-    "title": "Teaching",
-    "section": "Past courses | Bocconi University",
-    "text": "Past courses | Bocconi University\n\nComputational Applications in Accounting\nAccounting and Financial Statement Analysis — Module 1\nDeep Learning for Computer Vision\nComputer Programming and Database Systems"
+    "objectID": "teaching.html#media-coverage",
+    "href": "teaching.html#media-coverage",
+    "title": "Teaching & Service",
+    "section": "Media coverage",
+    "text": "Media coverage\n\nIl Sole 24 Ore (Italy’s leading financial daily)\n\nQuando le parole anticipano le strategie fiscali, an article I wrote on our research on tax outcomes, February 12, 2026 (in Italian)\nBlockchain, un mondo oltre le criptovalute (video, in Italian)\nImprese: alla notte dei ricercatori fari accesi sulle “parole dei bilanci” (in Italian, archived copy)\n\nFT Talent Challenge Podcast\n\nHow To Navigate Blockchain\n\nBocconi Knowledge\n\nWhat Companies Don’t Say (But Do Write)\nCorporate Codes of Conduct Go Beyond Impression Marketing\nTo Understand Financial Disclosures, Transform Words Into Numbers\nFinding the Perfect Number\nBlockchain among the Elective Courses for BSc Students\n\nCorriere della Sera (Italy’s largest daily newspaper)\n\nDemocrazia e sicurezza grazie alla Blockchain? Entriamo nel futuro a occhi aperti (video, in Italian)\nFacebook cancella un miliardo di volti. Ma è davvero la fine del riconoscimento facciale? (video, in Italian)\n\nTgCom24 (Italian all-news television channel)\n\nLe criptovalute saranno le monete digitali del futuro o lo strumento per riciclaggio e illeciti? (in Italian)\n\nSüdtiroler Wirtschaftszeitung\n\nPredicting Firms’ Taxes\nFinancial Statements: What They Reveal About Firms’ Risks and Prospects"
   },
   {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Research",
     "section": "",
-    "text": "My research uses NLP, machine learning, and computational statistics on large-scale textual and multimodal financial data to study corporate disclosure and its consequences — investor reactions to layered narratives, firm tax outcomes, disclosure cascades, and the diagnostics of topic models. Below: publications, working papers, work in progress, books, talks, grants and awards, and media coverage."
+    "text": "My research uses NLP, machine learning, and computational statistics on large-scale textual and multimodal financial data to study corporate disclosure and its consequences — investor reactions to layered narratives, firm tax outcomes, disclosure cascades, and the diagnostics of topic models. Below: publications, working papers, work in progress, books, talks, and grants and awards."
   },
   {
     "objectID": "publications.html#publications-in-accounting-and-finance",
@@ -859,12 +873,5 @@
     "title": "Research",
     "section": "Research grants and awards",
     "text": "Research grants and awards\n\n2025, 2026 — Bocconi Research Excellence Awards, one for each of the two papers in the Review of Accounting Studies.\n2024–2026 — CIVICA Research Grant. EXECML — Using Machine Learning to Uncover Subjective Incentives in Executive Compensation, with J.P. Gomez and K. Valogianni (IE University) and M. Ivanova (NHH and Stockholm School of Economics). €35,000 (June 2024 – May 2026).\n2024 — CIVICA Faculty Short Visits Program. Optimal Benchmarking for Mutual Fund Performance Evaluation with Natural Language Processing, IE University, Madrid, Spain (March 2024).\n2020–2021 — Bocconi Senior Researchers’ Grant — Co-P.I. Multi-modal Communication in Corporate Reporting: Combining Words and Images in Corporate Disclosure. With A. Caglio (Bocconi University). €9,000 (November 2020 – November 2021).\n2019–2020 — Bocconi Junior Researchers’ Grant — P.I. edgartools: an Open Source Library to Efficiently Collect Financial Filings from SEC EDGAR Database. €8,000 (May 2019 – May 2020)."
-  },
-  {
-    "objectID": "publications.html#media-coverage",
-    "href": "publications.html#media-coverage",
-    "title": "Research",
-    "section": "Media coverage",
-    "text": "Media coverage\n\nIl Sole 24 Ore (Italy’s leading financial daily)\n\nQuando le parole anticipano le strategie fiscali, an article I wrote on our research on tax outcomes, February 12, 2026 (in Italian)\nBlockchain, un mondo oltre le criptovalute (video, in Italian)\nImprese: alla notte dei ricercatori fari accesi sulle “parole dei bilanci” (in Italian, archived copy)\n\nFT Talent Challenge Podcast\n\nHow To Navigate Blockchain\n\nBocconi Knowledge\n\nTaxation and AI, with P. Demeré (page 50, archived copy)\nCorporate Codes of Conduct Go Beyond Impression Marketing\nTo Understand Financial Disclosures, Transform Words Into Numbers\nFinding the Perfect Number\nBlockchain among the Elective Courses for BSc Students (archived copy)\n\nCorriere della Sera (Italy’s largest daily newspaper)\n\nDemocrazia e sicurezza grazie alla Blockchain? Entriamo nel futuro a occhi aperti (video, in Italian)\nFacebook cancella un miliardo di volti. Ma è davvero la fine del riconoscimento facciale? (video, in Italian)\n\nTgCom24 (Italian all-news television channel)\n\nLe criptovalute saranno le monete digitali del futuro o lo strumento per riciclaggio e illeciti? (in Italian)\n\nSüdtiroler Wirtschaftszeitung\n\nPredicting Firms’ Taxes\nFinancial Statements: What They Reveal About Firms’ Risks and Prospects"
   }
 ]
